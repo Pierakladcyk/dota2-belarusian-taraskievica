@@ -658,11 +658,23 @@ Anti-Mage, Black King Bar, Chronosphere. Так прынята ў супольн
   }
 
   /* ── адмалёўка з тэксту README ───────────────── */
+
+  /* На самім сайце значок і спасылка вядуць на гэтую ж старонку —
+     у README яны патрэбныя, тут не. Выкідаем іх перад адмалёўкай. */
+  function dropSelfLinks(md){
+    return md.split(/\r?\n/).filter(function(l){
+      var t = l.trim();
+      if(t.indexOf("site-badge.svg") > -1) return false;
+      if(/^\*{0,2}\[[^\]]+\]\(https?:\/\/[^)]*\.github\.io\/[^)]*\)\*{0,2}$/.test(t)) return false;
+      return true;
+    }).join("\n");
+  }
+
   function paint(md){
     var d = null;
     try { d = parseStats(md); } catch(e){}
     if(d){ try { render(d); } catch(e){} }
-    try { document.getElementById("doc").innerHTML = md2html(md); }
+    try { document.getElementById("doc").innerHTML = md2html(dropSelfLinks(md)); }
     catch(e){ document.getElementById("doc").innerHTML = "<pre><code>" + esc(md) + "</code></pre>"; }
     return !!d;
   }
