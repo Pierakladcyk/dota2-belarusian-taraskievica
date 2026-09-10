@@ -1160,7 +1160,7 @@
 		"DOTA_Tooltip_ability_furion_curse_of_the_forest_slow_per_tree"					"%ЗАПАВОЛЬВАНЬНЕ ЗА ДРЭВА:"
 		
 		"DOTA_Tooltip_ability_furion_wrath_of_nature"									"Wrath of Nature"
-		"DOTA_Tooltip_ability_furion_wrath_of_nature_Description"						"Выклікае згустак энэргіі, што скача па бачных ворагах на ўсёй мапе, пачынаючы зь бліжэйшых да кропкі ўжываньня. Ён наносіць шкоду, якая павялічваецца з кожным закранутым ворагам. Максымальная шкода дасягаецца пасьля %max_targets% скачкоў."
+		"DOTA_Tooltip_ability_furion_wrath_of_nature_Description"						"Выклікае згустак энэргіі, што скача па бачных ворагах на ўсёй мапе, пачынаючы з бліжэйшых да кропкі ўжываньня. Ён наносіць шкоду, якая павялічваецца з кожным закранутым ворагам. Максымальная шкода дасягаецца пасьля %max_targets% скачкоў."
 		"DOTA_Tooltip_ability_furion_wrath_of_nature_scepter_description"				"Накладае на закранутых ворагаў здранцьвеньне, працягласьць якога павялічваецца з кожным скачком і складае ад %scepter_min_entangle_duration% да %scepter_max_entangle_duration% сэк."
 		"DOTA_Tooltip_ability_furion_wrath_of_nature_Lore"								"Багатыр заклікае Вэрадыцыю, абарочваючы ейны гнеў супраць тых, хто асьмеліўся спусташаць прыроду."
 		"DOTA_Tooltip_ability_furion_wrath_of_nature_Note0"								"Ня дзейнічае на ворагаў, якіх ня відаць."
@@ -2332,7 +2332,7 @@
 		"DOTA_Tooltip_Facet_drow_ranger_sidestep_Description"			"Падчас дзеяньня Multishot можна ўжываць прадметы і павольна перасоўвацца."
 
 		"DOTA_Tooltip_ability_drow_ranger_glacier"										"Glacier"
-		"DOTA_Tooltip_ability_drow_ranger_glacier_Description"							"Багатыр стварае пад сабою лядовы пагорак, адштурхоўваючы ворагаў непадалёк. На пагорку ўсе істоты атрымліваюць бесьперашкодны агляд, а ўладальнік здольнасьці і ягоныя саюзьнікі далёкага бою — дадатковую дальнасьць атакі. Атакуючы з пагорку ворагаў, што знаходзяцца ніжэй, уладальнік здольнасьці наносіць больш шкоды.<br><br>Пярэдні бок пагорку закрывае агляд, і прайсьці праз яго можа толькі ўладальнік здольнасьці. Стварэньне пагорку не перапыняе ўжываньня здольнасьці Multishot."
+		"DOTA_Tooltip_ability_drow_ranger_glacier_Description"							"Багатыр стварае пад сабою лядовы пагорак, адштурхоўваючы ворагаў непадалёк. На пагорку ўсе істоты атрымліваюць бесьперашкодны агляд, а ўладальнік здольнасьці і ягоныя саюзьнікі далёкага бою — дадатковую дальнасьць атакі. Атакуючы з пагорку ворагаў, што знаходзяцца ніжэй, уладальнік здольнасьці наносіць больш шкоды.<br><br>Пярэдні бок пагорку закрывае агляд, і прайсьці празь яго можа толькі ўладальнік здольнасьці. Стварэньне пагорку не перапыняе ўжываньня здольнасьці Multishot."
 		"DOTA_Tooltip_ability_drow_ranger_glacier_Lore"							"Траксэкс стала дачкою ня толькі народу дроў, але і іхных земляў."
 		"DOTA_Tooltip_ability_drow_ranger_glacier_shard_duration"						"ПРАЦЯГЛАСЬЦЬ:"
 		"DOTA_Tooltip_ability_drow_ranger_glacier_attack_range_bonus"						"ДАД. ДАЛЬНАСЬЦЬ АТАКІ:"
@@ -3653,7 +3653,7 @@
 		"DOTA_Tooltip_ability_tidehunter_dead_in_the_water_Description"					"Багатыр прыкоўвае цяжкі якар да варожага багатыра, накладаючы на яго прывязку. Калі ахвяра паспрабуе адысьці ад якара на адлегласьць больш за %chain_length%, ейная хуткасьць зьменшыцца да %max_movement_speed%, а якар пацягнецца за ёй. Якар можна зьнішчыць %attacks_to_destroy% атакамі багатыроў."
 		"DOTA_Tooltip_ability_tidehunter_dead_in_the_water_Lore"					"Падняць якары!"
 		"DOTA_Tooltip_ability_tidehunter_dead_in_the_water_attacks_to_destroy"			"АТАК ДЛЯ ЗЬНІШЧЭНЬНЯ:"
-		"DOTA_Tooltip_ability_tidehunter_dead_in_the_water_max_movement_speed"			"ХУТКАСЬЦЬ З ЯКАРАМ:"
+		"DOTA_Tooltip_ability_tidehunter_dead_in_the_water_max_movement_speed"			"ХУТКАСЬЦЬ Зь ЯКАРАМ:"
 		"DOTA_Tooltip_ability_tidehunter_dead_in_the_water_chain_length"				"ДАЎЖЫНЯ ЛАНЦУГА:"
 		"DOTA_Tooltip_ability_tidehunter_dead_in_the_water_duration"					"ПРАЦЯГЛАСЬЦЬ:"
 
@@ -4565,7 +4565,7 @@
 		"DOTA_Tooltip_ability_pugna_nether_blast_blast_damage"							"ШКОДА:"
 		"DOTA_Tooltip_ability_pugna_decrepify"											"Decrepify"
 		"DOTA_Tooltip_ability_pugna_decrepify_Description"								"Магутны заклён выгнаньня запавольвае выбраную істоту, пазбаўляе яе магчымасьці атакаваць ці быць атакаванай, а таксама павялічвае ейнае лячэньне, калі гэта саюзьнік, ці магічную шкоду, што яна атрымлівае, калі гэта вораг."
-		"DOTA_Tooltip_ability_pugna_decrepify_Lore"										"Вывучанае да дасканаласьці ўменьне з юнацтва, што дазваляе адпраўляць істотаў у Ніжнія межы — на дабро, на зло ці проста дзеля забавы."
+		"DOTA_Tooltip_ability_pugna_decrepify_Lore"										"Вывучанае да дасканаласьці ўменьне зь юнацтва, што дазваляе адпраўляць істотаў у Ніжнія межы — на дабро, на зло ці проста дзеля забавы."
 		"DOTA_Tooltip_ability_pugna_decrepify_Note0"									"Істоце пад дзеяньнем гэтае здольнасьці наносіцца толькі магічная і чыстая шкода."
 		"DOTA_Tooltip_ability_pugna_decrepify_Note1"									"Не запавольвае саюзьнікаў."
 		"DOTA_Tooltip_ability_pugna_decrepify_Note2"									"Можна ўжываць на татэм ад здольнасьці Nether Ward."
@@ -4756,7 +4756,7 @@
 
 		"DOTA_Tooltip_ability_viper_viper_strike"										"Viper Strike"
 		"DOTA_Tooltip_ability_viper_viper_strike_Description"							"Запавольвае хуткасьць атакі і перасоўваньня выбранага ворага, пры гэтым наносячы яму пэрыядычную шкоду і адключаючы ягоныя пасіўныя здольнасьці. Хуткасьць мэты паступова аднаўляецца."
-		"DOTA_Tooltip_ability_viper_viper_strike_Lore"									"Калісьці жорсткага мага загубіў найнебясьпечнейшы з ядаў ягонага гадаванца. Цяпер жа гэты яд цячэ па венах кожнага, хто адважыцца супрацьстаяць ніжняму цмоку."
+		"DOTA_Tooltip_ability_viper_viper_strike_Lore"									"Калісьці жорсткага мага загубіў найнебясьпечнейшы зь ядаў ягонага гадаванца. Цяпер жа гэты яд цячэ па венах кожнага, хто адважыцца супрацьстаяць ніжняму цмоку."
 		"DOTA_Tooltip_ability_viper_viper_strike_duration"								"ПРАЦЯГЛАСЬЦЬ:"
 		"DOTA_Tooltip_ability_viper_viper_strike_damage"								"ШКОДА Ў СЭКУНДУ:"
 		"DOTA_Tooltip_ability_viper_viper_strike_bonus_movement_speed"					"ЗАПАВОЛЬВАНЬНЕ ПЕРАСОЎВАНЬНЯ:"
@@ -4970,7 +4970,7 @@
 		"DOTA_Tooltip_ability_dark_seer_ion_shell_duration"								"ПРАЦЯГЛАСЬЦЬ:"
 		"DOTA_Tooltip_ability_dark_seer_ion_shell_damage_per_second"					"ШКОДА Ў СЭКУНДУ:"
 		"DOTA_Tooltip_ability_dark_seer_surge"											"Surge"
-		"DOTA_Tooltip_ability_dark_seer_surge_Description"								"Зараджае дружалюбную істоту энэргіяй, што ненадоўга павялічвае хуткасьць перасоўваньня і дазваляе праходзіць праз істотаў. Мэта дасягае стандартнага максымуму хуткасьці, і яе немагчыма запаволіць."
+		"DOTA_Tooltip_ability_dark_seer_surge_Description"								"Зараджае дружалюбную істоту энэргіяй, што ненадоўга павялічвае хуткасьць перасоўваньня і дазваляе праходзіць празь істотаў. Мэта дасягае стандартнага максымуму хуткасьці, і яе немагчыма запаволіць."
 		"DOTA_Tooltip_ability_dark_seer_surge_shard_Description"						"Істоты пад дзеяньнем гэтае здольнасьці пакідаюць за сабою сьлед радыюсам %trail_radius%, што існуе %trail_duration% сэк., запавольвае ворагаў на %trail_move_slow%%% і наносіць %trail_damage% шкоды за сэкунду зь інтэрвалам у %trail_damage_interval% сэк. Калі ўключанае альтэрнатыўнае ўжываньне, сьлед не застаецца."
 		"DOTA_Tooltip_ability_dark_seer_surge_Lore"										"Аднойчы Іш'Кафэль скарыстаў хуткасьць свайго розуму, каб пераадолець лябірынт паміж сьценамі."
 		"DOTA_Tooltip_ability_dark_seer_surge_Note0"									"Мэту здольнасьці нельга запаволіць, пакуль не спадзе ейны эфэкт."
@@ -5114,7 +5114,7 @@
 		"DOTA_Tooltip_modifier_clinkz_strafe"							"Strafe"
 		"DOTA_Tooltip_modifier_clinkz_strafe_Description"				"Хуткасьць атакі павялічаная на %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%."
 		"DOTA_Tooltip_modifier_clinkz_wind_walk"						"Skeleton Walk"
-		"DOTA_Tooltip_modifier_clinkz_wind_walk_Description"			"Нябачны, хуткасьць перасоўваньня павялічаная на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%. Можа праходзіць праз істотаў."
+		"DOTA_Tooltip_modifier_clinkz_wind_walk_Description"			"Нябачны, хуткасьць перасоўваньня павялічаная на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%. Можа праходзіць празь істотаў."
 		"DOTA_Tooltip_modifier_clinkz_death_pact"						"Death Pact"
 		"DOTA_Tooltip_modifier_clinkz_death_pact_Description"			"Максымальнае здароўе павялічанае на %dMODIFIER_PROPERTY_EXTRA_HEALTH_BONUS%."
 		"DOTA_Tooltip_modifier_clinkz_burning_barrage"					"Burning Barrage"
@@ -5457,7 +5457,7 @@
 		"DOTA_Tooltip_Ability_broodmother_spin_web"										"Spin Web"
 		"DOTA_Tooltip_ability_broodmother_spin_web_Description"							"Багатыр сплятае павуціньне, у якім ён хутчэй перасоўваецца і паварочваецца, а таксама можа праходзіць празь перашкоды.<br><br>Калі новае павуціньне будзе дакранацца да старога, то яго можна стварыць зь любой кропкі мапы. Працягласьць існаваньня павуціньняў не абмежаваная па часе, і іх можна зьнішчыць уручную. Калі перавысіць максымальны лік павуціньняў, то найстарэйшае зь іх зьнікне."
 		"DOTA_Tooltip_ability_broodmother_spin_web_Facet_broodmother_necrotic_webs"		"У ворагаў у той жа сетцы павуціньня, што і ейны ўладальнік, зьмяншаецца папаўненьне здароўя."
-		"DOTA_Tooltip_ability_broodmother_spin_web_Lore"								"Сплеценае зь бліскучага валакна ложа ахоўвае павучыху і ейнае патомства, а таксама служыць благім знакам для супраціўнікаў, што наступаюць."
+		"DOTA_Tooltip_ability_broodmother_spin_web_Lore"								"Сплеценае з бліскучага валакна ложа ахоўвае павучыху і ейнае патомства, а таксама служыць благім знакам для супраціўнікаў, што наступаюць."
 		"DOTA_Tooltip_ability_broodmother_spin_web_Note0"								"Таксама дзейнічае на павучкоў."
 		"DOTA_Tooltip_ability_broodmother_spin_web_count"								"МАКС. ПАВУЦІНЬНЯЎ АДНАЧАСОВА:"
 		"DOTA_Tooltip_ability_broodmother_spin_web_bonus_movespeed"						"%ДАД. ХУТКАСЬЦЬ ПЕРАСОЎВАНЬНЯ:"
@@ -5550,7 +5550,7 @@
 		"DOTA_Tooltip_ability_bounty_hunter_jinada_bonus_damage"						"ДАДАТКОВАЯ ШКОДА:"
 		"DOTA_Tooltip_ability_bounty_hunter_jinada_gold_steal"						"ВЫКРАДАНЬНЕ ЗОЛАТА:"
 		"DOTA_Tooltip_ability_bounty_hunter_wind_walk"									"Shadow Walk"
-		"DOTA_Tooltip_ability_bounty_hunter_wind_walk_Description"						"Багатыр робіцца нябачным, перасоўваецца хутчэй і атрымлівае магчымасьць праходзіць праз істотаў да таго часу, пакуль не атакуе ці не ўжыве іншы заклён. Атака зь нябачнасьці ненадоўга аглушыць ахвяру."
+		"DOTA_Tooltip_ability_bounty_hunter_wind_walk_Description"						"Багатыр робіцца нябачным, перасоўваецца хутчэй і атрымлівае магчымасьць праходзіць празь істотаў да таго часу, пакуль не атакуе ці не ўжыве іншы заклён. Атака зь нябачнасьці ненадоўга аглушыць ахвяру."
 		"DOTA_Tooltip_ability_bounty_hunter_wind_walk_Lore"								"Прыдворныя блазны, што ўбачылі забойства караля Гофа, здолелі разгледзець толькі скачучы цень."
 		"DOTA_Tooltip_ability_bounty_hunter_wind_walk_Note0"							"Не спыняе перарывальныя заклёны."
 		"DOTA_Tooltip_ability_bounty_hunter_wind_walk_duration"							"ПРАЦЯГЛАСЬЦЬ НЯБАЧНАСЬЦІ:"
@@ -5808,7 +5808,7 @@
 		"DOTA_Tooltip_ability_batrider_firefly"								"Firefly"
 		"DOTA_Tooltip_ability_batrider_firefly_Description"					"Багатыр падымаецца ў паветра, перасоўваючыся ўсё хутчэй і пакідаючы за сабою вогненны сьлед, што наносіць шкоду ворагам і зьнішчае дрэвы. Максымальная хуткасьць дасягаецца ў канцы дзеяньня здольнасьці."
 		"DOTA_Tooltip_ability_batrider_firefly_Lore"						"Большасьць супраціўнікаў, трапіўшы ў джунглі Яма Раскаў, пачынаюць прасякацца скрозь зарасьнікі ў надзеі знайсьці ўцекача. Batrider жа аддае перавагу проста зьнішчыць лес, а заадно і ворагаў у ім."
-		"DOTA_Tooltip_ability_batrider_firefly_Note0"						"Дазваляе пералятаць праз істотаў, дрэвы і непраходныя тэрыторыі."
+		"DOTA_Tooltip_ability_batrider_firefly_Note0"						"Дазваляе пералятаць празь істотаў, дрэвы і непраходныя тэрыторыі."
 		"DOTA_Tooltip_ability_batrider_firefly_Note1"						"Калі багатыр апынецца над непраходнай тэрыторыяй, калі скончыцца дзеяньне здольнасьці, ён можа там захраснуць."
 		"DOTA_Tooltip_ability_batrider_firefly_Note2"						"Вогненны сьлед застаецца пасьля сьмерці ўладальніка здольнасьці."
 		"DOTA_Tooltip_ability_batrider_firefly_damage_per_second"			"ШКОДА Ў СЭКУНДУ:"
@@ -6418,7 +6418,7 @@
 		"DOTA_Tooltip_ability_alchemist_acid_spray_armor_reduction"					"ЗЬНІЖЭНЬНЕ ПАНЦЫРА:"
 		"DOTA_Tooltip_ability_alchemist_unstable_concoction_throw"					"Unstable Concoction Throw"
 		"DOTA_Tooltip_ability_alchemist_unstable_concoction_throw_Description"		"Кідайце, пакуль ня выбухнула!"
-		"DOTA_Tooltip_ability_alchemist_unstable_concoction_Lore"					"Хоць ператварэньне гары ў золата і пацярпела няўдачу, дзякуючы яму была атрыманая лятучая мікстура зь разбуральным патэнцыялам."		
+		"DOTA_Tooltip_ability_alchemist_unstable_concoction_Lore"					"Хоць ператварэньне гары ў золата і пацярпела няўдачу, дзякуючы яму была атрыманая лятучая мікстура з разбуральным патэнцыялам."		
 		"DOTA_Tooltip_ability_alchemist_unstable_concoction"						"Unstable Concoction"
 		"DOTA_Tooltip_ability_alchemist_unstable_concoction_Description"			"Багатыр пачынае страсаць колбу з грымучай сумесьсю, якую можна кінуць у варожага багатыра. Пры трапляньні колба выбухне, аглушыўшы ўсіх супраціўнікаў у радыюсе выбуху і нанёсшы ім шкоду. Чым даўжэй сумесь страсаць, тым больш шкоды яна нанясе і тым даўжэйшым будзе аглушэньне. Пакуль багатыр ня кіне колбу, ён перасоўваецца хутчэй. Максымальны эфэкт дасягаецца праз %brew_time% сэк., аднак калі ня выкінуць колбу праз %brew_explosion% сэкунды, яна выбухне ў руках багатыра, падзейнічаўшы і на яго самога."
 		"DOTA_Tooltip_ability_alchemist_unstable_concoction_Facet_alchemist_mixologist"	"Перазарадка гэтае здольнасьці зьмяншаецца на %chemical_rage_cooldown_reduction_pct%%%, калі на ейнага ўладальніка дзейнічае Chemical Rage."
@@ -6978,8 +6978,8 @@
 		"DOTA_Tooltip_ability_lycan_summon_wolves_Lore"								"Той самы заклён, што скрывіў ягоную існасьць, таксама дазваляе заклікаць ваўкоў-напарнікаў."
 		"DOTA_Tooltip_ability_lycan_summon_wolves_Description"						"Заклікае %wolf_count% ваўкоў, што будуць дапамагаць багатыру ў баі. З трэцяга ўзроўню ваўкі валодаюць пастаяннай нябачнасьцю, а з чацьвёртага — маюць шанец у 20% скалечыць супраціўніка атакай, ад чаго ён атрымлівае 8 шкоды за сэкунду і губляе 60 хуткасьці атакі на 4 сэкунды."
 		"DOTA_Tooltip_ability_lycan_summon_wolves_Facet_lycan_spirit_wolves"		"Ваўкі зьяўляюцца няўразьлівымі і некіраванымі зданямі, што не атакуюць, але павялічваюць здароўе і шкоду ўладальніка."
-		"DOTA_Tooltip_ability_lycan_summon_wolves_Facet_lycan_alpha_wolves"		"Павялічвае максымальны ўзровень да %max_level%. На пятым узроўні атакі ваўкоў могуць накласьці на ахвяру здранцьвеньне, пры гэтым павялічваючы фізычную шкоду ад атак, што яна атрымлівае. На шостым узроўні ваўкі атрымліваюць актыўную здольнасьць Hightail, што дае ім ухіленьне і магчымасьць праходзіць праз іншых істотаў, а таксама паскарае іхнае перасоўваньне і атаку."
-		"DOTA_Tooltip_ability_lycan_summon_wolves_shard_description"				"Павялічвае лік ваўкоў. Яны атрымліваюць актыўную здольнасьць Hightail, што дае ўхіленьне і магчымасьць праходзіць праз іншых істотаў, а таксама паскарае перасоўваньне і атаку."
+		"DOTA_Tooltip_ability_lycan_summon_wolves_Facet_lycan_alpha_wolves"		"Павялічвае максымальны ўзровень да %max_level%. На пятым узроўні атакі ваўкоў могуць накласьці на ахвяру здранцьвеньне, пры гэтым павялічваючы фізычную шкоду ад атак, што яна атрымлівае. На шостым узроўні ваўкі атрымліваюць актыўную здольнасьць Hightail, што дае ім ухіленьне і магчымасьць праходзіць празь іншых істотаў, а таксама паскарае іхнае перасоўваньне і атаку."
+		"DOTA_Tooltip_ability_lycan_summon_wolves_shard_description"				"Павялічвае лік ваўкоў. Яны атрымліваюць актыўную здольнасьць Hightail, што дае ўхіленьне і магчымасьць праходзіць празь іншых істотаў, а таксама паскарае перасоўваньне і атаку."
 		"DOTA_Tooltip_ability_lycan_summon_wolves_Note0"							"Ужываньне гэтае здольнасьці заменіць ужо наяўных ваўкоў на новых."
 		"DOTA_Tooltip_ability_lycan_summon_wolves_wolf_duration"					"ПРАЦЯГЛАСЬЦЬ:"
 		"DOTA_Tooltip_ability_lycan_summon_wolves_wolf_bat"							"БАЗАВЫ ІНТЭРВАЛ АТАК:"
@@ -7029,7 +7029,7 @@
 		"DOTA_Tooltip_ability_lycan_summon_wolves_invisibility"						"Invisibility"
 		"DOTA_Tooltip_ability_lycan_summon_wolves_invisibility_Description"			"Пакуль воўк не атакуе, ён нябачны."
 		"DOTA_Tooltip_ability_lycan_summon_wolves_hightail"						"Hightail"
-		"DOTA_Tooltip_ability_lycan_summon_wolves_hightail_Description"			"Воўк ненадоўга атрымлівае прыліў энэргіі, ад чаго можа праходзіць праз іншых істотаў, мае ўхіленьне, перасоўваецца з максымальнай хуткасьцю і атакуе хутчэй."
+		"DOTA_Tooltip_ability_lycan_summon_wolves_hightail_Description"			"Воўк ненадоўга атрымлівае прыліў энэргіі, ад чаго можа праходзіць празь іншых істотаў, мае ўхіленьне, перасоўваецца з максымальнай хуткасьцю і атакуе хутчэй."
 		"DOTA_Tooltip_ability_lycan_summon_wolves_hightail_duration"				"ПРАЦЯГЛАСЬЦЬ:"
 		"DOTA_Tooltip_ability_lycan_summon_wolves_hightail_evasion"				"%УХІЛЕНЬНЕ:"
 		"DOTA_Tooltip_ability_lycan_summon_wolves_hightail_bonus_attack_speed"	"ДАД. ХУТКАСЬЦЬ АТАКІ:"
@@ -7041,7 +7041,7 @@
 		"DOTA_Tooltip_modifier_lycan_summonwolves_hamstring_damageamp_Description"	"Атрымлівае больш шкоды ад атак істотаў, падкантрольных таму ж багатыру, што і ўладальнік гэтае здольнасьці."
 
 		"DOTA_Tooltip_modifier_lycan_summon_wolves_hightail"						"Hightail"
-		"DOTA_Tooltip_modifier_lycan_summon_wolves_hightail_Description"			"Перасоўваецца з максымальнай хуткасьцю і можа праходзіць праз іншых істотаў. Ухіленьне павялічанае на %dMODIFIER_PROPERTY_EVASION_CONSTANT%%%, хуткасьць атакі павялічаная на %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%."
+		"DOTA_Tooltip_modifier_lycan_summon_wolves_hightail_Description"			"Перасоўваецца з максымальнай хуткасьцю і можа праходзіць празь іншых істотаў. Ухіленьне павялічанае на %dMODIFIER_PROPERTY_EVASION_CONSTANT%%%, хуткасьць атакі павялічаная на %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%."
 
 		"DOTA_Tooltip_ability_lycan_wolf_bite"					"Wolf Bite"
 		"DOTA_Tooltip_ability_lycan_wolf_bite_Description"		"Уладальнік кусае саюзнага багатыра ці крыпа-багатыра, надзяляючы яго бонусамі ад здольнасьці Shapeshift. Яны з мэтай атрымліваюць %lifesteal_percent%%% вампірызму, што аднаўляе здароўе ім абодвум, калі яны знаходзяцца на адлегласьці ня больш за %lifesteal_range%."
@@ -7278,7 +7278,7 @@
 		"DOTA_Tooltip_ability_brewmaster_primal_split_Description"					"Багатыр разьдзяляецца на трох выносьлівых ваяроў-элемэнталяў. Калі хоць бы адзін зь іх дажыве да заканчэньня дзеяньня здольнасьці, багатыру вернецца ягоны ранейшы выгляд. Кожны ваяр мае адпаведную стойку ад Drunken Brawler."
 		"DOTA_Tooltip_ability_brewmaster_primal_split_scepter_Description"			"Дазваляе перапыніць здольнасьць датэрмінова. Павялічвае ейны максымальны і бягучы ўзровень на %scepter_bonus_levels%, што ўзмацняе ваяроў і іхныя заклёны.<br><br>Усе тры ваяры зьяўляюцца з эфэктам падпітасьці."
 		"DOTA_Tooltip_ability_brewmaster_primal_split_Note0"						"Усе аўры ад прадметаў багатыра дзейнічаюць вакол ваяра зямлі."
-		"DOTA_Tooltip_ability_brewmaster_primal_split_Note1"						"Ваяр агню можа праходзіць праз іншых істотаў."
+		"DOTA_Tooltip_ability_brewmaster_primal_split_Note1"						"Ваяр агню можа праходзіць празь іншых істотаў."
 		"DOTA_Tooltip_ability_brewmaster_primal_split_Note2"						"Пасьля заканчэньня дзеяньня багатыр зьявіцца на месцы аднаго зь яшчэ жывых ваяроў у наступным парадку: зямля, шторм, агонь."
 		"DOTA_Tooltip_ability_brewmaster_primal_split_duration"						"ПРАЦЯГЛАСЬЦЬ:"
 		"DOTA_Tooltip_ability_brewmaster_primal_split_tooltip_earth_brewling_hp"		"<font color=\"#9acd32\">ЗДАРОЎЕ ВОІНА ЗЯМЛІ</font>:"
@@ -7327,7 +7327,7 @@
 		"DOTA_Tooltip_ability_brewmaster_fire_permanent_immolation_damage"			"ШКОДА Ў СЭКУНДУ:"
 		"DOTA_Tooltip_ability_brewmaster_fire_permanent_immolation_radius"			"РАДЫЮС:"
 		"DOTA_Tooltip_ability_brewmaster_fire_phase"								"Permanent Phase"
-		"DOTA_Tooltip_ability_brewmaster_fire_phase_Description"					"Дазваляе ваяру праходзіць праз іншых істотаў і павялічвае ягоны супраціў эфэктам."
+		"DOTA_Tooltip_ability_brewmaster_fire_phase_Description"					"Дазваляе ваяру праходзіць празь іншых істотаў і павялічвае ягоны супраціў эфэктам."
 		"DOTA_Tooltip_ability_brewmaster_fire_phase_status_resistance"				"%СУПРАЦІЎ ЭФЭКТАМ:"
 
 		"DOTA_Tooltip_ability_brewmaster_belligerent"							"Belligerent"
@@ -7633,7 +7633,7 @@
 		"DOTA_Tooltip_ability_treant_living_armor_duration"				"ПРАЦЯГЛАСЬЦЬ:"
 		"DOTA_Tooltip_ability_treant_overgrowth"						"Overgrowth"
 		"DOTA_Tooltip_ability_treant_overgrowth_Description"			"Вакол багатыра разрастаюцца карані і лозы, што апутваюць ворагаў. Ахвяры атрымліваюць пэрыядычную шкоду і ня могуць перамяшчацца, тэлепартавацца, сыходзіць у нябачнасьць ці атакаваць."
-		"DOTA_Tooltip_ability_treant_overgrowth_Scepter_description"	"Зьмяншае перазарадку да %AbilityCooldown% сэк. Ужываньне напаўняе ўладальніка сілай зямлі на %bloom_duration% сэк., ад чаго ён значна павялічваецца ў памерах, а таксама атрымлівае +%strength_bonus%%% да сілы, фіксаваную хуткасьць у %movement_speed% і магчымасьць праходзіць праз істотаў. Атакі багатыра робяцца масавымі і наносяць %splash_pct%%% шкоды ворагам у радыюсе %splash_radius% ад мэты."
+		"DOTA_Tooltip_ability_treant_overgrowth_Scepter_description"	"Зьмяншае перазарадку да %AbilityCooldown% сэк. Ужываньне напаўняе ўладальніка сілай зямлі на %bloom_duration% сэк., ад чаго ён значна павялічваецца ў памерах, а таксама атрымлівае +%strength_bonus%%% да сілы, фіксаваную хуткасьць у %movement_speed% і магчымасьць праходзіць празь істотаў. Атакі багатыра робяцца масавымі і наносяць %splash_pct%%% шкоды ворагам у радыюсе %splash_radius% ад мэты."
 		"DOTA_Tooltip_ability_treant_overgrowth_Lore"					"Руфтрэлен заклікае старажытнага духа прыроды, выпускаючы ягоную моц праз сваіх сабратоў."
 		"DOTA_Tooltip_ability_treant_overgrowth_Note0"					"Дзейнічае на неўспрымальных да эфэктаў ворагаў, аднак здранцьвеньне спадзе, калі атрымаць неўспрымальнасьць да эфэктаў."
 		"DOTA_Tooltip_ability_treant_overgrowth_duration"				"ПРАЦЯГЛАСЬЦЬ:"
@@ -9561,7 +9561,7 @@
 		// EARTH SPIRIT
 		"DOTA_Tooltip_ability_earth_spirit_boulder_smash"					"Boulder Smash"
 		"DOTA_Tooltip_ability_earth_spirit_boulder_smash_Description"		"Багатыр б'е па ўказаным ворагу ці саюзьніку, адштурхваючы яго ў бок свайго погляду. Калі ўжыць гэтую здольнасьць на вобласьць, багатыр ударыць бліжэйшую мэту ў радыюсе %remnant_smash_radius_tooltip% (найвышэйшы прыярытэт — у каменных копіяў). Адштурхнуты аб'ект наносіць шкоду ўсім ворагам, па якіх трапляе. Каменныя копіі ляцяць далей і запавольваюць усіх ахвяр на сваім шляху."
-		"DOTA_Tooltip_ability_earth_spirit_boulder_smash_Lore"				"Каолін трушчыць ворагаў з сілай, падобнай да гары."
+		"DOTA_Tooltip_ability_earth_spirit_boulder_smash_Lore"				"Каолін трушчыць ворагаў зь сілай, падобнай да гары."
 		"DOTA_Tooltip_ability_earth_spirit_boulder_smash_abilitydraft_note"     "Каб у гэтым рэжыме ў вас былі каменныя копіі, патрабуецца абраць здольнасьць Magnetize."
 		"DOTA_Tooltip_ability_earth_spirit_boulder_smash_rock_search_aoe"			"РАДЫЮС ПОШУКУ КОПІІ:"
 		"DOTA_Tooltip_ability_earth_spirit_boulder_smash_rock_damage"		"ШКОДА:"
@@ -10414,7 +10414,7 @@
 		"DOTA_Tooltip_ability_dark_willow_shadow_realm_Lore"				"Тое, чаго ты ня бачыш, напэўна табе нашкодзіць."
 		"DOTA_Tooltip_ability_dark_willow_shadow_realm_scepter_description" "Атака не перарывае дзеяньне здольнасьці, і да ейнага заканчэньня кожная атака будзе наносіць дадатковую шкоду, што залежыць ад часу знаходжаньня ў сьвеце ценяў."
 		"DOTA_Tooltip_ability_dark_willow_shadow_realm_Note0"				"Зьбівае з мэты снарады, накіраваныя ва ўладальніка здольнасьці."
-		"DOTA_Tooltip_ability_dark_willow_shadow_realm_Note1"				"Дазваляе праходзіць праз іншых істотаў."
+		"DOTA_Tooltip_ability_dark_willow_shadow_realm_Note1"				"Дазваляе праходзіць празь іншых істотаў."
 		"DOTA_Tooltip_ability_dark_willow_shadow_realm_Note2"				"Здольнасьці, што дзейнічаюць толькі на бачных ворагаў, не ўплываюць на багатыра пад эфэктам гэтае здольнасьці."
 		"DOTA_Tooltip_ability_dark_willow_shadow_realm_duration"						"ПРАЦЯГЛАСЬЦЬ:"
 		"DOTA_Tooltip_ability_dark_willow_shadow_realm_damage"							"МАКСЫМАЛЬНАЯ ШКОДА:"
@@ -10689,7 +10689,7 @@
 		"DOTA_Tooltip_modifier_mars_gods_rebuke_slow_Description"					"Хуткасьць перасоўваньня зьніжаная на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%"
 		
 		"DOTA_Tooltip_ability_mars_bulwark"								"Bulwark"
-		"DOTA_Tooltip_ability_mars_bulwark_Description"					"Багатыр блякуе сваім шчытом частку фізычнай шкоды ад атак, што наносяцца сьпераду і з бакоў.<br><br>Здольнасьць можна ўключыць, забараніўшы багатыру атакаваць і змусіўшы яго глядзець у пэўным кірунку. Пры гэтым ён перасоўваецца павольней, можа праходзіць праз істотаў і накіроўвае на сябе %redirect_chance%%% снарадаў атак па саюзьніках."
+		"DOTA_Tooltip_ability_mars_bulwark_Description"					"Багатыр блякуе сваім шчытом частку фізычнай шкоды ад атак, што наносяцца сьпераду і з бакоў.<br><br>Здольнасьць можна ўключыць, забараніўшы багатыру атакаваць і змусіўшы яго глядзець у пэўным кірунку. Пры гэтым ён перасоўваецца павольней, можа праходзіць празь істотаў і накіроўвае на сябе %redirect_chance%%% снарадаў атак па саюзьніках."
         "DOTA_Tooltip_ability_mars_bulwark_scepter_description"		    "Калі здольнасьць уключаная, па баках ад уладальніка зьяўляюцца %soldier_count% няўразьлівыя жаўнеры. Яны перасоўваюцца разам зь ім і атакуюць ворагаў, наносячы павялічаную шкоду ўладальніка, запавольваючы ахвяр і адштурхваючы іх. Кожнага ворага можа атакаваць толькі адзін жаўнер."
 		"DOTA_Tooltip_ability_mars_bulwark_Lore"						"Толькі дурні лічаць, што ім па сілах біцца з богам вайны твар у твар."
 		"DOTA_Tooltip_ability_mars_bulwark_Note0"						"Актывацыя здольнасьці перахоплівае снарады, што ляцяць у саюзьнікаў, якія знаходзяцца ў шырокім конусе ззаду багатыра ці ў радыюсе 100 ад яго."
@@ -10707,7 +10707,7 @@
 		"DOTA_Tooltip_modifier_mars_bulwark_Description"				"Зьмяншае фізычную шкоду ад атак сьпераду на %dMODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE%%% і з бакоў, але ў два разы слабей."
 
 		"DOTA_Tooltip_modifier_mars_bulwark_active"						"Актыўная Bulwark"
-		"DOTA_Tooltip_modifier_mars_bulwark_active_Description"			"Багатыр павольней перасоўваецца, ня можа паварочвацца, праходзіць праз істотаў і накіроўвае на сябе варожыя снарады ад атак."
+		"DOTA_Tooltip_modifier_mars_bulwark_active_Description"			"Багатыр павольней перасоўваецца, ня можа паварочвацца, праходзіць празь істотаў і накіроўвае на сябе варожыя снарады ад атак."
 
 		"DOTA_Tooltip_modifier_mars_bulwark_soldier_thinker"				"Жаўнеры Bulwark"
 		"DOTA_Tooltip_modifier_mars_bulwark_soldier_thinker_Description"	"Жаўнеры наносяць поўную шкоду ўладальніка, павялічаную на 75, ужываючы эфэкты ягонай атакі і на 1 сэкунду запавольваючы ахвяр на 30%%. Кожнага ворага можа атакаваць толькі адзін жаўнер."
@@ -10993,14 +10993,14 @@
 		"DOTA_Tooltip_modifier_hoodwink_bushwhack_trap_Description"		"Знаходзіцца ў сетцы-пастцы. Каб вызваліць, зьнішчыце дрэва з пасткай."
 
 		"DOTA_Tooltip_ability_hoodwink_scurry"							"Scurry"
-		"DOTA_Tooltip_ability_hoodwink_scurry_Description"				"Ненадоўга паскарае перасоўваньне і дазваляе праходзіць праз істотаў і дрэвы. На час дзеяньня таксама множыць шанец перанакіраваньня атакі ад Mistwoods Wayfarer на %evasion_multiplier%."
+		"DOTA_Tooltip_ability_hoodwink_scurry_Description"				"Ненадоўга паскарае перасоўваньне і дазваляе праходзіць празь істотаў і дрэвы. На час дзеяньня таксама множыць шанец перанакіраваньня атакі ад Mistwoods Wayfarer на %evasion_multiplier%."
 		"DOTA_Tooltip_ability_hoodwink_scurry_Facet_hoodwink_hunter"	"Актывацыя Scurry павялічвае дальнасьць атакі і ўжываньня заклёнаў."
 		"DOTA_Tooltip_ability_hoodwink_scurry_Lore"						"У гаі Тома'кан няма ні норкі, ні галінкі, куды не дацягнуліся б лапкі Прайдзісьветкі."
 		"DOTA_Tooltip_ability_hoodwink_scurry_movement_speed_pct"		"%ДАД. ХУТКАСЬЦЬ ПЕРАСОЎВАНЬНЯ:"
 		"DOTA_Tooltip_ability_hoodwink_scurry_duration"					"ПРАЦЯГЛАСЬЦЬ:"		
 
 		"DOTA_Tooltip_modifier_hoodwink_scurry_active"					"Scurry"
-		"DOTA_Tooltip_modifier_hoodwink_scurry_active_Description"		"Хуткасьць перасоўваньня павялічаная на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%, дальнасьць атакі і заклёнаў павялічаная на %dMODIFIER_PROPERTY_ATTACK_RANGE_BONUS%. Можа праходзіць праз істотаў і дрэвы."
+		"DOTA_Tooltip_modifier_hoodwink_scurry_active_Description"		"Хуткасьць перасоўваньня павялічаная на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%, дальнасьць атакі і заклёнаў павялічаная на %dMODIFIER_PROPERTY_ATTACK_RANGE_BONUS%. Можа праходзіць празь істотаў і дрэвы."
 
 		"DOTA_Tooltip_Ability_hoodwink_mistwoods_wayfarer"						"Mistwoods Wayfarer"
 		"DOTA_Tooltip_Ability_hoodwink_mistwoods_wayfarer_Description"			"Калі ўладальніка здольнасьці атакуюць, ён можа перанакіраваць атаку на бліжэйшае дрэва."
@@ -11484,7 +11484,7 @@
 		"DOTA_Tooltip_Ability_muerta_dead_shot_Description"						"Багатыр выпускае прывідную кулю ў ворага ці ў дрэва. Дасягнуўшы мэты, куля нанясе ёй шкоду і ненадоўга запаволіць яе, пасьля чаго зрыкашэціць ва ўказаным кірунку.<br><br>Рыкашэт наносіць шкоду ўсім істотам на шляху і спыняецца пры трапляньні ў багатыра, накладаючы на ахвяру страх, ад чаго тая бяжыць у кірунку рыкашэту."
 		"DOTA_Tooltip_Ability_muerta_dead_shot_Facet_muerta_slingshot"			"Трапляньне рыкашэтам па багатыры павялічвае шанец спрацоўваньня здольнасьці Gunslinger у %gunslinger_buffed_chance_multiplier% разы на %gunslinger_buffed_chance_duration% сэк."
 		"DOTA_Tooltip_Ability_muerta_dead_shot_scepter_Description"				"Павялічвае шкоду здольнасьці. Пасьля рыкашэту куля пашыраецца і накладае страх на ўсіх варожых багатыроў на сваім шляху, праходзячы іх наскрозь."
-		"DOTA_Tooltip_ability_muerta_dead_shot_Note0"							"Вораг пад дзеяньнем страху праходзіць праз істотаў, і яго нельга запаволіць."
+		"DOTA_Tooltip_ability_muerta_dead_shot_Note0"							"Вораг пад дзеяньнем страху праходзіць празь істотаў, і яго нельга запаволіць."
 		"DOTA_Tooltip_ability_muerta_dead_shot_Note1"							"Дальнасьць рыкашэту — памножаная на %ricochet_distance_multiplier% дальнасьць ужываньня здольнасьці."
 		"DOTA_Tooltip_ability_muerta_dead_shot_Note2"							"Куля зрыкашэціць, нават калі мэта неўспрымальная да магіі."
 		"DOTA_Tooltip_Ability_muerta_dead_shot_Lore"							"Цьвёрдая рука і вечнасьць трэнаваньняў — залог віртуознай стральбы, непадуладнай сьмяротнаму розуму."
@@ -11514,7 +11514,7 @@
 		
 
 		"DOTA_Tooltip_Ability_muerta_pierce_the_veil"							"Pierce the Veil"
-		"DOTA_Tooltip_Ability_muerta_pierce_the_veil_Description"				"Багатыр прымае бесьцялесную форму, атрымліваючы бонус да базавай шкоды і магчымасьць праходзіць праз істотаў.<br><br>Пасіўна дазваляе багатыру рабіць атакі ў бесьцялеснай форме і атакаваць бесьцялесных істотаў. Калі багатыр ці ягоная мэта бесьцялесныя, уся шкода ад ягоных атак робіцца магічнай, а фізычны вампірызм лічыцца вампірызмам заклёнамі.<br><br>ТЫП РАЗЬВЕЙВАНЬНЯ: нармальнае"
+		"DOTA_Tooltip_Ability_muerta_pierce_the_veil_Description"				"Багатыр прымае бесьцялесную форму, атрымліваючы бонус да базавай шкоды і магчымасьць праходзіць празь істотаў.<br><br>Пасіўна дазваляе багатыру рабіць атакі ў бесьцялеснай форме і атакаваць бесьцялесных істотаў. Калі багатыр ці ягоная мэта бесьцялесныя, уся шкода ад ягоных атак робіцца магічнай, а фізычны вампірызм лічыцца вампірызмам заклёнамі.<br><br>ТЫП РАЗЬВЕЙВАНЬНЯ: нармальнае"
 		"DOTA_Tooltip_Ability_muerta_pierce_the_veil_Lore"						"Зайшоўшы за заслону духаў, Muerta скідае сваю цялесную абалонку і абрушвае на ворагаў лютасьць праклятых."
 		"DOTA_Tooltip_Ability_muerta_pierce_the_veil_transform_duration"		"ПРАЦЯГЛАСЬЦЬ ПЕРАТВАРЭНЬНЯ:"
 		"DOTA_Tooltip_Ability_muerta_pierce_the_veil_duration"					"ПРАЦЯГЛАСЬЦЬ ЭФЭКТУ:"
@@ -11603,7 +11603,7 @@
 		"DOTA_Tooltip_ability_ringmaster_tame_the_beasts_crack_Description"			"*ЛЯСЬ*"
 
 		"DOTA_Tooltip_ability_ringmaster_the_box"							"Escape Act"
-		"DOTA_Tooltip_ability_ringmaster_the_box_Description"				"Ненадоўга зьмяшчае ўладальніка ці саюзнага багатыра ў перасоўную пазапрасторавую скрыню, што дазваляе мэце праходзіць праз істотаў, а таксама павялічвае ейную хуткасьць перасоўваньня і супраціў магіі і запавольваньням. Апроч таго, багатыра ўнутры скрыні нельга абраць мэтай, але сам ён ня можа атакаваць, ужываць здольнасьці ці карыстацца прадметамі. Скрыня адчыніцца заўчасна, калі апынецца па-за пачатковай вобласьцю." 
+		"DOTA_Tooltip_ability_ringmaster_the_box_Description"				"Ненадоўга зьмяшчае ўладальніка ці саюзнага багатыра ў перасоўную пазапрасторавую скрыню, што дазваляе мэце праходзіць празь істотаў, а таксама павялічвае ейную хуткасьць перасоўваньня і супраціў магіі і запавольваньням. Апроч таго, багатыра ўнутры скрыні нельга абраць мэтай, але сам ён ня можа атакаваць, ужываць здольнасьці ці карыстацца прадметамі. Скрыня адчыніцца заўчасна, калі апынецца па-за пачатковай вобласьцю." 
 		"DOTA_Tooltip_ability_ringmaster_the_box_scepter_description"		"Здольнасьць мае %max_charges% зарады. Скрыня, што адчынілася, выпускае вакол сябе кінжалы ад здольнасьці Impalement Arts, а таксама наносіць шкоду ворагам вакол."
 		"DOTA_Tooltip_ability_ringmaster_the_box_Lore"				"Дасьведчаны асыстэнт разумее, што ўнутры скрыні яму няма чаго баяцца. Пачаткоўцаў жа... чакае куды больш змрочны лёс." 
 		"DOTA_Tooltip_ability_ringmaster_the_box_move_speed"			"%ДАД. ХУТКАСЬЦЬ ПЕРАСОЎВАНЬНЯ:"
@@ -11807,7 +11807,7 @@
 
 		"DOTA_Tooltip_ability_kez_falcon_rush"						"Falcon Rush"
 		"DOTA_Tooltip_ability_kez_falcon_rush_Lore"					"Гэтая старажытная тэхніка Шода, што ўжываецца супраць паветраных супраціўнікаў, закліканая перахапіць ініцыятыву нанясеньнем мноства ўдараў за адзін узмах крылаў ахвяры, што панікуе."
-		"DOTA_Tooltip_ability_kez_falcon_rush_Description"			"Багатыр атрымлівае магчымасьць імкліва зблізіцца з мэтай атакі, і кожны ягоны ўдар паўтараецца пасьля кароткай затрымкі. Падчас дзеяньня гэтае здольнасьці багатыр праходзіць праз іншых істотаў і атрымлівае супраціў запавольваньням."
+		"DOTA_Tooltip_ability_kez_falcon_rush_Description"			"Багатыр атрымлівае магчымасьць імкліва зблізіцца з мэтай атакі, і кожны ягоны ўдар паўтараецца пасьля кароткай затрымкі. Падчас дзеяньня гэтае здольнасьці багатыр праходзіць празь іншых істотаў і атрымлівае супраціў запавольваньням."
 		"DOTA_Tooltip_ability_kez_falcon_rush_Note0"				"Не спрацоўвае ад пабудоваў."
 		"DOTA_Tooltip_ability_kez_falcon_rush_duration"				"ПРАЦЯГЛАСЬЦЬ:"
 		"DOTA_Tooltip_ability_kez_falcon_rush_rush_range"			"МАКС. ДАЛЬНАСЬЦЬ ЗБЛІЖЭНЬНЯ:"
@@ -14556,7 +14556,7 @@
 		
 		"DOTA_Tooltip_Ability_roshan_grab_and_throw"					"Throw"
 		"DOTA_Tooltip_Ability_roshan_grab_and_throw_Description"		"Рашан люта раскідвае багатыроў, што трапілі яму пад ногі падчас пераходу з аднаго логава ў іншае. Па прызямленьні ахвяра аглушаецца на %stun_duration% сэк. і атрымлівае шкоду, што павялічваецца з кожным багатыром, адкінутым за адзін цыкль пераходу паміж логавамі."
-		"DOTA_Tooltip_Ability_roshan_grab_and_throw_Note0"				"Кірунак кідка залежыць ад таго, з якога боку ад Рашана быў багатыр."
+		"DOTA_Tooltip_Ability_roshan_grab_and_throw_Note0"				"Кірунак кідка залежыць ад таго, зь якога боку ад Рашана быў багатыр."
 		"DOTA_Tooltip_Ability_roshan_grab_and_throw_damage"				"ШКОДА:"
 		"DOTA_Tooltip_Ability_roshan_grab_and_throw_damage_per_combo"	"ДАД. ШКОДА ЗА КІДОК:"
 		"DOTA_Tooltip_Ability_roshan_grab_and_throw_damage_growth_curr_hp_pct"		"%ШКОДА АД ЗДАРОЎЯ ЗА ХВІЛІНУ ГУЛЬНІ:"
@@ -15353,7 +15353,7 @@
         "DOTA_Tooltip_modifier_item_overwhelming_blink_debuff"			        "Overwhelming Blink"
         "DOTA_Tooltip_modifier_item_overwhelming_blink_debuff_Description"      "Атрымлівае пэрыядычную шкоду. Хуткасьць перасоўваньня зьменшаная на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%, хуткасьць атакі зьменшаная на %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%."
 
-		"DOTA_Tooltip_ability_item_swift_blink_Description"         			"<h1>Актыўнае: Swift Blink</h1> Імгненна перамяшчае да ўказанай кропкі на адлегласьці да %blink_range%.<br><br>Пасьля перамяшчэньня ўладальнік на %duration% сэк. атрымлівае +%bonus_movement%%% да хуткасьці перасоўваньня, +%bonus_agi_active% да спрыту і можа праходзіць праз істотаў.<br><br>Прадмет нельга скарыстаць, калі апошнія %blink_damage_cooldown% сэк. ягоны ўладальнік атрымліваў шкоду ад варожых багатыроў ці Рашана."
+		"DOTA_Tooltip_ability_item_swift_blink_Description"         			"<h1>Актыўнае: Swift Blink</h1> Імгненна перамяшчае да ўказанай кропкі на адлегласьці да %blink_range%.<br><br>Пасьля перамяшчэньня ўладальнік на %duration% сэк. атрымлівае +%bonus_movement%%% да хуткасьці перасоўваньня, +%bonus_agi_active% да спрыту і можа праходзіць празь істотаў.<br><br>Прадмет нельга скарыстаць, калі апошнія %blink_damage_cooldown% сэк. ягоны ўладальнік атрымліваў шкоду ад варожых багатыроў ці Рашана."
         "DOTA_Tooltip_ability_item_swift_blink_Lore"                           "Лязо мастацкае працы, здольнае прадказваць рухі ўладальніка і дапамагаць яму."
         "DOTA_Tooltip_ability_item_swift_blink_Note0"                           "Калі ўжыць на сябе, перамесьціць у бок саюзнага фантану."
         "DOTA_Tooltip_ability_item_swift_blink_bonus_agility"			        "+$agi"
@@ -15972,7 +15972,7 @@
 		"DOTA_Tooltip_modifier_item_moon_shard_consumed_Description_Dashboard"	"Ад паглынутага Moon Shard павялічаныя хуткасьць атакі і радыюс агляду ўначы."
 
 
-		"DOTA_Tooltip_ability_item_invis_sword_Description"						"<h1>Актыўнае: Shadow Walk</h1>Робіць багатыра нябачным на %windwalk_duration% сэк. ці да моманту, калі ён зробіць атаку ці ўжыве здольнасьць. Таксама павялічвае хуткасьць перасоўваньня на %windwalk_movement_speed%%% і дазваляе праходзіць праз істотаў. <br><br>Атака, што перарывае нябачнасьць, дадаткова нанясе %windwalk_bonus_damage% фізычнай шкоды."
+		"DOTA_Tooltip_ability_item_invis_sword_Description"						"<h1>Актыўнае: Shadow Walk</h1>Робіць багатыра нябачным на %windwalk_duration% сэк. ці да моманту, калі ён зробіць атаку ці ўжыве здольнасьць. Таксама павялічвае хуткасьць перасоўваньня на %windwalk_movement_speed%%% і дазваляе праходзіць празь істотаў. <br><br>Атака, што перарывае нябачнасьць, дадаткова нанясе %windwalk_bonus_damage% фізычнай шкоды."
 		"DOTA_Tooltip_ability_item_invis_sword_Lore"						"Клінок загінулага караля дазваляе перасоўвацца непрыкметна і наносіць удар зь ценю."
 		"DOTA_Tooltip_ability_item_invis_sword_Note0"							"Затрымка перад нябачнасьцю — %windwalk_fade_time% сэк."
 		"DOTA_Tooltip_ability_item_invis_sword_Note1"							"Калі нябачнасьць скончыцца без атакі, дадатковая шкода будзе страчаная."
@@ -15982,9 +15982,9 @@
 		"DOTA_Tooltip_ability_item_invis_sword_bonus_attack_speed"				"+$attack"
 
 		"DOTA_Tooltip_modifier_item_invisibility_edge_windwalk"				"Shadow Walk"
-		"DOTA_Tooltip_modifier_item_invisibility_edge_windwalk_Description"	"Нябачны, нібы вецер. Хуткасьць перасоўваньня павялічаная на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%, таксама вы можаце праходзіць праз істотаў. Калі вы перарвеце нябачнасьць атакай, то яна нанясе 175 дадатковай шкоды."
+		"DOTA_Tooltip_modifier_item_invisibility_edge_windwalk_Description"	"Нябачны, нібы вецер. Хуткасьць перасоўваньня павялічаная на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%, таксама вы можаце праходзіць празь істотаў. Калі вы перарвеце нябачнасьць атакай, то яна нанясе 175 дадатковай шкоды."
 
-		"DOTA_Tooltip_ability_item_silver_edge_Description"						"<h1>Актыўнае: Shadow Walk</h1>Робіць багатыра нябачным на %windwalk_duration% сэк. ці да моманту, калі ён зробіць атаку ці ўжыве здольнасьць. Таксама павялічвае хуткасьць перасоўваньня на %windwalk_movement_speed%%% і дазваляе праходзіць праз істотаў. <br><br>Атака, што перапыніла нябачнасьць, нанясе %windwalk_bonus_damage% дадатковай шкоды, адключыць пасіўныя здольнасьці ахвяры і зьнізіць ейную максымальную хуткасьць перасоўваньня да %max_movement_speed%. Працягласьць: %backstab_duration% сэк."
+		"DOTA_Tooltip_ability_item_silver_edge_Description"						"<h1>Актыўнае: Shadow Walk</h1>Робіць багатыра нябачным на %windwalk_duration% сэк. ці да моманту, калі ён зробіць атаку ці ўжыве здольнасьць. Таксама павялічвае хуткасьць перасоўваньня на %windwalk_movement_speed%%% і дазваляе праходзіць празь істотаў. <br><br>Атака, што перапыніла нябачнасьць, нанясе %windwalk_bonus_damage% дадатковай шкоды, адключыць пасіўныя здольнасьці ахвяры і зьнізіць ейную максымальную хуткасьць перасоўваньня да %max_movement_speed%. Працягласьць: %backstab_duration% сэк."
 		"DOTA_Tooltip_ability_item_silver_edge_bonus_damage"				"+$damage"
 		"DOTA_Tooltip_ability_item_silver_edge_bonus_attack_speed"			"+$attack"
 		//"DOTA_Tooltip_ability_item_silver_edge_bonus_strength"                "+$str"
@@ -15995,7 +15995,7 @@
 		"DOTA_Tooltip_ability_item_silver_edge_Lore"						"Зваліўшы несправядлівага ўладара, гэты клінок толькі разьвязаў грамадзянскую вайну."
 
 		"DOTA_Tooltip_modifier_item_silver_edge_windwalk"	"Shadow Walk"
-		"DOTA_Tooltip_modifier_item_silver_edge_windwalk_Description"	"Багатыр нябачны і можа праходзіць праз іншых істотаў. Перасоўваньне паскоранае на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%. Атака здыме нябачнасьць, нанясе мэце %dMODIFIER_PROPERTY_TOOLTIP% дадатковай шкоды, адключыць ейныя пасіўныя здольнасьці і зьнізіць ейную максымальную хуткасьць перасоўваньня да %max_movement_speed%."
+		"DOTA_Tooltip_modifier_item_silver_edge_windwalk_Description"	"Багатыр нябачны і можа праходзіць празь іншых істотаў. Перасоўваньне паскоранае на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%. Атака здыме нябачнасьць, нанясе мэце %dMODIFIER_PROPERTY_TOOLTIP% дадатковай шкоды, адключыць ейныя пасіўныя здольнасьці і зьнізіць ейную максымальную хуткасьць перасоўваньня да %max_movement_speed%."
 		"DOTA_Tooltip_modifier_silver_edge_debuff"		"Атака Shadow Walk"
 		"DOTA_Tooltip_modifier_silver_edge_debuff_Description"		"Пасіўныя здольнасьці адключаныя, хуткасьць перасоўваньня ня можа быць вышэй за %dMODIFIER_PROPERTY_MOVESPEED_ABSOLUTE_MAX%."
 
@@ -16452,7 +16452,7 @@
 		"DOTA_Tooltip_ability_item_cornucopia_bonus_mana_regen"				"+$mana_regen"
 		"DOTA_Tooltip_ability_item_cornucopia_bonus_damage"					"+$damage"
 
-		"DOTA_Tooltip_ability_item_phase_boots_Description"						"<h1>Актыўнае: Phase</h1> Павялічвае хуткасьць перасоўваньня на %phase_movement_speed%%% для багатыроў бліжняга бою і на %phase_movement_speed_range%%% для багатыроў далёкага бою, а таксама дазваляе праходзіць праз істотаў і паварочвацца хутчэй. Дзейнічае %phase_duration% сэк.\nБонусы да хуткасьці перасоўваньня ад некалькіх пар ботаў не складаюцца."
+		"DOTA_Tooltip_ability_item_phase_boots_Description"						"<h1>Актыўнае: Phase</h1> Павялічвае хуткасьць перасоўваньня на %phase_movement_speed%%% для багатыроў бліжняга бою і на %phase_movement_speed_range%%% для багатыроў далёкага бою, а таксама дазваляе праходзіць празь істотаў і паварочвацца хутчэй. Дзейнічае %phase_duration% сэк.\nБонусы да хуткасьці перасоўваньня ад некалькіх пар ботаў не складаюцца."
 
 		"DOTA_Tooltip_ability_item_phase_boots_Lore"							"Боты, што дазваляюць уладальніку падарожнічаць паміж пластамі рэальнасьці."
 		"DOTA_Tooltip_ability_item_phase_boots_bonus_damage_melee"					"+да шкоды (БЛІЖНІ БОЙ)"
@@ -17841,7 +17841,7 @@
 		"DOTA_Tooltip_Ability_item_divine_regalia_broken_Lore"			"Яно не сьцярпела няўдачы."
 
 		"DOTA_Tooltip_Ability_item_sisters_shroud_Description"				"<h1>Пасіўнае: Veiled</h1>Калі здароўе ўладальніка падае ніжэй за %hp_threshold%%%, ён на %max_duration% сэк. атрымлівае бонус, што дае +%evasion_max%%% да ўхіленьня. Кожны раз, калі ўладальнік пасьпяхова ўхіляецца ад атакі, гэты бонус зьніжаецца на %evasion_loss%%% ад цяперашняга значэньня.\n<h1>Пасіўнае: Last Caress</h1>Заклён Veiled перазараджаецца, толькі калі ўладальнік забівае варожага багатыра ці гіне сам."
-		"DOTA_Tooltip_Ability_item_sisters_shroud_Lore"				"Покрыва з саркафагу першай з Сёстраў."
+		"DOTA_Tooltip_Ability_item_sisters_shroud_Lore"				"Покрыва з саркафагу першай зь Сёстраў."
 		"DOTA_Tooltip_Ability_item_sisters_shroud_Note0"					"Эфэкт не актывуецца ад шкоды, нанесенай істотамі, што не падкантрольныя гульцам"
 		"DOTA_Tooltip_modifier_item_sisters_shroud_buff"					"Veiled"
 		"DOTA_Tooltip_modifier_item_sisters_shroud_buff_Description"		"Ухіленьне павялічанае на %dMODIFIER_PROPERTY_EVASION_CONSTANT%%%."
@@ -17871,9 +17871,9 @@
 		"DOTA_Tooltip_Ability_item_enchanters_bauble_Description"				"<h1>Пасіўнае: Enchant</h1> Павялічвае бонусы ад чараў нэўтральнага прадмету на %enchantment_bonus_base%%%. З кожным наступным стварэньнем гэтага прадмету бонусы павялічваюцца яшчэ на %enchantment_bonus_growth%%%."
 		"DOTA_Tooltip_Ability_item_enchanters_bauble_current_bonus"				"%БЯГУЧАЕ ПАВЕЛІЧЭНЬНЕ БОНУСАЎ:"
 
-		"DOTA_Tooltip_Ability_item_idol_of_screeauk_Description"			"<h1>Актыўнае: False Flight</h1> Павялічвае супраціў запавольваньням на %slow_resist%%%, дазваляе праходзіць праз істотаў і дае +%evasion%%% да ўхіленьня. Працягласьць: %duration% сэк."
+		"DOTA_Tooltip_Ability_item_idol_of_screeauk_Description"			"<h1>Актыўнае: False Flight</h1> Павялічвае супраціў запавольваньням на %slow_resist%%%, дазваляе праходзіць празь істотаў і дае +%evasion%%% да ўхіленьня. Працягласьць: %duration% сэк."
 		"DOTA_Tooltip_modifier_idol_of_screeauk"							"Idol of Scree'auk"
-		"DOTA_Tooltip_modifier_idol_of_screeauk_Description"				"Павялічаныя супраціў запавольваньням і ўхіленьне. Можа праходзіць праз іншых істотаў."
+		"DOTA_Tooltip_modifier_idol_of_screeauk_Description"				"Павялічаныя супраціў запавольваньням і ўхіленьне. Можа праходзіць празь іншых істотаў."
 
 		"DOTA_Tooltip_Ability_item_flayers_bota_Description"				"<h1>Актыўнае: Bloodthirst</h1> Павялічвае базавую шкоду ўладальніка на %base_damage%%%, а хуткасьць ягонай атакі — на %attack_speed%. Працягласьць: %duration% сэк.\n\n<h1>Пасіўнае: Bloodrush</h1>Перазарадка актыўнага заклёну скінецца, калі ў радыюсе %death_radius% ад уладальніка загіне варожы багатыр."
 		"DOTA_Tooltip_modifier_flayers_bota_active"							"Flayer's Bota"

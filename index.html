@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="be-tarask">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dota 2 па-беларуску · стан перакладу</title>
+<meta name="description" content="Стан перакладу Dota 2 на беларускую мову — тарашкевіца.">
+<style>
+  :root{
+    --bg:#0a0c10; --card:#141922; --card2:#171d27; --deep:#0b0f16;
+    --line:#232b38; --line2:#2f3a4b;
+    --tx:#e8edf5; --tx2:#9aa7ba; --tx3:#647287; --tx4:#4a5568;
+    --g1:#f0b429; --g2:#5ee68a; --g3:#3dd6c4;
+    --idle:#39445a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:
+      radial-gradient(1100px 620px at 12% -8%, #1b2436 0%, transparent 62%),
+      radial-gradient(900px 520px at 92% 4%, #17282a 0%, transparent 58%),
+      var(--bg);
+    background-attachment:fixed;
+    color:var(--tx);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    min-height:100vh; padding:0 20px 70px; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:920px;margin:0 auto}
+  ::selection{background:rgba(94,230,138,.24)}
+
+  /* ── шапка ─────────────────────────── */
+  header{padding:64px 0 30px;text-align:center}
+  .kicker{
+    display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--tx3);border:1px solid var(--line);border-radius:999px;
+    padding:6px 15px;margin-bottom:20px;background:rgba(255,255,255,.02)
+  }
+  h1{
+    font-size:clamp(30px,6vw,50px);font-weight:800;letter-spacing:-.025em;line-height:1.12;
+    background:linear-gradient(100deg,var(--tx) 18%,var(--g1) 58%,var(--g2) 92%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .sub{color:var(--tx2);margin-top:13px;font-size:17px}
+
+  /* ── укладкі ───────────────────────── */
+  .tabs{display:flex;gap:6px;justify-content:center;margin:26px 0 30px;flex-wrap:wrap}
+  .tab{
+    appearance:none;border:1px solid var(--line);background:var(--card);color:var(--tx2);
+    font:600 15px/1 inherit;padding:11px 20px;border-radius:11px;cursor:pointer;transition:.2s;
+    display:inline-flex;align-items:center;gap:9px
+  }
+  .tab:hover{border-color:var(--line2);color:var(--tx)}
+  .tab[aria-selected="true"]{
+    background:linear-gradient(150deg,var(--card2),var(--card));
+    border-color:var(--g2);color:var(--g2);
+    box-shadow:0 0 0 1px rgba(94,230,138,.14),0 8px 26px -14px var(--g2)
+  }
+  .tab svg{width:16px;height:16px;fill:currentColor;flex:none;pointer-events:none}
+  .tab span{pointer-events:none}
+  .tab:focus-visible{outline:2px solid var(--g3);outline-offset:2px}
+  .panel[hidden]{display:none!important}
+  .panel{animation:fade .32s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+
+  /* ── галоўны блёк ──────────────────── */
+  .hero{
+    background:linear-gradient(160deg,var(--card2),var(--card));
+    border:1px solid var(--line);border-radius:20px;padding:32px 30px 28px;margin-bottom:16px;
+    box-shadow:0 20px 50px -28px #000;position:relative;overflow:hidden
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0 0 auto;height:1px;
+    background:linear-gradient(90deg,transparent,rgba(94,230,138,.5),transparent)
+  }
+  .hero-top{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .hero-lbl{color:var(--tx2);font-size:15px}
+  .big{
+    font-size:clamp(44px,11vw,74px);font-weight:800;line-height:1;letter-spacing:-.035em;
+    background:linear-gradient(92deg,var(--g1),var(--g2));
+    -webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums
+  }
+  .bar{height:16px;border-radius:999px;background:var(--deep);border:1px solid var(--line);overflow:hidden;margin-top:19px}
+  .fill{
+    height:100%;width:0;border-radius:999px;
+    background:linear-gradient(90deg,var(--g1),var(--g3) 55%,var(--g2));
+    transition:width 1.5s cubic-bezier(.16,1,.3,1);box-shadow:0 0 22px -3px var(--g2);
+    position:relative;overflow:hidden
+  }
+  .fill::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(90deg,transparent,rgba(255,255,255,.28),transparent);
+    transform:translateX(-100%);animation:sheen 3.4s ease-in-out 1.5s infinite
+  }
+  @keyframes sheen{0%{transform:translateX(-100%)}55%,100%{transform:translateX(240%)}}
+  .hero-foot{display:flex;justify-content:space-between;color:var(--tx3);font-size:13px;margin-top:11px;flex-wrap:wrap;gap:8px}
+
+  /* ── тройка карт ───────────────────── */
+  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:32px}
+  @media(max-width:700px){.trio{grid-template-columns:1fr}}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 20px 18px;transition:border-color .2s}
+  .stat:hover{border-color:var(--line2)}
+  .stat .n{
+    font-size:31px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;
+    background:linear-gradient(92deg,var(--g3),var(--g2));
+    -webkit-background-clip:text;background-clip:text;color:transparent
+  }
+  .stat .t{color:var(--tx2);font-size:13.5px;margin-top:5px;line-height:1.45}
+  .mini{height:5px;border-radius:999px;background:var(--deep);overflow:hidden;margin-top:13px;border:1px solid var(--line)}
+  .mini>i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--g3),var(--g2));transition:width 1.5s cubic-bezier(.16,1,.3,1) .15s}
+
+  /* ── сьпіс файлаў ──────────────────── */
+  h2{font-size:12.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--tx3);margin:0 0 13px 4px;font-weight:600;display:flex;align-items:center;gap:9px}
+  h2 span{color:var(--tx4);font-size:12px;letter-spacing:0;text-transform:none}
+  .list{display:flex;flex-direction:column;gap:8px;margin-bottom:32px}
+  .row{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 17px;
+    display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:center;transition:.2s
+  }
+  .row:hover{border-color:var(--line2);transform:translateX(2px)}
+  .nm code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;
+    background:rgba(240,180,41,.09);color:var(--g1);padding:2px 7px;border-radius:6px;border:1px solid rgba(240,180,41,.16)
+  }
+  .ds{color:var(--tx3);font-size:13px;margin-top:4px}
+  .pc{font-weight:700;font-size:16px;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap;color:var(--g2)}
+  .pc.idle{color:var(--tx3);font-size:13px}
+  .lines{color:var(--tx4);font-size:12px;font-variant-numeric:tabular-nums;text-align:right;margin-top:2px}
+  .track{grid-column:1/-1;height:5px;border-radius:999px;background:var(--deep);overflow:hidden;margin-top:9px;border:1px solid var(--line)}
+  .track>i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--g1),var(--g2));transition:width 1.1s cubic-bezier(.16,1,.3,1)}
+  .row.idle{opacity:.6}
+  .row.idle .track>i{background:repeating-linear-gradient(115deg,var(--idle) 0 7px,transparent 7px 14px);width:100%!important}
+
+  /* ── крокі ─────────────────────────── */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:14px}
+  @media(max-width:700px){.steps{grid-template-columns:1fr}}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:19px 19px 17px}
+  .step .i{
+    width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-size:13px;font-weight:700;
+    background:rgba(240,180,41,.1);color:var(--g1);border:1px solid rgba(240,180,41,.2);margin-bottom:11px
+  }
+  .step p{color:var(--tx2);font-size:14px;line-height:1.6}
+  .step code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;color:var(--g1)}
+  .note{background:var(--card);border:1px solid var(--line);border-left:2px solid var(--g1);border-radius:12px;padding:16px 19px;color:var(--tx2);font-size:14px;line-height:1.7}
+  .note b{color:var(--tx)}
+
+  /* ── README ────────────────────────── */
+  .doc{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:34px clamp(20px,4vw,40px);line-height:1.75;color:var(--tx2);overflow-wrap:break-word
+  }
+  .doc h1,.doc h2,.doc h3{color:var(--tx);line-height:1.25;letter-spacing:-.015em}
+  .doc h1{font-size:29px;margin:0 0 16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .doc h2{font-size:20px;margin:34px 0 13px;padding-top:20px;border-top:1px solid var(--line)}
+  .doc h2:first-of-type{border-top:0;padding-top:0}
+  .doc h3{font-size:16px;margin:22px 0 9px}
+  .doc p{margin:12px 0}
+  .doc strong{color:var(--tx);font-weight:650}
+  .doc em{color:var(--g3);font-style:italic}
+  .doc a{color:var(--g2);text-decoration:none;border-bottom:1px solid rgba(94,230,138,.28)}
+  .doc a:hover{border-bottom-color:var(--g2)}
+  .doc ul,.doc ol{margin:12px 0 12px 22px}
+  .doc li{margin:6px 0}
+  .doc li::marker{color:var(--tx4)}
+  .doc code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;background:rgba(240,180,41,.08);color:var(--g1);padding:2px 6px;border-radius:5px;border:1px solid rgba(240,180,41,.14)}
+  .doc pre{background:var(--deep);border:1px solid var(--line);border-radius:11px;padding:15px 17px;overflow-x:auto;margin:15px 0}
+  .doc pre code{background:0;border:0;padding:0;color:var(--tx2);font-size:12.5px;line-height:1.75}
+  .doc hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+  .doc blockquote{border-left:2px solid var(--line2);padding-left:16px;color:var(--tx3);margin:14px 0}
+  .tw{overflow-x:auto;margin:16px 0;border:1px solid var(--line);border-radius:11px}
+  .doc table{border-collapse:collapse;width:100%;font-size:14px}
+  .doc th{background:var(--card2);color:var(--tx3);font-weight:600;font-size:12px;letter-spacing:.05em;text-transform:uppercase;text-align:left;padding:11px 15px;white-space:nowrap}
+  .doc td{padding:10px 15px;border-top:1px solid var(--line);vertical-align:top}
+  .doc table.c3 td:nth-child(n+2),.doc table.c3 th:nth-child(n+2){text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .doc tr:hover td{background:rgba(255,255,255,.017)}
+  .skel{color:var(--tx4);text-align:center;padding:50px 0;font-size:14px}
+
+  /* ── падвал ────────────────────────── */
+  .src{margin-top:46px;text-align:center}
+  .gh{
+    display:inline-flex;align-items:center;gap:11px;padding:14px 26px;border-radius:13px;
+    text-decoration:none;font-weight:650;font-size:15.5px;color:var(--tx);
+    background:linear-gradient(150deg,var(--card2),var(--card));border:1px solid var(--line2);
+    transition:.22s;box-shadow:0 12px 34px -22px #000
+  }
+  .gh:hover{border-color:var(--g2);color:var(--g2);transform:translateY(-2px);box-shadow:0 16px 38px -20px rgba(94,230,138,.4)}
+  .gh svg{width:21px;height:21px;fill:currentColor;flex:none}
+  .src .cap{
+    color:var(--tx4);font-size:13px;line-height:1.75;max-width:470px;margin:15px auto 0
+  }
+  footer{text-align:center;color:var(--tx4);font-size:12.5px;margin-top:40px;line-height:1.9;padding-top:26px;border-top:1px solid var(--line)}
+  #err{display:none;text-align:center;color:var(--tx4);font-size:12.5px;margin-bottom:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="kicker">Тарашкевіца</div>
+    <h1>Dota 2 па-беларуску</h1>
+    <p class="sub">Жывы стан перакладу — лічбы бяруцца проста з рэпазыторыя</p>
+
+    <nav class="tabs" role="tablist" aria-label="Разьдзелы">
+      <button type="button" class="tab" role="tab" id="t-stat" aria-controls="p-stat" aria-selected="true">
+        <svg viewBox="0 0 16 16"><path d="M1.5 14V9h3v5h-3Zm5 0V2h3v12h-3Zm5 0V6h3v8h-3Z"/></svg>
+        <span>Стан перакладу</span>
+      </button>
+      <button type="button" class="tab" role="tab" id="t-doc" aria-controls="p-doc" aria-selected="false">
+        <svg viewBox="0 0 16 16"><path d="M2 2.5A1.5 1.5 0 0 1 3.5 1h6.3L14 5.2v8.3A1.5 1.5 0 0 1 12.5 15h-9A1.5 1.5 0 0 1 2 13.5v-11ZM9.5 2.4v3.1h3.1L9.5 2.4ZM4.8 7.8h6.4v1.1H4.8V7.8Zm0 2.6h6.4v1.1H4.8v-1.1Zm0-5.2h3.1v1.1H4.8V5.2Z"/></svg>
+        <span>Пра мод</span>
+      </button>
+    </nav>
+  </header>
+
+  <div id="err">Сьвежых лічбаў не ўдалося атрымаць — паказана тое, што ўшыта ў старонку.</div>
+
+  <!-- ══ УКЛАДКА: СТАН ══ -->
+  <div class="panel" id="p-stat" role="tabpanel" aria-labelledby="t-stat">
+
+    <section class="hero">
+      <div class="hero-top">
+        <span class="hero-lbl">Перакладзена ўсяго тэксту гульні</span>
+        <span class="big" id="bigPct">—</span>
+      </div>
+      <div class="bar"><div class="fill" id="bigBar"></div></div>
+      <div class="hero-foot">
+        <span id="bigLines">—</span>
+        <span id="patch">—</span>
+      </div>
+    </section>
+
+    <div class="trio">
+      <div class="stat">
+        <div class="n" id="matchPct">—</div>
+        <div class="t">таго, што ты бачыш<br>у кожным матчы</div>
+        <div class="mini"><i id="matchBar"></i></div>
+      </div>
+      <div class="stat">
+        <div class="n" id="doneFiles">—</div>
+        <div class="t">файлаў гатова<br>цалкам ці амаль</div>
+        <div class="mini"><i id="filesBar"></i></div>
+      </div>
+      <div class="stat">
+        <div class="n" id="doneLines">—</div>
+        <div class="t">перакладзеных<br>радкоў тэксту</div>
+        <div class="mini"><i id="linesBar"></i></div>
+      </div>
+    </div>
+
+    <h2>Гатова <span id="cntDone"></span></h2>
+    <div class="list" id="listDone"></div>
+
+    <h2>У працы <span id="cntTodo"></span></h2>
+    <div class="list" id="listTodo"></div>
+
+    <h2>Як паставіць</h2>
+    <div class="steps">
+      <div class="step"><div class="i">1</div><p>Спампуй мод і распакуй архіў.</p></div>
+      <div class="step"><div class="i">2</div><p>Пакладзі тэчку <code>Belarusian&nbsp;Taraskievica</code> ў <code>Minify\mods\</code>.</p></div>
+      <div class="step"><div class="i">3</div><p>Запусьці Minify, адзнач мод у сьпісе і націсьні патч.</p></div>
+    </div>
+    <div class="note">
+      <b>У наладах Dota 2 мова мусіць застацца расейскай</b> — гульня возьме тэкст з моду.
+      На гэтым спатыкаюцца найчасьцей: калі пераключыць мову на ангельскую, беларускага ня будзе.
+      Пасьля кожнага абнаўленьня Dota 2 патч трэба зрабіць нанова.
+    </div>
+  </div>
+
+  <!-- ══ УКЛАДКА: README ══ -->
+  <div class="panel" id="p-doc" role="tabpanel" aria-labelledby="t-doc" hidden>
+    <article class="doc" id="doc"><div class="skel">Апісаньне рыхтуецца…</div></article>
+  </div>
+
+  <div class="src">
+    <a class="gh" id="gh" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+      Зыходны код на GitHub
+    </a>
+    <p class="cap">
+      Тут адкрыты кожны радок перакладу і ўсё, з чаго ён складзены.
+      Можна зазірнуць унутр, знайсьці хібу, прапанаваць лепшае слова —
+      ці проста ўзяць сабе і зрабіць па-свойму.
+    </p>
+  </div>
+
+  <footer>
+    Пераклад — вытворная праца. Арыгінальныя тэксты і гульня належаць Valve&nbsp;Corporation.<br>
+    Гэты мод ня зьвязаны з Valve і не ўхвалены ёю.
+  </footer>
+
+</div>
+
+<script type="text/plain" id="readme-src">
+# Dota 2 па-беларуску · тарашкевіца
+
+Пераклад Dota 2 на беларускую мову. Створана на падставе артаграфіі
+і правілаў тарашкевіцы.
+Мод для [Minify](https://github.com/Egezenn/dota2-minify).
+
+**Гатова 46,1% усяго тэксту гульні — і 97,8% таго, што ты бачыш у кожным матчы.**
+
+---
+
+## Што ўжо працуе
+
+Усё, з чым гулец сутыкаецца ў звычайнай гульні:
+
+- **інтэрфэйс** — мэню, налады, крама, гільдыі, баявыя пропускі, скарбніцы;
+- **здольнасьці** — 11 831 радок апісаньняў, эфэктаў, талентаў і аспэктаў;
+- **падказкі** ў загрузачным экране і слоўнік навічка;
+- **гісторыі багатыроў** — усе 63;
+- **чат, статус у Steam, тайнікі, гільдыі**;
+- **сэзонныя рэжымы** — Survivors, Artillery, Bingo, Monster Hunter, Дзівосы Квартэры.
+
+## Прагрэс
+
+| Файл | Радкоў | Гатова |
+|---|---:|---:|
+| `abilities` — здольнасьці, таленты, аспэкты | 11 831 | **99,6%** |
+| `dota` — увесь інтэрфэйс гульні | 38 606 | **97,2%** |
+| `gameui` — сыстэмнае мэню і налады | 620 | **95,3%** |
+| `tips` — падказкі загрузкі | 493 | **100%** |
+| `hero_lore` — гісторыі багатыроў | 63 | **100%** |
+| `richpresence` — статус у Steam | 114 | **100%** |
+| `chat` — чат | 10 | **100%** |
+| `quartero` — Дзівосы Квартэры | 60 | **100%** |
+| `novels/seasonal` — сюжэт Квартэры | 890 | **99,1%** |
+| `vdata` — сэзонныя рэжымы, 9 файлаў | 566 | **100%** |
+| | | |
+| `items` — назвы і апісаньні аксэсуараў | 24 657 | у працы |
+| `patchnotes` — архіў патчнотаў | 25 535 | у працы |
+| `novels/crownfall` — сюжэт «Палай кароны» | 3 339 | у працы |
+| `hero_chat_wheel` — фразы кола чату | 2 571 | у працы |
+| `novels/darkcarnival` — сюжэт «Цёмнага карнавалу» | 1 429 | у працы |
+| `teamfandom` — фан-зьмесьціва камандаў | 1 037 | у працы |
+| `leagues` — назвы турніраў | 289 | у працы |
+| `vdata/monster_hunter_world` — кодэкс рэжыму Monster Hunter | 858 | у працы |
+
+**Разам: 52 087 з 112 968 радкоў.**
+
+Пераклад **яшчэ ня скончаны**, але зроблена ўжо шмат. Тое, што ў працы, застаецца
+па-расейску — гульня ад гэтага ня ломіцца і працуе як звычайна.
+
+## Абнаўленьні
+
+Праца ідзе далей. Наступныя на чарзе — `leagues`, `monster_hunter_world`, `teamfandom`, `hero_chat_wheel`,
+сюжэты падзеяў, а потым два волаты: `items` і `patchnotes`.
+
+Новыя вэрсіі будуць выходзіць на гэтай самай старонцы. Каб не прапусьціць — націсьні **Watch**
+угары старонкі.
+
+## Як паставіць
+
+1. Спампуй мод: **Code → Download ZIP**, або вазьмі тэчку `Belarusian Taraskievica`.
+2. Пакладзі тэчку `Belarusian Taraskievica` ў `Minify\mods\`.
+3. Запусьці Minify, адзнач мод у сьпісе і націсьні патч.
+4. **У наладах Dota 2 мова мусіць застацца расейскай** — гульня возьме тэкст
+   з моду. На гэтым спатыкаюцца найчасьцей: калі пераключыць мову на ангельскую,
+   беларускага ня будзе.
+
+Пасьля кожнага абнаўленьня Dota 2 патч трэба зрабіць нанова.
+
+## Вэрсія гульні
+
+Пераклад зроблены на патчы Dota 2 **7.41e**:
+
+```
+ClientVersion  6929
+SourceRevision 10980883
+VersionDate    9 верасьня 2026
+```
+
+Valve дадае новыя радкі з кожным патчам. Калі пасьля абнаўленьня гульні дзесьці
+зьявіцца расейскі тэкст — гэта новыя радкі, якіх на момант перакладу яшчэ не было.
+Яны дадуцца ў наступнай вэрсіі моду.
+
+## Наўмысна не перакладзена
+
+**Імёны багатыроў, назвы прадметаў і здольнасьцяў застаюцца лацінкай** —
+Anti-Mage, Black King Bar, Chronosphere. Так прынята ў супольнасьці: пра іх гавораць
+і пішуць менавіта так, і пераклад тут толькі перашкаджаў бы разумецца з камандай.
+
+**Пошукавыя аліасы** (`npc_*__name_alias`, `DOTA_SearchAlias_*`) пакінутыя
+расейскімі наўмысна. Гэта ня бачны тэкст, а ключавыя словы для радка пошуку:
+набіраеш «пудж» ці «камень» — і знаходзіш патрэбнае.
+
+## Як правяраецца якасьць
+
+Кожная партыя перакладу праходзіць тры незалежныя праверкі.
+
+**1. Марфалёгія.** Кожнае слова зьвяраецца са звычайным слоўнікам
+тарашкевіцы — больш за мільён словаформаў.
+Мэта кожнай партыі — нуль словаў, якіх у слоўніку няма.
+
+**2. Чысьціня мовы.** Асобны сьпіс русізмаў і калек — словаў, якія выглядаюць
+беларускімі, але ня ёсьць імі:
+
+| замест | правільна |
+|---|---|
+| наклейка | **налепка** |
+| метка | **пазнака** |
+| урон | **шкода** |
+| броня | **панцыр** |
+| навык | **уменьне** |
+| ссылка | **спасылка** |
+| настройка | **налада** |
+| папка | **тэчка** |
+| на працягу | **цягам** |
+| з дапамогай | **пры дапамозе** |
+| самы лепшы | **найлепшы** |
+| зьяўляецца (кім-небудзь) | сказ перабудоўваецца |
+
+**3. Структура.** Зьверка з арыгінальным файлам: усе ключы на месцы, плэйсхолдэры
+(`%s1`, `{d:x}`, `<br>`, ICU-множныя лікі) захаваныя пабайтава, BOM і CRLF як былі,
+дужкі збалянсаваныя. Нішто не зьнікае і ня ломіцца.
+
+**Дадаткова аўтаматычна правяраецца:**
+
+- **ў/у** — складовае «ў» пасьля галоснай, з улікам тэгаў і лацінскіх словаў:
+  *Turbo* → «Turbo **ў**двая», але *Sun Ray* → «Sun Ray **у**жываецца» (канчаецца на «й»);
+- **з/зь, праз/празь, бяз/бязь** — «зь» толькі перад мяккім зычным і перад *і, я, е, ё, ю*;
+  ж, ш, ч, р, дж заўсёды цьвёрдыя;
+- **асыміляцыйная мяккасьць** — сьнег, зьвер, сьцяна, зьбіраць, сьпіна;
+- **дзеепрыметнікі цяперашняга часу**, якіх у беларускай мове няма: замест
+  «*узмацняючы* эфэкт» — «эфэкт, **што ўзмацняе**» ці прыметнік «**паляпшальны**».
+
+## Крыніца і правы
+
+Зыходныя файлы — `resource/localization/*_russian.txt` з `pak01_dir.vpk` Dota 2.
+
+Пераклад — вытворная праца. Арыгінальныя тэксты, назвы і гульня належаць
+**Valve Corporation**. Гэты мод ня зьвязаны з Valve і не ўхвалены ёю.
+
+## Знайшоў памылку?
+
+Адкрый **Issue** і пакажы, дзе і што. Асабліва каштоўныя:
+
+- русізмы, якія прасьлізнулі міма праверкі;
+- памылкі ў ў/у ці ў мяккасьці;
+- месцы, дзе тэкст не зьмяшчаецца ў кнопку ці рамку.
+</script>
+<script>
+(function(){
+  "use strict";
+
+  /* ── укладкі: дэлегаваньне падзеі + страхоўка на display ── */
+  var TABS = [["t-stat","p-stat"],["t-doc","p-doc"]];
+  function show(id){
+    for(var i=0;i<TABS.length;i++){
+      var sel = TABS[i][0] === id,
+          t = document.getElementById(TABS[i][0]),
+          p = document.getElementById(TABS[i][1]);
+      if(!t || !p) continue;
+      t.setAttribute("aria-selected", sel ? "true" : "false");
+      t.tabIndex = sel ? 0 : -1;
+      if(sel){ p.removeAttribute("hidden"); p.style.display = ""; }
+      else   { p.setAttribute("hidden","");  p.style.display = "none"; }
+    }
+  }
+  function tabOf(el){
+    while(el && el.getAttribute){
+      if(el.getAttribute("role") === "tab" && el.id) return el;
+      el = el.parentNode;
+    }
+    return null;
+  }
+  var nav = document.querySelector(".tabs");
+  if(nav){
+    nav.addEventListener("click", function(e){
+      var b = tabOf(e.target);
+      if(b){ show(b.id); window.scrollTo(0,0); }
+    });
+    nav.addEventListener("keydown", function(e){
+      if(e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+      var cur = document.querySelector('.tab[aria-selected="true"]'), k = 0;
+      for(var i=0;i<TABS.length;i++) if(cur && TABS[i][0] === cur.id) k = i;
+      var nx = TABS[(k + (e.key === "ArrowRight" ? 1 : TABS.length - 1)) % TABS.length][0];
+      show(nx); if(document.getElementById(nx)) document.getElementById(nx).focus();
+      e.preventDefault();
+    });
+  }
+  show("t-stat");
+
+  /* ── рэпазыторый з адрасу старонкі ───────────── */
+  function detectRepo(){
+    var m = location.hostname.match(/^([^.]+)\.github\.io$/i);
+    if(!m) return null;
+    var seg = location.pathname.split("/").filter(Boolean);
+    return {owner:m[1], repo: seg.length ? seg[0] : m[1] + ".github.io"};
+  }
+  var R = detectRepo(), G = document.getElementById("gh");
+  if(R){
+    G.href = "https://github.com/" + R.owner + "/" + R.repo;
+  } else {
+    G.removeAttribute("href");
+    G.style.opacity = ".45";
+    G.style.cursor = "default";
+    var note = document.createElement("p");
+    note.className = "cap";
+    note.style.color = "var(--g1)";
+    note.textContent = "Старонка адкрытая як файл на кампутары — спасылка на рэпазыторый тут ня дзейнічае. "
+                     + "На GitHub Pages яна знойдзе адрас сама.";
+    if(G.parentNode) G.parentNode.appendChild(note);
+  }
+
+  var num = function(s){ return parseFloat(String(s).replace(/[\s  ]/g,"").replace(",",".")); };
+  var fmt = function(n){ return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g," "); };
+  var pc  = function(n){ return n.toFixed(1).replace(".",",") + "%"; };
+  var esc = function(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); };
+
+  /* ── разбор лічбаў з README ──────────────────── */
+  function parseStats(md){
+    var d = {rows:[]}, L = md.split(/\r?\n/);
+    for(var i=0;i<L.length;i++){
+      var s = L[i], m;
+      if((m = s.match(/Гатова\s+([\d.,]+)%\s+усяго[\s\S]*?([\d.,]+)%/))){ d.total=num(m[1]); d.match=num(m[2]); continue; }
+      if((m = s.match(/Разам:\s*([\d\s  ]+?)\s*з\s*([\d\s  ]+?)\s*радк/))){ d.done=num(m[1]); d.all=num(m[2]); continue; }
+      if((m = s.match(/патч[ыу][^*]*\*\*(.+?)\*\*/))){ d.patch=m[1]; continue; }
+      if(s.charAt(0) !== "|") continue;
+      var c = s.split("|").slice(1,-1);
+      if(c.length < 3) continue;
+      var nm = c[0].trim(), cnt = c[1].trim(), val = c[2].trim();
+      if(!nm || /^-+:?$/.test(nm) || /^Файл$/i.test(nm) || !/\d/.test(cnt)) continue;
+      var pm = val.match(/([\d.,]+)\s*%/);
+      d.rows.push({
+        code:(nm.match(/`([^`]+)`/)||[])[1] || nm.split("—")[0].trim(),
+        desc:(nm.split("—")[1]||"").trim(),
+        lines:num(cnt),
+        pct: pm ? num(pm[1]) : null
+      });
+    }
+    return (d.rows.length && d.total != null) ? d : null;
+  }
+
+  /* ── малы рэндэрар Markdown ──────────────────── */
+  function inline(t){
+    return esc(t)
+      .replace(/`([^`]+)`/g,"<code>$1</code>")
+      .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>')
+      .replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>")
+      .replace(/(^|[^*])\*([^*\n]+)\*/g,"$1<em>$2</em>");
+  }
+  function md2html(md){
+    var L = md.split(/\r?\n/), out = [], i = 0;
+    function flushList(tag, items){ out.push("<"+tag+">"+items.map(function(x){return "<li>"+inline(x)+"</li>";}).join("")+"</"+tag+">"); }
+    while(i < L.length){
+      var s = L[i];
+
+      if(/^```/.test(s)){
+        var buf=[]; i++;
+        while(i<L.length && !/^```/.test(L[i])) buf.push(L[i++]);
+        i++; out.push("<pre><code>"+esc(buf.join("\n"))+"</code></pre>"); continue;
+      }
+      if(/^\s*$/.test(s)){ i++; continue; }
+      if(/^---+\s*$/.test(s)){ out.push("<hr>"); i++; continue; }
+
+      var h = s.match(/^(#{1,6})\s+(.*)$/);
+      if(h){ var lv=Math.min(h[1].length,3); out.push("<h"+lv+">"+inline(h[2])+"</h"+lv+">"); i++; continue; }
+
+      if(/^>\s?/.test(s)){
+        var q=[]; while(i<L.length && /^>\s?/.test(L[i])) q.push(L[i++].replace(/^>\s?/,""));
+        out.push("<blockquote>"+inline(q.join(" "))+"</blockquote>"); continue;
+      }
+
+      if(s.charAt(0) === "|"){
+        var rows=[]; while(i<L.length && L[i].charAt(0)==="|") rows.push(L[i++]);
+        var cells = rows.map(function(r){ return r.split("|").slice(1,-1).map(function(x){return x.trim();}); })
+                        .filter(function(r){ return !r.every(function(x){ return /^:?-+:?$/.test(x) || x===""; }); });
+        if(!cells.length) continue;
+        var head = cells.shift();
+        var html = "<div class='tw'><table class='c"+head.length+"'><thead><tr>" +
+          head.map(function(x){return "<th>"+inline(x)+"</th>";}).join("") + "</tr></thead><tbody>" +
+          cells.map(function(r){ return "<tr>"+r.map(function(x){return "<td>"+inline(x)+"</td>";}).join("")+"</tr>"; }).join("") +
+          "</tbody></table></div>";
+        out.push(html); continue;
+      }
+
+      if(/^\s*[-*]\s+/.test(s)){
+        var ul=[]; while(i<L.length && /^\s*[-*]\s+/.test(L[i])){
+          var item=L[i++].replace(/^\s*[-*]\s+/,"");
+          while(i<L.length && /^\s{2,}\S/.test(L[i]) && !/^\s*[-*]\s+/.test(L[i]) && !/^\s*\d+\.\s+/.test(L[i])) item+=" "+L[i++].trim();
+          ul.push(item);
+        }
+        flushList("ul",ul); continue;
+      }
+      if(/^\s*\d+\.\s+/.test(s)){
+        var ol=[]; while(i<L.length && /^\s*\d+\.\s+/.test(L[i])){
+          var it=L[i++].replace(/^\s*\d+\.\s+/,"");
+          while(i<L.length && /^\s{2,}\S/.test(L[i]) && !/^\s*\d+\.\s+/.test(L[i]) && !/^\s*[-*]\s+/.test(L[i])) it+=" "+L[i++].trim();
+          ol.push(it);
+        }
+        flushList("ol",ol); continue;
+      }
+
+      var p=[]; while(i<L.length && !/^\s*$/.test(L[i]) && !/^[#>|`-]/.test(L[i]) && !/^\s*\d+\.\s+/.test(L[i])) p.push(L[i++]);
+      if(p.length) out.push("<p>"+inline(p.join(" "))+"</p>");
+      else i++;
+    }
+    return out.join("\n");
+  }
+
+  /* ── адмалёўка ───────────────────────────────── */
+  function render(d){
+    if(d.total != null) document.getElementById("bigPct").textContent = pc(d.total);
+    if(d.match != null) document.getElementById("matchPct").textContent = pc(d.match);
+    document.getElementById("bigLines").textContent = (d.done && d.all) ? fmt(d.done) + " з " + fmt(d.all) + " радкоў" : "";
+    document.getElementById("patch").textContent = d.patch ? "Dota 2 " + d.patch : "";
+    document.getElementById("doneLines").textContent = d.done ? fmt(d.done) : "—";
+
+    var done = d.rows.filter(function(r){ return r.pct !== null; });
+    var todo = d.rows.filter(function(r){ return r.pct === null; });
+    document.getElementById("doneFiles").textContent = done.length + " / " + d.rows.length;
+    document.getElementById("cntDone").textContent = "· " + done.length;
+    document.getElementById("cntTodo").textContent = "· " + todo.length;
+
+    function mk(r){
+      var el = document.createElement("div");
+      el.className = "row" + (r.pct === null ? " idle" : "");
+      el.innerHTML =
+        '<div><div class="nm"><code>'+esc(r.code)+'</code></div>'+
+        (r.desc ? '<div class="ds">'+esc(r.desc)+'</div>' : '')+'</div>'+
+        '<div><div class="pc'+(r.pct===null?" idle":"")+'">'+(r.pct===null?"у працы":pc(r.pct))+'</div>'+
+        '<div class="lines">'+fmt(r.lines)+' радк.</div></div>'+
+        '<div class="track"><i></i></div>';
+      return el;
+    }
+    var a = document.getElementById("listDone"), b = document.getElementById("listTodo");
+    a.innerHTML = ""; b.innerHTML = "";
+    done.forEach(function(r){ a.appendChild(mk(r)); });
+    todo.forEach(function(r){ b.appendChild(mk(r)); });
+
+    requestAnimationFrame(function(){
+      setTimeout(function(){
+        if(d.total != null) document.getElementById("bigBar").style.width = d.total + "%";
+        if(d.match != null) document.getElementById("matchBar").style.width = d.match + "%";
+        if(d.rows.length) document.getElementById("filesBar").style.width = (done.length/d.rows.length*100) + "%";
+        if(d.done && d.all) document.getElementById("linesBar").style.width = (d.done/d.all*100) + "%";
+        var tr = a.querySelectorAll(".track > i");
+        done.forEach(function(r,k){ setTimeout(function(){ if(tr[k]) tr[k].style.width = r.pct + "%"; }, 55*k); });
+      }, 120);
+    });
+  }
+
+  /* ── адмалёўка з тэксту README ───────────────── */
+  function paint(md){
+    var d = null;
+    try { d = parseStats(md); } catch(e){}
+    if(d){ try { render(d); } catch(e){} }
+    try { document.getElementById("doc").innerHTML = md2html(md); }
+    catch(e){ document.getElementById("doc").innerHTML = "<pre><code>" + esc(md) + "</code></pre>"; }
+    return !!d;
+  }
+
+  /* ── 1. адразу малюем тое, што ўшыта ў саму старонку ── */
+  var EMBED = "";
+  try { EMBED = (document.getElementById("readme-src") || {}).textContent || ""; } catch(e){}
+  if(EMBED.length > 200) paint(EMBED);
+  else document.getElementById("doc").innerHTML = "<div class='skel'>Апісаньне недаступнае.</div>";
+
+  /* ── 2. потым ціха спрабуем узяць сьвежае з GitHub ── */
+  function fetchT(url, ms){
+    if(typeof fetch !== "function" || typeof Promise !== "function") return null;
+    var opt = {cache:"no-store"}, timer = null;
+    if(typeof AbortController === "function"){
+      var ctl = new AbortController();
+      opt.signal = ctl.signal;
+      timer = setTimeout(function(){ try{ ctl.abort(); }catch(e){} }, ms);
+    }
+    return fetch(url, opt).then(
+      function(r){ if(timer) clearTimeout(timer); return r; },
+      function(e){ if(timer) clearTimeout(timer); throw e; }
+    );
+  }
+  if(R){
+    var urls = ["main","master"].map(function(br){
+      return "https://raw.githubusercontent.com/"+R.owner+"/"+R.repo+"/"+br+"/README.md";
+    });
+    (function go(i){
+      if(i >= urls.length){ if(EMBED) document.getElementById("err").style.display = "block"; return; }
+      var pr = fetchT(urls[i], 7000);
+      if(!pr) return;
+      pr.then(function(r){ if(!r.ok) throw 0; return r.text(); })
+        .then(function(md){ if(md && md.length > 200) paint(md); },
+              function(){ go(i+1); });
+    })(0);
+  }
+})();
+</script>
+</body>
+</html>
