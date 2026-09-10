@@ -162,6 +162,7 @@
   .doc li{margin:6px 0}
   .doc li::marker{color:var(--tx4)}
   .doc code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;background:rgba(240,180,41,.08);color:var(--g1);padding:2px 6px;border-radius:5px;border:1px solid rgba(240,180,41,.14)}
+  .doc img.bdg{width:76px;height:76px;display:inline-block;margin:6px 0}
   .doc pre{background:var(--deep);border:1px solid var(--line);border-radius:11px;padding:15px 17px;overflow-x:auto;margin:15px 0}
   .doc pre code{background:0;border:0;padding:0;color:var(--tx2);font-size:12.5px;line-height:1.75}
   .doc hr{border:0;border-top:1px solid var(--line);margin:26px 0}
@@ -292,9 +293,20 @@
 <script type="text/plain" id="readme-src">
 # Dota 2 па-беларуску · тарашкевіца
 
+> **Пра пераклад.** Тэксты перакладзеныя штучным інтэлектам **Claude**
+> ад кампаніі **Anthropic**. Кожная партыя пасьля праходзіла аўтаматычную
+> праверку: зьверка са слоўнікам тарашкевіцы, сьпіс русізмаў і калек,
+> правілы ў/у, з/зь і асыміляцыйнай мяккасьці, зьверка ключоў
+> і плэйсхолдэраў з арыгінальным файлам.
+> Канчатковыя рашэньні па словах — за аўтарам моду.
+
 Пераклад Dota 2 на беларускую мову. Створана на падставе артаграфіі
 і правілаў тарашкевіцы.
 Мод для [Minify](https://github.com/Egezenn/dota2-minify).
+
+[![Стан перакладу](site-badge.svg)](https://pierakladcyk.github.io/dota2-belarusian-taraskievica/)
+
+**[Жывы стан перакладу — адкрыць старонку](https://pierakladcyk.github.io/dota2-belarusian-taraskievica/)**
 
 **Гатова 46,1% усяго тэксту гульні — і 97,8% таго, што ты бачыш у кожным матчы.**
 
@@ -533,11 +545,16 @@ Anti-Mage, Black King Bar, Chronosphere. Так прынята ў супольн
 
   /* ── малы рэндэрар Markdown ──────────────────── */
   function inline(t){
+    /* Зьмесьціва `код` хаваем на час замен, каб зорачкі ўнутры яго
+       не палічыліся за курсіў, а потым вяртаем на месца. */
+    var code = [];
     return esc(t)
-      .replace(/`([^`]+)`/g,"<code>$1</code>")
-      .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>')
-      .replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>")
-      .replace(/(^|[^*])\*([^*\n]+)\*/g,"$1<em>$2</em>");
+      .replace(/`([^`]+)`/g, function(m,c){ code.push(c); return "@@C0DE" + (code.length-1) + "@@"; })
+      .replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, '<img class="bdg" src="$2" alt="$1">')
+      .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+      .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+      .replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>")
+      .replace(/@@C0DE(\d+)@@/g, function(m,i){ return "<code>" + code[i] + "</code>"; });
   }
   function md2html(md){
     var L = md.split(/\r?\n/), out = [], i = 0;
