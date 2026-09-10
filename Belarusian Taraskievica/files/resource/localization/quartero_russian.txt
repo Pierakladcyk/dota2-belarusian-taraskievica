@@ -1,0 +1,94 @@
+﻿"lang"
+{
+	"Language" "russian"
+	"Tokens"
+	{
+
+		"DOTA_TrophyName_Quartero_Fall2025"				"Квартэра-2025"
+		"DOTA_TrophyDesc_Quartero_Fall2025"				"Узнагарода за павышэньне ўзроўню ў «Дзівосах Квартэры» ўвосень 2025 году."
+
+		"DOTA_Reward_Line_Year_2025"									"2025"
+		"DOTA_Reward_Line_Fall_2025_Title"								"ДЗІВОСЫ<br>КВАРТЭРЫ"
+		"DOTA_Reward_Line_Fall_2025_Description"						"Гуляйце ў Доту і атрымлівайце сэзонныя ўзнагароды"
+
+		"DOTA_Reward_Line_Fall_2025_HeroSetReward"						"Рарытэт Квартэры"
+		"DOTA_Reward_Line_Fall_2025_HeroSetRewardDescription"			"Атрымайце адзін з больш чым сотні выпушчаных раней набораў, а зь невялікім шанцам — прадмет рэдкасьці Immortal або Arcana."
+		"DOTA_Reward_Line_Fall_2025_HeroSetRewardFlavor"				"«Я памятаю, каму належаў гэты набор. Якая трагедыя. Або, ва ўсялякім разе, зьверства. Ведаеш, я лепш прамаўчу, а то раптам гэты Н-А-Б-О-Р мяне чуе»."
+
+		"DOTA_Seasonal_Quartero"										"Квартэра"
+		"DOTA_Seasonal_Quartero_Title"									"Дзівосы Квартэры"
+		"DOTA_Seasonal_Quartero_Description"							"Гуляйце ў Доту і атрымлівайце бясплатныя ўзнагароды!"
+
+		"DOTA_Seasonal_Fall_2025_Title"									"Дзівосы Квартэры"
+		"DOTA_Seasonal_Fall_2025_Subtitle"								"Восеньскія ўзнагароды"
+		"DOTA_Seasonal_Fall_2025_Intro"									"«Вітаю, багатыры! Мяне клічуць Квартэра Неабцяжараны! Не зьвяртайце ўвагі на мой хітраваты твар! Лепш прыслухайцеся да словаў, якія вымаўляе мой хітраваты рот.<br><br>Толькі ўявіце: я гатовы адарыць вас бясцэннымі скарбамі... бясплатна.<br><br>У чым падкоп? А ў тым, што... падкопу няма! Выходзіць, падкоп усяго адзін»."
+		"DOTA_Seasonal_Fall_2025_Description"							"Гуляйце ў Доту і атрымлівайце бясплатныя аксэсуары!"
+		"DOTA_Seasonal_Fall_2025_Ends_On"								"Заканчэньне падзеі:"
+
+		"DOTA_Seasonal_Winter_2025_Title"								"Дзівосы Квартэры"
+
+		"DOTA_Seasonal_Winter_2025_q02_intro_01"						"«Сардэчна запрашаем у „Дзівосы Квартэры“... з новымі, палепшанымі рарытэтамі!"
+		"DOTA_Seasonal_Winter_2025_q02_intro_02"						"Квартэра чытаў усё, што яму пісалі прыхільнікі, і водгукі аднагалосныя!"
+		"DOTA_Seasonal_Winter_2025_q02_intro_03"						"Усе былі Ў ЗАХАПЛЕНЬНІ ад раздачы рарытэтаў! А таксама Ў ЛЮЦІ! Таксама ад раздачы рарытэтаў."
+		"DOTA_Seasonal_Winter_2025_q02_intro_04"						"Дык вось! На гэты раз Квартэра паклапоціцца пра тое, каб ваш першы рарытэт быў мэгаўльтраасаблівым!"
+		"DOTA_Seasonal_Winter_2025_q02_intro_05"						"Ваш верны слуга ўласнаручна падабраў тое, што вылучаецца сапраўды найвышэйшай якасьцю."
+		"DOTA_Seasonal_Winter_2025_q02_intro_06"						"Апроч гэтага, усё па-старому. Але! У вас будзе больш шанцаў на выйгрыш."
+		"DOTA_Seasonal_Winter_2025_q02_intro_07"						"І апошняе — але не паводле важнасьці! Цяпер вы зможаце самі абраць сабе скарб з цэлага асартымэнту."
+		"DOTA_Seasonal_Winter_2025_q02_intro_08"						"У астатнім усё ранейшае! Гуляйце, каб атрымаць адзіныя ў сваім родзе наборы!"
+		"DOTA_Seasonal_Winter_2025_q02_intro_09"						"Ад мяне, Квартэры! Разьвесялёнага чалавека-казла, якому вы пішаце гнеўныя і жудасна абразьлівыя лісты»."
+
+		"DOTA_Seasonal_Winter_2025_Description"							"Гуляйце ў Доту і атрымлівайце бясплатныя аксэсуары!"
+		"DOTA_Seasonal_Winter_2025_Ends_On"								"Заканчэньне падзеі:"
+		"DOTA_Seasonal_Winter_2025_Outro_01"							"«Цік-так, багатыра! Не дазвольце часу пазбавіць вас гэтых бясцэнных скарбаў!"
+		"DOTA_Seasonal_Winter_2025_Outro_02"							"Калі лічыльнік дойдзе да нуля, гэтыя наборы зьнікнуць... НАВЕКІ! НАПЭЎНА! Хто б іх ведаў! Так ці інакш, нейкі час іх ня будзе»."
+
+		"DOTA_Seasonal_Spring_2026_q02_intro_01"						"«Сардэчна запрашаем у „Дзівосы Квартэры“, што абнаўляюцца штосэзону... Ну, амаль..."
+		"DOTA_Seasonal_Spring_2026_q02_intro_02"						"...ды каго я падманваю, гэта ж Valve. Разьдзел, які абнаўляецца РЭГУЛЯРНА, дзе я дарую вам новыя наборы прадметаў і шанец атрымаць клясычныя рэліквіі — цалкам бясплатна і толькі за тое, што вы ўмееце найлепш: гуляць у Доту."
+		"DOTA_Seasonal_Spring_2026_q02_intro_03"						"А ці няма ў распрацоўнікаў абвестак на новы сэзон?"
+		"DOTA_Seasonal_Spring_2026_q02_intro_04"						"Ага, сёе-тое ёсьць: абарона ад дублікатаў! "
+		"DOTA_Seasonal_Spring_2026_q02_intro_05"						"Часам два зь пяці рарытэтаў на выбар маглі быць аднолькавымі."
+		"DOTA_Seasonal_Spring_2026_q02_intro_06"						"Кажуць, паправілі. Маладцы, хвалю. Што-небудзь яшчэ?"
+		"DOTA_Seasonal_Spring_2026_q02_intro_07"						"Мяркуючы па ўсім, некаторыя з вас гулялі дастаткова доўга, каб атрымаць... ХРЭНАВУ КУЧУ ўсялякай усячыны."
+		"DOTA_Seasonal_Spring_2026_q02_intro_08"						"Таму можа скласьціся так, што ў вас ужо ёсьць усе рарытэты, якія можна атрымаць."
+		"DOTA_Seasonal_Spring_2026_q02_intro_09"						"Нічога ня можам з гэтым зрабіць — хіба што выдаліць інвэнтар, каб да вас вярнуўся былы азарт."
+		"DOTA_Seasonal_Spring_2026_q02_intro_10"						"Так і думаў, што вам не спадабаецца. Увогуле, цяпер будзеце атрымліваць аскепкі»."
+
+		"DOTA_Seasonal_VisualNovel_ClickToContinue"						"Націсьніце, каб працягнуць"
+		"DOTA_Seasonal_VisualNovel_Reward"								"УЗНАГАРОДА:"
+
+		"DOTA_Seasonal_Fall_2025_WD_Bundle"								"Papa Wanga"
+		"DOTA_Seasonal_Fall_2025_LC_Bundle"								"Drakon's Deed"
+		"DOTA_Seasonal_Fall_2025_LC_Bundle2"							"Drakon's Ire"
+		"DOTA_Seasonal_Fall_2025_VS_Bundle"								"Maledictions of Morrigan"
+
+		"DOTA_Quartero_Set_Tier1"								"1-ы разрад"
+		"DOTA_Quartero_Set_Tier2"								"2-і разрад"
+
+		"DOTA_Fall2025_EventLevel_Tooltip_Title"				"Узровень дзівосаў"
+		"DOTA_Fall2025_EventLevel_Tooltip_Status_Level"			"Узровень <b>{d:event_level}</b>"
+		"DOTA_Fall2025_EventLevel_Tooltip_Status"				"{d:level_progress} / {d:points_per_level} досьведу"
+		"DOTA_Fall2025_EventLevel_Tooltip_Body"					"Гуляйце ў Доту і атрымлівайце новыя дзівосы ад Квартэры.<br><br>Перамога дае {d:win_xp} досьведу, параза — {d:lose_xp}.<br><i>У Turbo</i>: {d:win_turbo_xp} і {d:lose_turbo_xp} досьведу адпаведна."
+		"DOTA_Fall2025_EventLevel_Tooltip_PreviousMatchInfo"	"({d:points_gained} досьведу за мінулую гульню)"
+		"DOTA_Fall2025_FirstReward_Tooltip"			"Вам даступны першы дзівос!<br>Націсьніце, каб атрымаць падарункавы прадмет."
+		"DOTA_Fall2025_SeasonalParticlesTitle"		"Эфэкты"
+		"DOTA_Fall2025_RandomHeroSets"				"Рарытэты"
+		"DOTA_Fall2025_Tier1"						"1-ы разрад"
+		"DOTA_Fall2025_Tier2"						"2-і разрад"
+
+		"DOTA_Seasonal_Winter_2025_ShadowShaman_Bundle"		"Nether Beetle"
+		"DOTA_Seasonal_Winter_2025_SF_Bundle"				"Molten Monarch"
+		"DOTA_Seasonal_Winter_2025_Axe_Bundle"				"Ember Enforcer"
+		"DOTA_Seasonal_Winter_2025_Axe_Bundle2"				"Gilded Tyrant"
+
+		"DOTA_Reward_Line_Winter_2025_HeroSetRewardDescription"		"Абярыце адзін зь пяці выпадковых набораў.<br><br>Ваш асартымэнт складаецца выпадковым чынам з больш чым сотні выпушчаных раней набораў, і зь невялікім шанцам будзе зьмяшчаць прадмет рэдкасьці Immortal або Arcana."
+		"DOTA_Reward_Line_Winter_2025_HQHeroSetRewardDescription"	"Абярыце адзін зь пяці выпадковых мэгаўльтраасаблівых набораў.<br><br>Ваш асартымэнт складаецца выпадковым чынам з больш чым сотні выпушчаных раней набораў, і зь нейкім шанцам будзе зьмяшчаць прадмет рэдкасьці Immortal або Arcana."
+
+		"DOTA_Past_Seasonal_Event_Claim_Text"	"Абменьвайце аскепкі Dota Plus на <b>мінулыя ўзнагароды</b>"
+
+		"DOTA_Quartero_EventPurchasePoints_Title" "Ачкі Квартэры за аскепкі Dota Plus"
+		"DOTA_Quartero_EventPurchasePoints_Text" "Вы хочаце патраціць {g:dota_shards_value:points_to_spend}, каб купіць {d:points_to_buy} ачкоў Квартэры і атрымаць узровень {d:level_to_buy}?"
+		"DOTA_Quartero_EventPurchasePointsNotEnough_Text" "Недастаткова аскепкаў. Каб купіць {d:points_to_buy} ачкоў Квартэры, патрэбна {g:dota_shards_value:points_to_spend}."
+
+		"DOTA_Quartero_Item_Claim_Shards"	"Ня можаце вызначыцца? Бярыце аскепкі і выбірайцеся."
+	}
+}

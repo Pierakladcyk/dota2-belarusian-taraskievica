@@ -1,0 +1,18 @@
+﻿"lang"
+{
+"Language" "russian"
+"Tokens"
+{
+"chat_filterbutton"	"Фільтры"
+"filter_joinleave"	"Далучэньне/выхад з гульні"
+"filter_namechange"	"Зьмена імя"
+"filter_publicchat"	"Агульны чат"
+"filter_servermsg"	"Паведамленьні сэрвэра"
+"filter_teamchange"	"Зьмена каманды"
+"chat_say"			"Сказаць :"
+"chat_say_team"	    "Сказаць (КАМАНДЗЕ):"
+"chat_say_coach"	"Сказаць (ВУЧНЯМ):"
+"chat_say_student"	"Сказаць (ТРЭНЭРУ):"
+"chat_sourcetv"     "(Dota TV) %s1"
+}
+}

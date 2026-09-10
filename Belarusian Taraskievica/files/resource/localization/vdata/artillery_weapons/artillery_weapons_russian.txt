@@ -1,0 +1,17 @@
+"artillery_weapons.vdata"
+{
+	"DOTA_VData_artillery_weapons_bomblet_WeaponLocDesc"		"TODO: апісаньне."
+	"DOTA_VData_artillery_weapons_bomblet_WeaponLocName"		"Бомбачка"
+	"DOTA_VData_artillery_weapons_default_WeaponLocDesc"		"Снарад выбухае пры трапляньні."
+	"DOTA_VData_artillery_weapons_default_WeaponLocName"		"Пацалунак Мортымэра"
+	"DOTA_VData_artillery_weapons_dropshot_WeaponLocDesc"		"Паўторнае націсканьне кнопкі стрэлу прымусіць ракету зваліцца ўніз падчас лёту."
+	"DOTA_VData_artillery_weapons_dropshot_WeaponLocName"		"Падучая ракета"
+	"DOTA_VData_artillery_weapons_grenade_WeaponLocDesc"		"Адскоквае ад рэльефу, пакуль ня выбухне."
+	"DOTA_VData_artillery_weapons_grenade_WeaponLocName"		"Граната"
+	"DOTA_VData_artillery_weapons_mirv_WeaponLocDesc"		"На вяршыні лётнай дугі снарад падзяляецца на некалькі частак."
+	"DOTA_VData_artillery_weapons_mirv_WeaponLocName"		"РГЧ ІН"
+	"DOTA_VData_artillery_weapons_plasma_beam_WeaponLocDesc"		"Пасьля трапляньня ў рэльеф снарад капае тунэль наперад. Не наносіць шкоды ворагам."
+	"DOTA_VData_artillery_weapons_plasma_beam_WeaponLocName"		"Плязмавы капач"
+	"DOTA_VData_artillery_weapons_tunneler_WeaponLocDesc"		"Пасьля трапляньня ў рэльеф снарад капае тунэль уніз. Не наносіць шкоды ворагам."
+	"DOTA_VData_artillery_weapons_tunneler_WeaponLocName"		"Капач"
+}
