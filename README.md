@@ -13,7 +13,7 @@
 
 [![Стан перакладу](site-badge.svg)](https://pierakladcyk.github.io/dota2-belarusian-taraskievica/)
 
-**[Жывы стан перакладу — адкрыць старонку](https://pierakladcyk.github.io/dota2-belarusian-taraskievica/)**
+*↑ сайт з поступам перакладу*
 
 **Гатова 46,1% усяго тэксту гульні — і 97,8% таго, што ты бачыш у кожным матчы.**
 

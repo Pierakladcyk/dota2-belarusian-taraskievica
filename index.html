@@ -306,7 +306,7 @@
 
 [![Стан перакладу](site-badge.svg)](https://pierakladcyk.github.io/dota2-belarusian-taraskievica/)
 
-**[Жывы стан перакладу — адкрыць старонку](https://pierakladcyk.github.io/dota2-belarusian-taraskievica/)**
+*↑ сайт з поступам перакладу*
 
 **Гатова 46,1% усяго тэксту гульні — і 97,8% таго, што ты бачыш у кожным матчы.**
 
@@ -659,15 +659,24 @@ Anti-Mage, Black King Bar, Chronosphere. Так прынята ў супольн
 
   /* ── адмалёўка з тэксту README ───────────────── */
 
-  /* На самім сайце значок і спасылка вядуць на гэтую ж старонку —
-     у README яны патрэбныя, тут не. Выкідаем іх перад адмалёўкай. */
+  /* На самім сайце значок, спасылка на гэтую ж старонку і подпіс пад значком
+     (радок, што пачынаецца са стрэлкі) ня маюць сэнсу — у README яны патрэбныя.
+     Пустыя радкі трымаем убаку, каб не зьляпіць абзацы, калі подпісу няма. */
   function dropSelfLinks(md){
-    return md.split(/\r?\n/).filter(function(l){
-      var t = l.trim();
-      if(t.indexOf("site-badge.svg") > -1) return false;
-      if(/^\*{0,2}\[[^\]]+\]\(https?:\/\/[^)]*\.github\.io\/[^)]*\)\*{0,2}$/.test(t)) return false;
-      return true;
-    }).join("\n");
+    var L = md.split(/\r?\n/), out = [], hold = [], armed = false;
+    for(var i = 0; i < L.length; i++){
+      var raw = L[i], t = raw.trim();
+      if(t.indexOf("site-badge.svg") > -1){ armed = true; hold = []; continue; }
+      if(/^\*{0,2}\[[^\]]+\]\(https?:\/\/[^)]*\.github\.io\/[^)]*\)\*{0,2}$/.test(t)) continue;
+      if(armed){
+        if(t === ""){ hold.push(raw); continue; }
+        armed = false;
+        if(/^[*_]*[↑↓→←]/.test(t)){ hold = []; continue; }
+        out = out.concat(hold); hold = [];
+      }
+      out.push(raw);
+    }
+    return out.concat(hold).join("\n");
   }
 
   function paint(md){
