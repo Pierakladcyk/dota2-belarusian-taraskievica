@@ -16,24 +16,24 @@ ICU-множныя лікі) захаваныя пабайтава. Нічога
 
 | Файл | Радкоў | Гатова |
 |---|---:|---:|
-| abilities | 11 831 | 99% |
-| dota | 38 606 | 97% |
-| gameui | 620 | 95% |
+| abilities | 11 831 | 98,6% |
+| dota | 38 971 | 99,6% |
+| gameui | 620 | 99,5% |
 | tips | 493 | 100% |
-| hero_lore | 63 | 100% |
+| hero_lore (усе 63 гісторыі) | 229 | 100% |
 | richpresence | 114 | 100% |
 | quartero | 60 | 100% |
 | chat | 10 | 100% |
-| novels/seasonal | 890 | 99% |
-| vdata (9 файлаў) | 566 | 100% |
-| items | 24 657 | у працы |
+| novels/seasonal | 890 | 100% |
+| vdata (9 файлаў) | 633 | 100% |
+| leagues | 305 | 100% |
+| vdata/monster_hunter_world (усе 137 запісаў) | 858 | 100% |
+| teamfandom (фан-зьмесьціва камандаў) | 1 037 | 100% |
+| hero_chat_wheel (фразы кола чату) | 2 571 | 100% |
+| items | 25 612 | у працы |
 | patchnotes | 25 535 | у працы |
 | novels/crownfall | 3 339 | у працы |
-| hero_chat_wheel | 2 571 | у працы |
-| novels/darkcarnival | 1 429 | у працы |
-| teamfandom | 1 037 | у працы |
-| leagues | 289 | у працы |
-| vdata/monster_hunter_world | 858 | у працы |
+| novels/darkcarnival | 1 429 | 41,6% |
 
 Тое, што яшчэ ў працы, застаецца па-расейску — гульня працуе як звычайна.
 
