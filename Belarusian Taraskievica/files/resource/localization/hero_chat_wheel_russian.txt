@@ -2535,8 +2535,8 @@
 	// Ringmaster
 	"dota_chatwheel_message_ringmaster_laugh"			"Сьмех"
 	"dota_chatwheel_label_ringmaster_laugh"				"Сьмех"
-	"dota_chatwheel_message_ringmaster_thank"			"Мой багатыр."
-	"dota_chatwheel_label_ringmaster_thank"				"Мой багатыр."
+	"dota_chatwheel_message_ringmaster_thank"			"Мой герой."
+	"dota_chatwheel_label_ringmaster_thank"				"Мой герой."
 	"dota_chatwheel_message_ringmaster_deny"			"Клоўна я заўсёды пазнаю."
 	"dota_chatwheel_label_ringmaster_deny"				"Клоўна я заўсёды пазнаю."
 	"dota_chatwheel_message_ringmaster_1"				"Усе малайцы. Ёсьць пара заўваг."
