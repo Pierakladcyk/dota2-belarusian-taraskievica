@@ -1258,5 +1258,5 @@ http://pro.eslgaming.com/india/"
 	"league_name_65010"		"AMD DOTA 2 Beginner’s Challenge"
 	"league_name_65018"		"GameLadders DOTA 2 League "
 	"league_name_65019"		"BanglaGamer Dota 2 Championship"
-	"league_description_65019"		"BanglaGamer Dota 2 Championship [BGDC] — гэта турнір, наладжаны BanglaGamer.com для ўсіх гульцоў Dota 2 з Бангладэш. Яго з гонарам спансаруе Team Group Inc. Пераможцы атрымаюць камандныя прадукты агульным коштам 1000 даляраў ЗША!"
+	"league_description_65019"		"BanglaGamer Dota 2 Championship [BGDC] — гэта турнір, наладжаны BanglaGamer.com для ўсіх гульцоў Dota 2 з Банглядэш. Яго з гонарам спансаруе Team Group Inc. Пераможцы атрымаюць камандныя прадукты агульным коштам 1000 даляраў ЗША!"
 }

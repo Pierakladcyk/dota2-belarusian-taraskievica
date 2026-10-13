@@ -272,7 +272,7 @@
 "GameUI_SaveGame_NewSavedGame"	"Новае захаваньне"
 "GameUI_SaveGame_NewSave"	"Новае захаваньне"
 "GameUI_SaveGame_New"		"Новае"
-"GameUI_SaveGame_Current"	"Бягучае"
+"GameUI_SaveGame_Current"	"Цяперашняе"
 "GameUI_SaveGame_Overwrite"	"Перазапісаць захаваньне"
 
 "GameUI_Headphones"		"Навушнікі"
