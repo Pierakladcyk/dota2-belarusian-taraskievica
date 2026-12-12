@@ -15,7 +15,7 @@
 	"DOTA_VData_survivors_enemies_granite_golem_large_DisplayName"		"Вялікі гранітны голем"
 	"DOTA_VData_survivors_enemies_granite_golem_medium_DisplayName"		"Сярэдні гранітны голем"
 	"DOTA_VData_survivors_enemies_granite_golem_small_DisplayName"		"Малы гранітны голем"
-	"DOTA_VData_survivors_enemies_hellbear_DisplayName"		"Мядзьведзядэман"
+	"DOTA_VData_survivors_enemies_hellbear_DisplayName"		"Мядзведзядэман"
 	"DOTA_VData_survivors_enemies_hulk_DisplayName"		"Здаравіла"
 	"DOTA_VData_survivors_enemies_hulk_summon_DisplayName"		"Здаравіла"
 	"DOTA_VData_survivors_enemies_imperia_DisplayName"		"Імпэрыя"
