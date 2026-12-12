@@ -312,7 +312,7 @@
 
 *↑ сайт з поступам перакладу*
 
-**Гатова 53,8% усяго тэксту гульні — і практычна ўсё, што ты бачыш у кожным матчы.**
+**Гатова 53,8% усяго тэксту гульні — і 99,9% таго, што ты бачыш у кожным матчы.**
 
 ---
 
@@ -396,7 +396,7 @@
 |---|---:|
 | `abilities` | **100%** |
 | `dark_carnival_game_mode`, `novels/darkcarnival` | **100%** |
-| `dota` | **23,8%** |
+| `dota` | **24,6%** |
 | `items`, `patchnotes`, `novels/crownfall` | у чарзе |
 
 З ужо праверанага **каля 15% радкоў мелі сапраўднае разыходжанне з ангельскім
@@ -587,7 +587,7 @@ Anti-Mage, Black King Bar, Chronosphere. Так прынята ў супольн
     var d = {rows:[]}, L = md.split(/\r?\n/), inProg = false;
     for(var i=0;i<L.length;i++){
       var s = L[i], m;
-      if((m = s.match(/Гатова\s+([\d.,]+)%\s+усяго[\s\S]*?([\d.,]+)%/))){ d.total=num(m[1]); d.match=num(m[2]); continue; }
+      if((m = s.match(/Гатова\s+([\d.,]+)%\s+усяго(?:[^%]*?([\d.,]+)%)?/))){ d.total=num(m[1]); if(m[2]) d.match=num(m[2]); continue; }
       if((m = s.match(/Разам:\s*([\d\s  ]+?)\s*з\s*([\d\s  ]+?)\s*радк/))){ d.done=num(m[1]); d.all=num(m[2]); continue; }
       if((m = s.match(/патч[ыу][^*]*\*\*(.+?)\*\*/))){ d.patch=m[1]; continue; }
       /* файлы бяром толькі з табліцы ў разьдзеле «Прагрэс» */
