@@ -103,7 +103,7 @@
 |---|---:|
 | `abilities` | **100%** |
 | `dark_carnival_game_mode`, `novels/darkcarnival` | **100%** |
-| `dota` | **24,6%** |
+| `dota` | **32,6%** |
 | `items`, `patchnotes`, `novels/crownfall` | у чарзе |
 
 З ужо праверанага **каля 15% радкоў мелі сапраўднае разыходжанне з ангельскім

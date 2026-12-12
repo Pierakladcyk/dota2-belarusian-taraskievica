@@ -492,7 +492,7 @@
 	"DOTA_VisualNovel_seasonal_spring_2026_Dialogue_q03_set02_itm02_Quintessa_1"		"Пра рабаванне маўзалею."
 	"DOTA_VisualNovel_seasonal_spring_2026_Dialogue_q03_set02_itm02_Quartero_2"		"Значыць, рабаванне! Наступным вечарам мы з Блэйкам Сэкстусам сустрэліся ў Хмурналессі, паблізу сядзібы, дзе жыве цёмны чарнакніжнік Галдрон."
 	"DOTA_VisualNovel_seasonal_spring_2026_Dialogue_q03_set02_itm02_Quartero_3"		"Сам Галдрон жыве ўнутры велізарнага чорнага абэліска пасярод сядзібы."
-	"DOTA_VisualNovel_seasonal_spring_2026_Dialogue_q03_set02_itm02_Quartero_4"		"Ані вокнаў, ані дзвярэй... што аказалася вельмі дарэчы, бо безь іх ён бы ня ўбачыў, як мы абносім ягоны задні двор."
+	"DOTA_VisualNovel_seasonal_spring_2026_Dialogue_q03_set02_itm02_Quartero_4"		"Ані вокнаў, ані дзвярэй... што аказалася вельмі дарэчы, бо без іх ён бы ня ўбачыў, як мы абносім ягоны задні двор."
 	"DOTA_VisualNovel_seasonal_spring_2026_Dialogue_q03_set02_itm02_Quartero_5"		"Усіх цёмных чарнакніжнікаў, што валодалі сядзібай раней, хавалі за ёю, нібы хатніх звяркоў. Пахаваных у маўзалеі разам з найлепшымі з панцыраў."
 	"DOTA_VisualNovel_seasonal_spring_2026_Dialogue_q03_set02_itm02_Quartero_6"		"Якія, паводле словаў Блэйка, ня былі абароненыя амаль нічым, апроч загадак."
 	"DOTA_VisualNovel_seasonal_spring_2026_Dialogue_q03_set02_itm02_Quintessa_2"		"І ён вырашыў, што ты здолееш іх разгадаць. Цікава, чаму."

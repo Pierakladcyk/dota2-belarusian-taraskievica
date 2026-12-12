@@ -684,7 +684,7 @@
 "GameUI_Language_Ukrainian"				"Украінская"
 "GameUI_Language_Indonesian"			"Інданэзійская"
 
-"GameUI_LoadDialog_Hr_Min"		"%s1 г %s2 хв"
+"GameUI_LoadDialog_Hr_Min"		"%s1 гадз %s2 хв"
 "GameUI_LoadDialog_Min_Sec"	"%s1 хв %s2 сэк"
 "GameUI_LoadDialog_Sec"		"%s1 сэк"
 "GameUI_DisableSprays"		"Адключыць графіці"
