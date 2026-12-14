@@ -46,7 +46,7 @@
 "GameUI_Map"			"Мапа"
 "GameUI_Close"			"Закрыць"
 "GameUI_NeverShowButton"	"Больш не паказваць гэтае дыялёгавае акно"
-"GameUI_BonusMapsHelp"		"Абярыце бонусную мапу або тэчку, потым націсніце 'Загрузку'"
+"GameUI_BonusMapsHelp"		"Абярыце бонусную мапу або тэчку, потым націсніце «Адкрыць»"
 "GameUI_BonusMaps"		"БОНУСНЫЯ МАПЫ"
 "GameUI_BonusMapsCompletion"	"Пройдзена"
 "GameUI_BonusMapsUnlocked"	"+Бонус"

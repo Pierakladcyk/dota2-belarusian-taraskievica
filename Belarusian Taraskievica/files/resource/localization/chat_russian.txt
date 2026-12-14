@@ -9,7 +9,7 @@
 "filter_publicchat"	"Агульны чат"
 "filter_servermsg"	"Паведамленні сэрвэра"
 "filter_teamchange"	"Змена каманды"
-"chat_say"			"Сказаць :"
+"chat_say"			"Сказаць:"
 "chat_say_team"	    "Сказаць (КАМАНДЗЕ):"
 "chat_say_coach"	"Сказаць (ВУЧНЯМ):"
 "chat_say_student"	"Сказаць (ТРЭНЭРУ):"
