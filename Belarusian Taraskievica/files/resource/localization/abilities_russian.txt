@@ -762,7 +762,7 @@
 		"DOTA_Tooltip_modifier_antimage_thirst_effect_Description"						"Істота адчувае прысутнасць ворага з невялікім запасам маны. Шкода ад атак павялічаная на %dMODIFIER_PROPERTY_TOOLTIP%."
 
 		"DOTA_Tooltip_ability_antimage_persectur"										"Persecutor"
-		"DOTA_Tooltip_ability_antimage_persectur_Description"							"Атакі запавольваюць ворагаў у залежнасці ад таго, колькі маны ім не хапае. Найменшае запавольванне пры %mana_threshold%%% маны, найбольшае — пры 0%% маны. Ня дзейнічае, калі ў ворага больш за %mana_threshold%%% маны."
+		"DOTA_Tooltip_ability_antimage_persectur_Description"							"Атакі запавольваюць ворагаў залежна ад таго, колькі маны ім не хапае. Найменшае запавольванне пры %mana_threshold%%% маны, найбольшае — пры 0%% маны. Ня дзейнічае, калі ў ворага больш за %mana_threshold%%% маны."
 		"DOTA_Tooltip_ability_antimage_persectur_Note0"									"Ілюзіі накладаюць поўны эфэкт гэтае здольнасці."
 		"DOTA_Tooltip_ability_antimage_persectur_move_slow_min"							"%МІН. ЗАПАВОЛЬВАННЕ ПЕРАСОЎВАННЯ:"
 		"DOTA_Tooltip_ability_antimage_persectur_move_slow_max"							"%МАКС. ЗАПАВОЛЬВАННЕ ПЕРАСОЎВАННЯ:"
@@ -1243,7 +1243,7 @@
 
 		"DOTA_Tooltip_ability_windrunner_powershot"										"Powershot"
 		"DOTA_Tooltip_ability_windrunner_powershot_Description"							"ПЕРАРЫВАЛЬНАЯ — Windranger зараджае свой лук да %abilitychanneltime% сэк. дзеля аднаго магутнага стрэлу, які наносіць тым больш шкоды, чым даўжэй зараджаўся. Страла наносіць шкоду і запавольвае перасоўванне ворагаў на сваім шляху. З кожным ворагам, у якога трапляе Powershot, ейныя шкода і запавольванне змяншаюцца."
-		"DOTA_Tooltip_ability_windrunner_powershot_Facet_windrunner_killshot"			"Імгненна забівае ўражаных варожых герояў са здароўем ніжэй за пэўнае значэнне. Парог здароўя для забойства павялічваецца па меры зарадкі."
+		"DOTA_Tooltip_ability_windrunner_powershot_Facet_windrunner_killshot"			"Імгненна забівае ўражаных варожых герояў са здароўем ніжэй за пэўнае значэнне. Парог здароўя для забойства залежыць ад моцы стралы."
 		"DOTA_Tooltip_ability_windrunner_powershot_Lore"								"У раннія гады сваіх практыкаванняў Ліралей навучылася страляць магутнымі стрэламі, што на шляху да сваёй мэты прабіваюць нават дрэвы."
 		"DOTA_Tooltip_ability_windrunner_powershot_Note0"								"Знішчае дрэвы ў зоне дзеяння здольнасці."
 		"DOTA_Tooltip_ability_windrunner_powershot_arrow_range"							"ДАЛЬНАСЦЬ:"
@@ -1603,7 +1603,7 @@
 		"DOTA_Tooltip_ability_juggernaut_blade_fury_scepter_attack_damage_pct"			"ШКОДА АД АТАК ПАДЧАС КРУЧЭННЯ:"
 
 		"DOTA_Tooltip_ability_juggernaut_healing_ward"									"Healing Ward"
-		"DOTA_Tooltip_ability_juggernaut_healing_ward_Description"						"Заклікае Healing Ward, што лечыць усе саюзныя істоты непадалёк у залежнасці ад іхнага максымальнага здароўя. Пасля заклікання Healing Ward перасоўваецца з хуткасцю %healing_ward_movespeed_tooltip%. Дзейнічае %abilityduration% сэк."
+		"DOTA_Tooltip_ability_juggernaut_healing_ward_Description"						"Заклікае Healing Ward, што лечыць усе саюзныя істоты непадалёк залежна ад іхнага максымальнага здароўя. Пасля заклікання Healing Ward перасоўваецца з хуткасцю %healing_ward_movespeed_tooltip%. Дзейнічае %abilityduration% сэк."
 		"DOTA_Tooltip_ability_juggernaut_healing_ward_shard_Description"				"Павялічвае лячэнне і здароўе Healing Ward."
 		"DOTA_Tooltip_ability_juggernaut_healing_ward_Lore"								"Сярод рытуалаў, спасцігнутых на Выспе Масак, загойванне ранаў драбніцай магіі вуду аказалася даволі карысным."
 		"DOTA_Tooltip_ability_juggernaut_healing_ward_Note0"							"Healing Ward можна кіраваць."
@@ -1631,7 +1631,7 @@
 		"DOTA_Tooltip_ability_juggernaut_swift_slash_duration"							"ПРАЦЯГЛАСЦЬ:"
 
 		"DOTA_Tooltip_Facet_juggernaut_bladestorm"								"Bladestorm"		
-		"DOTA_Tooltip_Facet_juggernaut_bladestorm_Description"			"Здольнасць Blade Fury можа наносіць крытычную шкоду ў залежнасці ад узроўню Blade Dance."
+		"DOTA_Tooltip_Facet_juggernaut_bladestorm_Description"			"Здольнасць Blade Fury можа наносіць крытычную шкоду залежна ад узроўню Blade Dance."
 		"DOTA_Tooltip_ability_juggernaut_duelist"									"Duelist"
 		"DOTA_Tooltip_ability_juggernaut_duelist_Description"						"Juggernaut наносіць на %front_damage_increase%%% больш шкоды мэтам, што стаяць тварам да яго. Падчас Omnislash бонус да шкоды дзейнічае заўсёды."
 		
@@ -1662,7 +1662,7 @@
 		"DOTA_Tooltip_ability_pudge_meat_hook"											"Meat Hook"
 		"DOTA_Tooltip_ability_pudge_meat_hook_Description"								"Кідае акрываўлены крук у істоту ці ў выбранае месца. Крук зачэпіць першую істоту на сваім шляху і прыцягне яе да Pudge: любога крыпа, апроч старажытных, ён забівае адразу, а іншым ворагам наносіць шкоду."		
 		"DOTA_Tooltip_ability_pudge_meat_hook_shard_description"						"Павялічвае дальнасць. Калі Meat Hook трапляе ў ворага, ён наносіць дадатковую шкоду, што залежыць ад адлегласці, на якую ворага прыцягнулі."
-		"DOTA_Tooltip_ability_pudge_meat_hook_Facet_pudge_flayers_hook"					"Meat Hook наносіць дадатковую шкоду ў залежнасці ад пройдзенай на круку адлегласці, але ягоная базавая шкода зменшаная."
+		"DOTA_Tooltip_ability_pudge_meat_hook_Facet_pudge_flayers_hook"					"Meat Hook наносіць дадатковую шкоду залежна ад пройдзенай на круку адлегласці, але ягоная базавая шкода зменшаная."
 		"DOTA_Tooltip_ability_pudge_meat_hook_Lore"										"Крук Разніка — увасоблены жах, а ягонае выгнутае лязо — жахлівы напамін пра крывавыя намеры гаспадара."
 
 		"DOTA_Tooltip_ability_pudge_meat_hook_Note0"									"Спыняе перарывальныя заклёны асноўнай мэты, калі тая — вораг."
@@ -1719,7 +1719,7 @@
 		"DOTA_Tooltip_Facet_pudge_flayers_hook"											"Flayer's Hook"		
 		"DOTA_Tooltip_Facet_pudge_fresh_meat"											"Fresh Meat"
 		"DOTA_Tooltip_Facet_pudge_fresh_meat_Description"								"Здольнасць Dismember павялічвае сілу ўладальніка, калі наносіць шкоду героям."
-		"DOTA_Tooltip_Facet_pudge_flayers_hook_Description"								"Meat Hook наносіць дадатковую шкоду ў залежнасці ад пройдзенай на круку адлегласці, але ягоная базавая шкода зменшаная."
+		"DOTA_Tooltip_Facet_pudge_flayers_hook_Description"								"Meat Hook наносіць дадатковую шкоду залежна ад пройдзенай на круку адлегласці, але ягоная базавая шкода зменшаная."
 		"DOTA_Tooltip_Facet_pudge_rotten_core"											"Rotten Core"
 		"DOTA_Tooltip_Facet_pudge_rotten_core_Description"								"Пакуль Rot уключаны, Pudge кожную сэкунду атрымлівае бонус да шкоды ад атак."
 			
@@ -1789,7 +1789,7 @@
 		"DOTA_Tooltip_modifier_bane_nightmare_attackspeed_bonus_Description"			"Атакуе ахвяру здольнасці Nightmare. Хуткасць атакі павялічаная на %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%."
 
 		"DOTA_Tooltip_ability_bane_fiends_grip"											"Fiend's Grip"
-		"DOTA_Tooltip_ability_bane_fiends_grip_Description"								"ПЕРАРЫВАЛЬНАЯ — захоплівае варожую істоту, пазбаўляючы яе магчымасці дзейнічаць і наносячы вялікую пэрыядычную шкоду, а кожныя %fiend_grip_tick_interval% сэк. крадзе ў яе ману ў залежнасці ад ейнага максымальнага запасу."
+		"DOTA_Tooltip_ability_bane_fiends_grip_Description"								"ПЕРАРЫВАЛЬНАЯ — захоплівае варожую істоту, пазбаўляючы яе магчымасці дзейнічаць і наносячы вялікую пэрыядычную шкоду, а кожныя %fiend_grip_tick_interval% сэк. крадзе ў яе ману залежна ад ейнага максымальнага запасу."
 		"DOTA_Tooltip_ability_bane_fiends_grip_scepter_description"						"Змяншае перазарадку на %bonus_AbilityCooldown% сэк. Здольнасць стварае 2 ілюзіі, якімі нельга кіраваць і якія ўжываюць Fiend's Grip на таго ж ворага. Ілюзіі атрымліваюць %scepter_incoming_illusion_damage%%% шкоды і імгненна гінуць, калі перастаюць ужываць здольнасць. Шкода ад некалькіх здольнасцяў Fiend's Grip не складаецца."
 		"DOTA_Tooltip_ability_bane_fiends_grip_Lore"									"Ахвяр Атрапаса часта разрываюць на кавалкі жывыя ўвасабленні іхных уласных жахаў."
 		"DOTA_Tooltip_ability_bane_fiends_grip_fiend_grip_damage"						"ШКОДА:"
@@ -1900,7 +1900,7 @@
 		"DOTA_Tooltip_ability_sandking_sand_storm_blind_debuff_duration"							"ПРАЦЯГЛАСЦЬ АСЛЯПЛЕННЯ:"
 
 		"DOTA_Tooltip_ability_sandking_caustic_finale"									"Caustic Finale"
-		"DOTA_Tooltip_ability_sandking_caustic_finale_Description"						"Атакі Sand King упырскваюць яд, ад якога варожыя істоты пры смерці моцна выбухаюць, наносячы фіксаваную шкоду і дадатковую шкоду ў залежнасці ад максымальнага здароўя істоты, што гіне."
+		"DOTA_Tooltip_ability_sandking_caustic_finale_Description"						"Атакі Sand King упырскваюць яд, ад якога варожыя істоты пры смерці моцна выбухаюць, наносячы фіксаваную шкоду і дадатковую шкоду залежна ад максымальнага здароўя істоты, што гіне."
 		"DOTA_Tooltip_ability_sandking_caustic_finale_caustic_finale_damage_flat"		"БАЗАВАЯ ШКОДА:"
 		"DOTA_Tooltip_ability_sandking_caustic_finale_caustic_finale_damage_pct"		"%ШКОДА АД МАКС. ЗДАРОЎЯ:"
 		"DOTA_Tooltip_ability_sandking_caustic_finale_caustic_finale_radius"			"РАДЫЮС ВЫБУХУ:"
@@ -2396,7 +2396,7 @@
 
 		
 		"DOTA_Tooltip_ability_morphling_ebb_and_flow"											"Ebb and Flow"
-		"DOTA_Tooltip_ability_morphling_ebb_and_flow_Description"								"Morphling атрымлівае бонусы да дальнасці ўжывання заклёнаў і супраціву запавольванню ў залежнасці ад цяперашняй сілы, а таксама да дальнасці атакі і хуткасці перасоўвання ў залежнасці ад цяперашняга спрыту. Гэтыя бонусы застаюцца, нават калі ён ператварыўся ў іншага героя."
+		"DOTA_Tooltip_ability_morphling_ebb_and_flow_Description"								"Morphling атрымлівае бонусы да дальнасці ўжывання заклёнаў і супраціву запавольванню залежна ад цяперашняй сілы, а таксама да дальнасці атакі і хуткасці перасоўвання залежна ад цяперашняга спрыту. Гэтыя бонусы застаюцца, нават калі ён ператварыўся ў іншага героя."
 		"DOTA_Tooltip_ability_morphling_ebb_and_flow_Note0"									"Бонус да дальнасці атакі ня дзейнічае, калі ператварыцца ў героя бліжняга бою."
 		"DOTA_Tooltip_ability_morphling_ebb_and_flow_attack_range_per_agi"						"%ДАЛЬНАСЦЬ АТАКІ АД СПРЫТУ:"
 		"DOTA_Tooltip_ability_morphling_ebb_and_flow_move_speed_per_agi"						"%ХУТКАСЦЬ ПЕРАСОЎВАННЯ АД СПРЫТУ:"
@@ -2548,7 +2548,7 @@
 		"DOTA_Tooltip_modifier_bloodseeker_thirst_active"				"Bloodrush"
 		"DOTA_Tooltip_modifier_bloodseeker_thirst_active_Description"	"Хуткасць перасоўвання і лячэнне ад Sanguivore павялічаныя."
 		"DOTA_Tooltip_modifier_bloodseeker_rupture"						"Rupture"
-		"DOTA_Tooltip_modifier_bloodseeker_rupture_Description"			"Адсотак ад пройдзенай вамі адлегласці будзе наносіцца ў якасці шкоды"		
+		"DOTA_Tooltip_modifier_bloodseeker_rupture_Description"			"Наносіць шкоду, роўную адсотку ад пройдзенай вамі адлегласці"		
 		
 
 		//AXE
@@ -3036,7 +3036,7 @@
 		"DOTA_Tooltip_ability_warlock_shadow_word_spell_aoe"							"РАДЫЮС ДЗЕЯННЯ:"
 		"DOTA_Tooltip_ability_warlock_shadow_word_damage"								"ЛЯЧЭННЕ/ШКОДА:"
 		"DOTA_Tooltip_ability_warlock_upheaval"											"Upheaval"
-		"DOTA_Tooltip_ability_warlock_upheaval_Description"								"ПЕРАРЫВАЛЬНАЯ — магутны паток энэргіі, што запавольвае ворагаў, наносіць ім шкоду і робіцца дужэйшым па меры ўжывання. Дзейнічае да %abilitychanneltime% сэк. Эфэкт захоўваецца цягам %duration% сэк. пасля таго, як вораг пакінуў зону дзеяння ці здольнасць перапынілася."
+		"DOTA_Tooltip_ability_warlock_upheaval_Description"								"ПЕРАРЫВАЛЬНАЯ — магутны паток энэргіі, што запавольвае ворагаў, наносіць ім шкоду і робіцца ўсё дужэйшым падчас ужывання. Дзейнічае да %abilitychanneltime% сэк. Эфэкт захоўваецца цягам %duration% сэк. пасля таго, як вораг пакінуў зону дзеяння ці здольнасць перапынілася."
 		"DOTA_Tooltip_ability_warlock_upheaval_Lore"									"Дэмнок кіруе прасторай і часам, аслабляючы цэлыя войскі."
 		"DOTA_Tooltip_ability_warlock_upheaval_Note0"									"Запавольванне залежыць ад працягласці вымаўлення здольнасці, а не ад часу ў вобласці ейнага дзеяння."
 		"DOTA_Tooltip_ability_warlock_upheaval_abilitychanneltime"						"МАКС. ЧАС УЖЫВАННЯ:"
@@ -3351,7 +3351,7 @@
 		"DOTA_Tooltip_ability_dazzle_poison_touch_duration"								"ПРАЦЯГЛАСЦЬ:"
 		"DOTA_Tooltip_ability_dazzle_poison_touch_split_damage"							"ШКОДА ПРЫ ПАШЫРЭННІ:"
 		"DOTA_Tooltip_ability_dazzle_shallow_grave"										"Shallow Grave"
-		"DOTA_Tooltip_ability_dazzle_shallow_grave_Description"							"Накладае на саюзніка святую абарону, што не дазваляе яму памерці. Таксама павялічвае ягонае лячэнне ў залежнасці ад здароўя, якога ў яго не хапае."
+		"DOTA_Tooltip_ability_dazzle_shallow_grave_Description"							"Накладае на саюзніка святую абарону, што не дазваляе яму памерці. Таксама павялічвае ягонае лячэнне залежна ад здароўя, якога ў яго не хапае."
 		"DOTA_Tooltip_ability_dazzle_shallow_grave_Lore"								"Толькі дасведчаны паслушнік Ценю здольны правільна правесці абрад, што адводзіць смерць."
 		"DOTA_Tooltip_ability_dazzle_shallow_grave_Note0"								"Здароўе мэты ня можа апусціцца ніжэй за 1, аднак яе можна забіць здольнасцю Culling Blade у Axe."
 		"DOTA_Tooltip_ability_dazzle_shallow_grave_duration"					"ПРАЦЯГЛАСЦЬ:"
@@ -4151,7 +4151,7 @@
 		"DOTA_Tooltip_ability_necrolyte_ghost_shroud_bonus_damage"							"%ДАД. МАГІЧНАЯ ШКОДА:"
 
 		"DOTA_Tooltip_ability_necrolyte_reapers_scythe"									"Reaper's Scythe"
-		"DOTA_Tooltip_ability_necrolyte_reapers_scythe_Description"						"Аглушае варожага героя, а потым наносіць шкоду ў залежнасці ад таго, колькі здароўя яму не хапае. Калі Necrophos так забівае ворага, ён назаўжды атрымлівае дадатковае аднаўленне здароўя і маны. Любое забойства пад гэтым эфэктам залічваецца Necrophos."
+		"DOTA_Tooltip_ability_necrolyte_reapers_scythe_Description"						"Аглушае варожага героя, а потым наносіць шкоду залежна ад таго, колькі здароўя яму не хапае. Калі Necrophos так забівае ворага, ён назаўжды атрымлівае дадатковае аднаўленне здароўя і маны. Любое забойства пад гэтым эфэктам залічваецца Necrophos."
 		"DOTA_Tooltip_ability_necrolyte_reapers_scythe_Lore"							"Колькасць смерці і пакутаў у паветры ўзмацняе чумную магію Necrophos."
 		"DOTA_Tooltip_ability_necrolyte_reapers_scythe_Note0"							"Шкода наносіцца адразу пасля аглушэння."
 		"DOTA_Tooltip_ability_necrolyte_reapers_scythe_damage_per_health"				"ШКОДА ЗА АДЗ. БРАКУ ЗДАРОЎЯ:"
@@ -4406,7 +4406,7 @@
 		"DOTA_Tooltip_ability_venomancer_plague_ward_threshold_max_hp_pct"				"%ЗДАРОЎЕ ТАТЭМУ АД НОСБІТА:"
 		"DOTA_Tooltip_ability_venomancer_plague_ward_ward_base_damage"					"ШКОДА ТАТЭМУ:"
 		"DOTA_Tooltip_ability_venomancer_noxious_plague"								"Noxious Plague"
-		"DOTA_Tooltip_ability_venomancer_noxious_plague_Description"					"Заражае ворага чумой, што наносіць шкоду пры накладанні, а потым запавольвае мэту і наносіць пэрыядычную шкоду ў залежнасці ад ейнага максымальнага здароўя. Калі эфэкт канчаецца з любой прычыны, чума і ўсе адмоўныя эфэкты Venomancer з пачатковай мэты перадаюцца мэтам паблізу. Кожная наступная перадача пасля першай ужо не наносіць пачатковай шкоды."
+		"DOTA_Tooltip_ability_venomancer_noxious_plague_Description"					"Заражае ворага чумой, што наносіць шкоду пры накладанні, а потым запавольвае мэту і наносіць пэрыядычную шкоду залежна ад ейнага максымальнага здароўя. Калі эфэкт канчаецца з любой прычыны, чума і ўсе адмоўныя эфэкты Venomancer з пачатковай мэты перадаюцца мэтам паблізу. Кожная наступная перадача пасля першай ужо не наносіць пачатковай шкоды."
 		"DOTA_Tooltip_ability_venomancer_noxious_plague_Note0"							"Адмоўныя эфэкты, што перадаюцца, маюць фіксаваную працягласць, і на іх не ўплывае супраціў эфэктам ці бонусы да іхнай працягласці."
 		"DOTA_Tooltip_ability_venomancer_noxious_plague_Lore"							"У самым сэрцы джунгляў Джыдзі багата прарастаюць насенні пагібелі."
 		"DOTA_Tooltip_ability_venomancer_noxious_plague_Scepter_Description"			"Змяншае перазарадку на %bonus_AbilityCooldown% сэк. Зараза змяншае супраціў магіі ахвяр і заўсёды наносіць пачатковую шкоду пры перадачы ад герояў."
@@ -4420,7 +4420,7 @@
 		"DOTA_Tooltip_ability_venomancer_noxious_plague_mres_reduce"					"%ЗМЯНШЭННЕ СУПРАЦІВУ МАГІІ:"
 
 		"DOTA_Tooltip_ability_venomancer_sepsis"										"Septic Shock"
-		"DOTA_Tooltip_ability_venomancer_sepsis_Description"							"Атакі Venomancer наносяць дадатковую шкоду ў залежнасці ад таго, колькі адмоўных эфэктаў мае мэта атакі. Дадатковая шкода — магічная. Улічваюцца толькі эфэкты ад Venomancer і ягоных чумных татэмаў."
+		"DOTA_Tooltip_ability_venomancer_sepsis_Description"							"Атакі Venomancer наносяць дадатковую шкоду залежна ад таго, колькі адмоўных эфэктаў мае мэта атакі. Дадатковая шкода — магічная. Улічваюцца толькі эфэкты ад Venomancer і ягоных чумных татэмаў."
 		"DOTA_Tooltip_ability_venomancer_sepsis_scepter_Description"					"Павялічвае базавую шкоду за кожны адмоўны эфэкт."
 		"DOTA_Tooltip_ability_venomancer_sepsis_Note0"									"Знясіленне адключае толькі дадатковую шкоду ад атак Venomancer."
 		"DOTA_Tooltip_ability_venomancer_sepsis_bonus_dmg_per_debuff_pct"				"%ДАД. БАЗАВАЯ ШКОДА ЗА ЭФЭКТ:"
@@ -4469,7 +4469,7 @@
 		"DOTA_Tooltip_ability_faceless_void_time_dilation_shard_Description"			"Павялічвае запавольванне за эфэкт. Дае Faceless Void эфэкты, што павялічваюць ягоныя хуткасць атакі і хуткасць перасоўвання. Іхны лік роўны агульнаму ліку эфэктаў Time Dilation, накладзеных на ворагаў у момант ужывання, і лінейна знікае цягам дзеяння."
 		"DOTA_Tooltip_ability_faceless_void_time_dilation_lore"							"Для тых, хто ваюе з Дарктэрорам, кожны міг цягнецца вечнасць."
 		"DOTA_Tooltip_ability_faceless_void_time_dilation_Note0"						"Не ўплывае на перазарадку прадметаў."
-		"DOTA_Tooltip_ability_faceless_void_time_dilation_Note1"						"Па меры дзеяння лік эфэктаў можа змяняцца: адзін эфэкт дадаецца, калі здольнасць ахвяры пачынае перазараджацца, і адымаецца, калі перазарадка ейнай здольнасці скончылася."
+		"DOTA_Tooltip_ability_faceless_void_time_dilation_Note1"						"Падчас дзеяння лік эфэктаў можа змяняцца: адзін эфэкт дадаецца, калі здольнасць ахвяры пачынае перазараджацца, і адымаецца, калі перазарадка ейнай здольнасці скончылася."
 		"DOTA_Tooltip_ability_faceless_void_time_dilation_radius"					    "РАДЫЮС:"
 		"DOTA_Tooltip_ability_faceless_void_time_dilation_duration"					    "ПРАЦЯГЛАСЦЬ:"
 		"DOTA_Tooltip_ability_faceless_void_time_dilation_slow"					        "%ЗАПАВОЛЬВАННЕ ПЕРАСОЎВАННЯ ЗА ЭФЭКТ:"
@@ -4630,7 +4630,7 @@
 		"DOTA_Tooltip_ability_pugna_decrepify_abilityduration"							"ПРАЦЯГЛАСЦЬ:"
 		"DOTA_Tooltip_ability_pugna_nether_ward"										"Nether Ward"
 		"DOTA_Tooltip_ability_pugna_nether_ward_Description"							"Pugna ставіць ва ўказаным месцы Nether Ward. Татэм страляе ў кожнага варожага героя, што ўжывае заклён, наносячы базавую шкоду плюс шкоду, кратную мане, якую той патраціў. Адначасова можа дзейнічаць толькі адзін Nether Ward: новы знішчае папярэдні."
-		"DOTA_Tooltip_ability_pugna_nether_ward_Facet_pugna_siphoning_ward"					"Nether Ward аднаўляе Pugna ману і здароўе ў залежнасці ад таго, колькі шкоды ён нанёс."
+		"DOTA_Tooltip_ability_pugna_nether_ward_Facet_pugna_siphoning_ward"					"Nether Ward аднаўляе Pugna ману і здароўе залежна ад таго, колькі шкоды ён нанёс."
 		"DOTA_Tooltip_ability_pugna_nether_ward_Lore"									"У манастыры Мастацтваў Забыцця Pugna навучыўся пераважваць сваіх вучняў-таварышаў простым татэмам, зараджаным магіяй Ніжніх межаў."
 		"DOTA_Tooltip_ability_pugna_nether_ward_shard_description"						"Павялічвае дальнасць ужывання да %AbilityCastRange%."		
 		"DOTA_Tooltip_ability_pugna_nether_ward_Note0"									"Наносіць шкоду перад ужываннем здольнасці, так што здольнасць супраціўніка, забітага татэмам, не спрацуе."
@@ -4670,7 +4670,7 @@
 		"DOTA_Tooltip_modifier_pugna_life_drain_spell_amp_Description"			"Шкода ад заклёнаў змененая на %dMODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE%%%."
 
 		"DOTA_Tooltip_Facet_pugna_siphoning_ward"					"Siphoning Ward"		
-		"DOTA_Tooltip_Facet_pugna_siphoning_ward_Description"		"Nether Ward аднаўляе Pugna ману і здароўе ў залежнасці ад таго, колькі шкоды ён нанёс."
+		"DOTA_Tooltip_Facet_pugna_siphoning_ward_Description"		"Nether Ward аднаўляе Pugna ману і здароўе залежна ад таго, колькі шкоды ён нанёс."
 		"DOTA_Tooltip_Facet_pugna_rewards_of_ruin"					"Rewards of Ruin"
 		"DOTA_Tooltip_Facet_pugna_rewards_of_ruin_Description"		"Pugna атрымлівае +{s:bonus_tower_scale}% да шкоды заклёнамі за кожную разбураную вежу."		
 
@@ -5040,7 +5040,7 @@
 		"DOTA_Tooltip_ability_dark_seer_wall_of_replica_Note1"							"Сцяна ня можа адначасова стварыць больш за адну ілюзію аднаго і таго ж гульца."
 		"DOTA_Tooltip_ability_dark_seer_wall_of_replica_duration"						"ЧАС ДЗЕЯННЯ СЦЯНЫ:"
 		"DOTA_Tooltip_ability_dark_seer_wall_of_replica_tooltip_outgoing"				"%ШКОДА КОПІЯЎ:"
-		"DOTA_Tooltip_ability_dark_seer_wall_of_replica_tooltip_replica_total_damage_incoming"		"%ШКОДА ПА КОПІЯМ:"
+		"DOTA_Tooltip_ability_dark_seer_wall_of_replica_tooltip_replica_total_damage_incoming"		"%ШКОДА КОПІЯМ:"
 		"DOTA_Tooltip_ability_dark_seer_wall_of_replica_replica_effectiveness"			"%МОЦ ПРАДМЕТАЎ КОПІІ:"
 		"DOTA_Tooltip_ability_dark_seer_wall_of_replica_movement_slow"		            "%ЗАПАВОЛЬВАННЕ ПЕРАСОЎВАННЯ:"
 		"DOTA_Tooltip_ability_dark_seer_wall_of_replica_slow_duration"		            "ПРАЦЯГЛАСЦЬ ЗАПАВОЛЬВАННЯ:"
@@ -5048,7 +5048,7 @@
 
 		
 		"DOTA_Tooltip_ability_dark_seer_normal_punch"									"Normal Punch"
-		"DOTA_Tooltip_ability_dark_seer_normal_punch_Description"						"Пасіўная здольнасць. Наступная атака Dark Seer па героі не прамахнецца, выб'е з ахвяры ейную копію, нанясе шкоду і аглушыць у залежнасці ад таго, які шлях Dark Seer прайшоў за апошнія %recent_duration% сэк. Найбольшая моц дасягаецца пасля %max_distance% пройдзенай адлегласці."
+		"DOTA_Tooltip_ability_dark_seer_normal_punch_Description"						"Пасіўная здольнасць. Наступная атака Dark Seer па героі не прамахнецца, выб'е з ахвяры ейную копію, нанясе шкоду і аглушыць залежна ад таго, які шлях Dark Seer прайшоў за апошнія %recent_duration% сэк. Найбольшая моц дасягаецца пасля %max_distance% пройдзенай адлегласці."
 		"DOTA_Tooltip_ability_dark_seer_normal_punch_Lore"						"Яшчэ маладым жаўнерам — задоўга да таго, як узначаліць свой народ, — Іш'Кафэль слыў сярод паплечнікаў тым яшчэ кулачным байцом."
 		"DOTA_Tooltip_ability_dark_seer_normal_punch_max_stun"							"МАКС. ПРАЦЯГЛАСЦЬ АГЛУШЭННЯ:"
 		"DOTA_Tooltip_ability_dark_seer_normal_punch_knockback_distance"				"МАКС. ДАЛЬНАСЦЬ ШТУРХАННЯ:"
@@ -5220,7 +5220,7 @@
 		"DOTA_Tooltip_ability_enchantress_natures_attendants_total_max_heal"			"МАКС. СУМАРНАЕ ЛЯЧЭННЕ:"
 
 		"DOTA_Tooltip_ability_enchantress_impetus"										"Impetus"
-		"DOTA_Tooltip_ability_enchantress_impetus_Description"							"Пакуль здольнасць актыўная, кожная атака Enchantress зачараваная і наносіць дадатковую шкоду ў залежнасці ад адлегласці да мэты: чым мэта далей, тым большая шкода. Ілюзіям наносіць падвойную шкоду."
+		"DOTA_Tooltip_ability_enchantress_impetus_Description"							"Пакуль здольнасць актыўная, кожная атака Enchantress зачараваная і наносіць дадатковую шкоду залежна ад адлегласці да мэты: чым мэта далей, тым большая шкода. Ілюзіям наносіць падвойную шкоду."
 		"DOTA_Tooltip_ability_enchantress_impetus_Lore"									"Нягледзячы на тое, што Аюшта мае мірныя мэты, яна цалкам здольная нанесці магічны ўдар здалёк: ейныя дзіды чэрпаюць энэргію з навакольнай прыроды."
 		"DOTA_Tooltip_ability_enchantress_impetus_Note0"								"Максымальная шкода дасягаецца на адлегласці ў %distance_cap%."
 		"DOTA_Tooltip_ability_enchantress_impetus_Note1"								"Адлегласць вымяраецца ў момант, калі снарад дасягне мэты."
@@ -5365,7 +5365,7 @@
 		"DOTA_Tooltip_ability_huskar_blood_magic_Description"							"У Huskar няма маны. Выдатак маны на прадметы ператвараецца ў выдатак здароўя.<br/><br/>Гэты выдатак здароўя лічыцца магічнай шкодай, і яго змяншае супраціў магіі."		
 
 		"DOTA_Tooltip_ability_huskar_berserkers_blood"									"Berserker's Blood"
-		"DOTA_Tooltip_ability_huskar_berserkers_blood_Description"						"Раны робяць героя дужэйшым, павялічваючы ягоную хуткасць атакі, супраціў магіі і аднаўленне здароўя ў залежнасці ад долі здароўя, якога не хапае. Аднаўленне роўнае долі ад сілы героя."
+		"DOTA_Tooltip_ability_huskar_berserkers_blood_Description"						"Раны робяць героя дужэйшым, павялічваючы ягоную хуткасць атакі, супраціў магіі і аднаўленне здароўя залежна ад долі здароўя, якога не хапае. Аднаўленне роўнае долі ад сілы героя."
 		"DOTA_Tooltip_ability_huskar_berserkers_blood_shard_Description"				"Дазваляе актываваць гэтую здольнасць, каб ахвяраваць часткай здароўя і прыпаліць свае раны. Ужывае на ўладальніка развейванне, а пасля затрымкі вылечвае яго і вяртае патрачанае здароўе плюс бонус за кожны развеяны адмоўны эфэкт.<br/><br/>ТЫП РАЗВЕЙВАННЯ: базавае"
 		"DOTA_Tooltip_ability_huskar_berserkers_blood_Facet_huskar_cauterize"			"Дазваляе актываваць гэтую здольнасць, каб ахвяраваць часткай здароўя і ўжыць на сябе развейванне, а пасля затрымкі вылечыцца і вярнуць патрачанае здароўе плюс бонус за кожны развеяны адмоўны эфэкт.\n\nТЫП РАЗВЕЙВАННЯ: базавае"
 		"DOTA_Tooltip_ability_huskar_berserkers_blood_Lore"								"Страціўшы сваё спадчыннае права, Huskar набыў у цялесным баі смяротнасць, якая тым вышэйшая, чым больш пралітая ягоная ўласная кроў."
@@ -5933,7 +5933,7 @@
 		"DOTA_Tooltip_ability_chen_divine_favor_heal_amp"					"%УЗМАЦНЕННЕ ЛЯЧЭННЯ:"
 		"DOTA_Tooltip_ability_chen_holy_persuasion"							"Holy Persuasion"
 		"DOTA_Tooltip_ability_chen_holy_persuasion_Description"				"Chen бярэ пад кантроль варожага ці нэўтральнага крыпа і атрымлівае долю ад золата за яго. Chen можа з любой адлегласці ўжыць здольнасць на свайго крыпа, каб адклікаць яго, калі той не атрымліваў шкоды апошнія %unsummon_time% сэк.<br><br>Калі ўжыць Holy Persuasion на самога Chen, праз пэўны час усе падкантрольныя яму крыпы тэлепартуюцца да яго. Шкода ад варожых герояў ці іхных істот перарывае тэлепартацыю."
-		"DOTA_Tooltip_ability_chen_holy_persuasion_shard_description"		"Дазваляе ўжываць Holy Persuasion на старажытных крыпаў. Іхны максымум — 1/2/3 у залежнасці ад узроўню Hand of God. Апроч таго, павялічвае ўзровень некаторых здольнасцяў крыпаў на 1."
+		"DOTA_Tooltip_ability_chen_holy_persuasion_shard_description"		"Дазваляе ўжываць Holy Persuasion на старажытных крыпаў. Іхны максымум — 1/2/3 залежна ад узроўню Hand of God. Апроч таго, павялічвае ўзровень некаторых здольнасцяў крыпаў на 1."
 
 		"DOTA_Tooltip_ability_chen_holy_persuasion_abilitydraft_note"		"Максымальны лік падкантрольных старажытных крыпаў роўны ўзроўню Hand of God."
 		"DOTA_Tooltip_ability_chen_holy_persuasion_Lore"					"Хай яны і ня рыцары, Chen далучае звяроў да Пашы гэтак жа, як калісьці быў абернуты сам."
@@ -6122,7 +6122,7 @@
 		"DOTA_Tooltip_ability_doom_bringer_lvl_pain_Description"				"Атакі Doom накладаюць на варожых герояў сурокі. Праз %damage_debuff_duration% сэк. з сурочанага героя вырываецца слуп полымя, што наносіць яму і ўсім істотам у радыюсе %spread_radius% шкоду, роўную %bonus_damage_pct_base%%% ад шкоды, атрыманай ад Doom за час сурокаў. Шкода і радыюс на %bonus_at_level_pct%%% большыя, калі ўзровень ворага кратны %level_multiplier%."
 		"DOTA_Tooltip_ability_doom_bringer_lvl_pain_Note0"						"Спрацоўвае пры кожнай атацы, калі Doom дасягнуў максымальнага ўзроўню."
 		"DOTA_Tooltip_modifier_doom_bringer_lvl_pain_debuff"					"Lvl ? Pain"
-		"DOTA_Tooltip_modifier_doom_bringer_lvl_pain_debuff_Description"		"Сурокі: хутка вырвецца вогненны выбух, што нанясе шкоду ў залежнасці ад шкоды, атрыманай ад Doom."
+		"DOTA_Tooltip_modifier_doom_bringer_lvl_pain_debuff_Description"		"Сурокі: хутка вырвецца вогненны выбух, што нанясе шкоду залежна ад шкоды, атрыманай ад Doom."
 
 		"DOTA_Tooltip_ability_doom_bringer_scorched_earth"					"Scorched Earth"
 		"DOTA_Tooltip_ability_doom_bringer_scorched_earth_Description"		"Усцілае зямлю вакол полымем, што раніць ворагаў, а Doom дае дадатковыя хуткасць перасоўвання і аднаўленне здароўя."
@@ -6641,7 +6641,7 @@
 		//"DOTA_Tooltip_ability_invoker_cold_snap_Facet_invoker_quas_focus"			"When Cold Snap triggers, Invoker is healed %freeze_heal% hp and restores %freeze_mana% mana."
 
 		"DOTA_Tooltip_ability_invoker_ghost_walk"									"Ghost Walk"
-		"DOTA_Tooltip_ability_invoker_ghost_walk_Description"						"Invoker кіруе лёдам і электрычнай энэргіяй вакол сябе, робячы сваё цела нябачным і атрымліваючы аднаўленне здароўя і маны. Парушэнне раўнавагі элемэнтаў запавольвае ворагаў паблізу ў залежнасці ад узроўню <font color='#7998b5'>Quas</font> і запавольвае самога Invoker у залежнасці ад узроўню <font color='#d671a9'>Wex</font>."
+		"DOTA_Tooltip_ability_invoker_ghost_walk_Description"						"Invoker кіруе лёдам і электрычнай энэргіяй вакол сябе, робячы сваё цела нябачным і атрымліваючы аднаўленне здароўя і маны. Парушэнне раўнавагі элемэнтаў запавольвае ворагаў паблізу залежна ад узроўню <font color='#7998b5'>Quas</font> і запавольвае самога Invoker залежна ад узроўню <font color='#d671a9'>Wex</font>."
 		"DOTA_Tooltip_ability_invoker_ghost_walk_Lore"								"Прывід Мірота."
 		"DOTA_Tooltip_ability_invoker_ghost_walk_Note0"								"Не запавольвае ворагаў, неўспрымальных да магіі."
 		"DOTA_Tooltip_ability_invoker_ghost_walk_self_slow"							"%ХУТКАСЦЬ УЛАДАЛЬНІКА (<font color='#d671a9'>WEX</font>):\n"
@@ -6668,7 +6668,7 @@
 
 
 		"DOTA_Tooltip_ability_invoker_emp"											"E.M.P."
-		"DOTA_Tooltip_ability_invoker_emp_Description"								"Invoker назапашвае электрамагнітную энэргію ва ўказаным месцы, і праз %delay% сэк. яна сама выбухае. Выбух пакрывае вобласць і выпальвае ману ў залежнасці ад узроўню <font color='#d671a9'>Wex</font>, наносячы шкоду за кожную адзінку выпаленай маны. Калі EMP выпальвае ману варожаму герою, Invoker атрымлівае %self_mana_restore_pct%%% ад выпаленай маны."
+		"DOTA_Tooltip_ability_invoker_emp_Description"								"Invoker назапашвае электрамагнітную энэргію ва ўказаным месцы, і праз %delay% сэк. яна сама выбухае. Выбух пакрывае вобласць і выпальвае ману залежна ад узроўню <font color='#d671a9'>Wex</font>, наносячы шкоду за кожную адзінку выпаленай маны. Калі EMP выпальвае ману варожаму герою, Invoker атрымлівае %self_mana_restore_pct%%% ад выпаленай маны."
 		//"DOTA_Tooltip_ability_invoker_emp_Facet_invoker_wex_focus"					"E.M.P. deals its damage again to all barriers."
 		"DOTA_Tooltip_ability_invoker_emp_shard_description"			"Павялічвае шкоду за адзінку маны, спаленай гэтай здольнасцю, і прыцягвае ворагаў да цэнтру дзеяння з хуткасцю %drag_speed% адзінак за сэкунду."
 		"DOTA_Tooltip_ability_invoker_emp_Lore"										"Злавеснае ўзбурэнне Эндалеона."
@@ -6680,7 +6680,7 @@
 		"DOTA_Tooltip_ability_invoker_emp_drag_speed"								"ХУТКАСЦЬ ПРЫЦЯГВАННЯ:"
 
 		"DOTA_Tooltip_ability_invoker_alacrity"										"Alacrity"
-		"DOTA_Tooltip_ability_invoker_alacrity_Description"							"Выклікае ў саюзніка прыліў сілаў, павялічваючы ягоную хуткасць атакі ў залежнасці ад узроўню <font color='#d671a9'>Wex</font> і павышаючы шкоду ад атак у залежнасці ад узроўню <font color='#cabe68'>Exort</font>."
+		"DOTA_Tooltip_ability_invoker_alacrity_Description"							"Выклікае ў саюзніка прыліў сілаў, павялічваючы ягоную хуткасць атакі залежна ад узроўню <font color='#d671a9'>Wex</font> і павышаючы шкоду ад атак залежна ад узроўню <font color='#cabe68'>Exort</font>."
 		"DOTA_Tooltip_ability_invoker_alacrity_Lore"								"Заклён імклівасці Гастэра."
 		"DOTA_Tooltip_ability_invoker_alacrity_bonus_attack_speed"					"ДАД. ХУТКАСЦЬ АТАКІ (<font color='#d671a9'>WEX</font>):\n"
 		"DOTA_Tooltip_ability_invoker_alacrity_bonus_damage"						"ДАДАТКОВАЯ ШКОДА (<font color='#cabe68'>EXORT</font>):\n"
@@ -6690,7 +6690,7 @@
 
 
 		"DOTA_Tooltip_ability_invoker_chaos_meteor"									"Chaos Meteor"
-		"DOTA_Tooltip_ability_invoker_chaos_meteor_Description"						"Invoker сцягвае з космасу палымяны мэтэор ва ўказанае месца. Прызямліўшыся, мэтэор коціцца наперад, бесперапынна наносячы шкоду ў залежнасці ад узроўню <font color='#cabe68'>Exort</font> і коцячыся тым далей, чым вышэйшы ўзровень <font color='#d671a9'>Wex</font>. Істоты, якіх зачапіў мэтэор, таксама ненадоўга загараюцца і атрымліваюць дадатковую шкоду ў залежнасці ад узроўню <font color='#cabe68'>Exort</font>."
+		"DOTA_Tooltip_ability_invoker_chaos_meteor_Description"						"Invoker сцягвае з космасу палымяны мэтэор ва ўказанае месца. Прызямліўшыся, мэтэор коціцца наперад, бесперапынна наносячы шкоду залежна ад узроўню <font color='#cabe68'>Exort</font> і коцячыся тым далей, чым вышэйшы ўзровень <font color='#d671a9'>Wex</font>. Істоты, якіх зачапіў мэтэор, таксама ненадоўга загараюцца і атрымліваюць дадатковую шкоду залежна ад узроўню <font color='#cabe68'>Exort</font>."
 
 	//	"DOTA_Tooltip_ability_invoker_chaos_meteor_Facet_invoker_exort_focus"		"Chaos Meteor has %bonus_area_of_effect% bonus radius and %bonus_travel_distance% bonus travel distance."
 
@@ -6733,7 +6733,7 @@
 		"DOTA_Tooltip_ability_forged_spirit_melting_strike_max_armor_removed"		"МАКСЫМУМ ЭФЭКТАЎ:"
 		"DOTA_Tooltip_ability_forged_spirit_melting_strike_duration"				"ПРАЦЯГЛАСЦЬ:"
 		"DOTA_Tooltip_ability_invoker_ice_wall"										"Ice Wall"
-		"DOTA_Tooltip_ability_invoker_ice_wall_Description"							"Стварае сцяну суцэльнага лёду проста перад Invoker на час, што залежыць ад узроўню <font color='#7998b5'>Quas</font>. Люты холад ад яе моцна запавольвае ворагаў паблізу ў залежнасці ад узроўню <font color='#7998b5'>Quas</font> і кожную сэкунду наносіць шкоду ў залежнасці ад узроўню <font color='#cabe68'>Exort</font>."
+		"DOTA_Tooltip_ability_invoker_ice_wall_Description"							"Стварае сцяну суцэльнага лёду проста перад Invoker на час, што залежыць ад узроўню <font color='#7998b5'>Quas</font>. Люты холад ад яе моцна запавольвае ворагаў паблізу залежна ад узроўню <font color='#7998b5'>Quas</font> і кожную сэкунду наносіць шкоду залежна ад узроўню <font color='#cabe68'>Exort</font>."
 		"DOTA_Tooltip_ability_invoker_ice_wall_Lore"								"Пагібельная сцяна Корыкса."		
 		"DOTA_Tooltip_ability_invoker_ice_wall_duration"							"ЧАС ДЗЕЯННЯ (<font color='#7998b5'>QUAS</font>):\n"		
 		"DOTA_Tooltip_ability_invoker_ice_wall_slow"								"%ЗАПАВОЛЬВАННЕ (<font color='#7998b5'>QUAS</font>):\n"
@@ -6805,7 +6805,7 @@
 		"DOTA_Tooltip_ability_invoker_cold_snap_ad_freeze_damage"				"ШКОДА АД ЗАМАРОЗКІ:"
 		"DOTA_Tooltip_ability_invoker_cold_snap_ad_freeze_cooldown"				"ІНТЭРВАЛ УДАРАЎ ХОЛАДУ:"
 		"DOTA_Tooltip_ability_invoker_ghost_walk_ad"							"Ghost Walk (AD)"
-		"DOTA_Tooltip_ability_invoker_ghost_walk_ad_Description"				"Invoker кіруе лёдам і электрычнай энэргіяй вакол сябе, робячы сваё цела нябачным. Парушэнне раўнавагі элемэнтаў запавольвае ворагаў паблізу, а таксама самога Invoker — у залежнасці ад узроўню."
+		"DOTA_Tooltip_ability_invoker_ghost_walk_ad_Description"				"Invoker кіруе лёдам і электрычнай энэргіяй вакол сябе, робячы сваё цела нябачным. Парушэнне раўнавагі элемэнтаў запавольвае ворагаў паблізу, а таксама самога Invoker — залежна ад узроўню."
 		"DOTA_Tooltip_ability_invoker_ghost_walk_ad_Lore"						"Прывід Мірота."
 		"DOTA_Tooltip_ability_invoker_ghost_walk_ad_Note0"						"Не запавольвае ворагаў, неўспрымальных да эфэктаў."
 		"DOTA_Tooltip_ability_invoker_ghost_walk_ad_self_slow"					"%ХУТКАСЦЬ ГЕРОЯ:\n"
@@ -7849,7 +7849,7 @@
 		"DOTA_Tooltip_ability_meepo_divided_we_stand_shard_description"	"Divided We Stand можна ўжыць, каб падхапіць саюзнага Meepo ці крыпа: Meepo, які нясе, ня можа атакаваць, а істота, якую нясуць, ня можа дзейнічаць. Падздольнасцю можна кінуць гэтую істоту ў мэту, наносячы шкоду і запавольваючы ворагаў у радыюсе %radius_tooltip% ад месца падзення.<br><br>Калі нясуць Meepo, ён падзяляе шкоду з тым, хто яго нясе. Калі ня кінуць своечасова, істота падае сама."
 
 		"DOTA_Tooltip_ability_meepo_geomancy"							"Geomancy"
-		"DOTA_Tooltip_ability_meepo_geomancy_Description"				"Meepo атрымлівае сам і дае сваім клонам кумулятыўныя бонусы ў залежнасці ад мясцовасці. Кожны Meepo перадае свой бонус астатнім.<br><br>Калі ў радыюсе %tree_radius% ёсць дрэва, ён атрымлівае +%tree_regen% да аднаўлення здароўя.<br><br>Калі ён стаіць на глебе, ён атрымлівае +%dirt_move_speed%%% да хуткасці перасоўвання.<br><br>Калі ён у вадзе, ягоныя атакі на %water_slow_duration% сэк. запавольваюць мэту на %water_move_slow%%%."
+		"DOTA_Tooltip_ability_meepo_geomancy_Description"				"Meepo атрымлівае сам і дае сваім клонам кумулятыўныя бонусы залежна ад мясцовасці. Кожны Meepo перадае свой бонус астатнім.<br><br>Калі ў радыюсе %tree_radius% ёсць дрэва, ён атрымлівае +%tree_regen% да аднаўлення здароўя.<br><br>Калі ён стаіць на глебе, ён атрымлівае +%dirt_move_speed%%% да хуткасці перасоўвання.<br><br>Калі ён у вадзе, ягоныя атакі на %water_slow_duration% сэк. запавольваюць мэту на %water_move_slow%%%."
 		"DOTA_Tooltip_ability_meepo_geomancy_Note0"						"Глебай лічацца ўсе паверхні, апроч вады."
 
 		"DOTA_Tooltip_modifier_meepo_geostrike_debuff"					"Geomancy"
@@ -7925,7 +7925,7 @@
 		"DOTA_Tooltip_ability_visage_grave_chill_movespeed_bonus"		"%КРАДЗЕЖ ХУТКАСЦІ ПЕРАСОЎВАННЯ:"
 		"DOTA_Tooltip_ability_visage_grave_chill_attackspeed_bonus"		"КРАДЗЕЖ ХУТКАСЦІ АТАКІ:"
 		"DOTA_Tooltip_ability_visage_grave_chill_target_radius"			"РАДЫЮС:"
-		"DOTA_Tooltip_ability_visage_grave_chill_penalty"				"%ЗМЯНШЭННЕ ЭФЭКТУ ПА ДРУГАСНЫМ МЭТАМ:"
+		"DOTA_Tooltip_ability_visage_grave_chill_penalty"				"%ЗМЯНШЭННЕ ЭФЭКТУ ДЛЯ ДРУГАСНЫХ МЭТАЎ:"
 		"DOTA_Tooltip_ability_visage_grave_chill_chill_duration"		"ПРАЦЯГЛАСЦЬ:"
 		"DOTA_Tooltip_ability_visage_soul_assumption"					"Soul Assumption"
 		"DOTA_Tooltip_ability_visage_soul_assumption_Description"		"Visage назапашвае зарады эсэнцыі душ кожны раз, калі героі паблізу атрымліваюць больш за %damage_limit% шкоды. Выпушчаная эсэнцыя наносіць мэце базавую шкоду і дадатковую шкоду за кожны назапашаны зарад."
@@ -7941,7 +7941,7 @@
 		"DOTA_Tooltip_ability_visage_soul_assumption_damage_limit"		"ПАРОГ ШКОДЫ ДЛЯ ЗАРАДУ:"
 		"DOTA_Tooltip_ability_visage_soul_assumption_radius"			"РАДЫЮС ЗБОРУ ЗАРАДАЎ:"
 		"DOTA_Tooltip_ability_visage_gravekeepers_cloak"				"Gravekeeper's Cloak"
-		"DOTA_Tooltip_ability_visage_gravekeepers_cloak_Description"	"Visage стварае на сабе пластавы бар'ер, што бароніць яго ад шкоды. Калі ён атрымлівае шкоду ад гульца, адзін пласт знікае і пэўны час аднаўляецца.<br><br>Паслугачы ў радыюсе %radius% ад Visage таксама абароненыя ягоным плашчом — у залежнасці ад колькасці пластоў у Visage."
+		"DOTA_Tooltip_ability_visage_gravekeepers_cloak_Description"	"Visage стварае на сабе пластавы бар'ер, што бароніць яго ад шкоды. Калі ён атрымлівае шкоду ад гульца, адзін пласт знікае і пэўны час аднаўляецца.<br><br>Паслугачы ў радыюсе %radius% ад Visage таксама абароненыя ягоным плашчом — залежна ад колькасці пластоў у Visage."
 		"DOTA_Tooltip_ability_visage_gravekeepers_cloak_shard_Description"	"Дадае актыўны кампанэнт: Visage можа ўжыць Stone Form, аглушаючы ворагаў у радыюсе <span class=\"GameplayVariable\">375</span> на <span class=\"GameplayVariable\">0,8/1,0/1,2</span> сэк., наносячы ім <span class=\"GameplayVariable\">60/100/140</span> шкоды і робячыся няўразлівым на <span class=\"GameplayVariable\">6</span> сэк. Аднаўляе да %shard_hp_restoration_pct%%% здароўя."
 		"DOTA_Tooltip_ability_visage_gravekeepers_cloak_shard_cooldown"	"ПЕРАЗАРАДКА:"
 		"DOTA_Tooltip_ability_visage_gravekeepers_cloak_shard_manacost"	"ВЫДАТАК МАНЫ:"
@@ -9541,7 +9541,7 @@
 		"DOTA_Tooltip_Facet_elder_titan_deconstruction"						"Deconstruction"		
 		"DOTA_Tooltip_Facet_elder_titan_deconstruction_Description"			"Аўра ад Natural Order паступова змяншае супраціў магіі і панцыр звыш звычайнага эфэкту."		
 		"DOTA_Tooltip_ability_elder_titan_momentum"							"Momentum"
-		"DOTA_Tooltip_ability_elder_titan_momentum_Description"				"Панцыр героя павялічваецца ў залежнасці ад ягонай дадатковай хуткасці перасоўвання."
+		"DOTA_Tooltip_ability_elder_titan_momentum_Description"				"Панцыр героя павялічваецца залежна ад ягонай дадатковай хуткасці перасоўвання."
 		"DOTA_Tooltip_ability_elder_titan_momentum_Note0"					"Дадатковай хуткасцю перасоўвання лічыцца ўся хуткасць звыш базавай."
 		"DOTA_Tooltip_ability_elder_titan_momentum_Note1"					"Не змяншае панцыр уладальніка, калі ягоная хуткасць падае ніжэй за базавую."
 		"DOTA_Tooltip_ability_elder_titan_momentum_armor_from_movespeed"	"%ПАНЦЫР АД ДАД. ХУТКАСЦІ:"
@@ -10295,7 +10295,7 @@
 		"DOTA_Tooltip_ability_techies_minefield_sign_scepter_move_amt"		"ДАЛЬНАСЦЬ ПЕРАСОЎВАННЯ ДЛЯ СПРАЦОЎВАННЯ:"	
 
 		"DOTA_Tooltip_ability_techies_mutually_assured_destruction"		"M.A.D."
-		"DOTA_Tooltip_ability_techies_mutually_assured_destruction_Description"		"Павышае аднаўленне маны героя ў залежнасці ад ягонай максымальнай маны.<br><br>Загінуўшы, герой пакідае за сабой шалёную бочку, што выбухае праз %explosion_delay% сэк. і наносіць ворагам вакол шкоду, якая залежыць ад максымальнай маны ўладальніка."
+		"DOTA_Tooltip_ability_techies_mutually_assured_destruction_Description"		"Павышае аднаўленне маны героя залежна ад ягонай максымальнай маны.<br><br>Загінуўшы, герой пакідае за сабой шалёную бочку, што выбухае праз %explosion_delay% сэк. і наносіць ворагам вакол шкоду, якая залежыць ад максымальнай маны ўладальніка."
 		"DOTA_Tooltip_ability_techies_mutually_assured_destruction_Note0"			"Знясіленне адключае дадатковае аднаўленне маны."
 		"DOTA_Tooltip_ability_techies_mutually_assured_destruction_bonus_mana_as_mana_regen"	"%АДНАЎЛЕННЕ АД МАКС. МАНЫ:"
 		"DOTA_Tooltip_ability_techies_mutually_assured_destruction_radius"						"РАДЫЮС ВЫБУХУ:"
@@ -10519,7 +10519,7 @@
 		"DOTA_Tooltip_ability_monkey_king_tree_dance_perched_jump_distance"	"АДЛЕГЛАСЦЬ:"
 		"DOTA_Tooltip_ability_monkey_king_tree_dance_jump_damage_cooldown"	"ПЕРАЗАРАДКА ПРЫ АТРЫМАННІ ШКОДЫ:"
 		"DOTA_Tooltip_ability_monkey_king_primal_spring"					"Primal Spring"
-		"DOTA_Tooltip_ability_monkey_king_primal_spring_Description"		"ПЕРАРЫВАЛЬНАЯ — герой саскоквае з дрэва, наносячы шкоду ворагам ва ўказанай вобласці і запавольваючы іх. Шкода і запавольванне ўзмацняюцца ў залежнасці ад часу падрыхтоўкі здольнасці."
+		"DOTA_Tooltip_ability_monkey_king_primal_spring_Description"		"ПЕРАРЫВАЛЬНАЯ — герой саскоквае з дрэва, наносячы шкоду ворагам ва ўказанай вобласці і запавольваючы іх. Шкода і запавольванне ўзмацняюцца залежна ад часу падрыхтоўкі здольнасці."
 		"DOTA_Tooltip_ability_monkey_king_primal_spring_Lore"				"Скочыўшы з-пад прыкрыцця ў гушчу ворагаў, Сунь Укун бязлітасна атакуе."
 		"DOTA_Tooltip_ability_monkey_king_primal_spring_impact_damage"			"ШКОДА:"
 		"DOTA_Tooltip_ability_monkey_king_primal_spring_impact_movement_slow"	"%ЗАПАВОЛЬВАННЕ ПЕРАСОЎВАННЯ:"
@@ -11151,7 +11151,7 @@
 		"DOTA_Tooltip_modifier_snapfire_gobble_up_creep_Description"	"Істота сядзіць у жываце Мортымэра."
 
 		"DOTA_Tooltip_ability_snapfire_spit_creep"				"Spit Out"
-		"DOTA_Tooltip_ability_snapfire_spit_creep_Description"	"Выплёўвае істоту, што сядзела ў жываце, наносячы шкоду і аглушаючы ворагаў у вялікай вобласці. Пад істотай утвараецца лужына вогненнай сліны, што запавольвае ворагаў і наносіць пэрыядычную шкоду ў залежнасці ад цяперашняга ўзроўню Mortimer Kisses. У гэтае здольнасці няма мінімальнай дальнасці."
+		"DOTA_Tooltip_ability_snapfire_spit_creep_Description"	"Выплёўвае істоту, што сядзела ў жываце, наносячы шкоду і аглушаючы ворагаў у вялікай вобласці. Пад істотай утвараецца лужына вогненнай сліны, што запавольвае ворагаў і наносіць пэрыядычную шкоду залежна ад цяперашняга ўзроўню Mortimer Kisses. У гэтае здольнасці няма мінімальнай дальнасці."
 		"DOTA_Tooltip_ability_snapfire_spit_creep_Lore"					"ХА-ЦЬФУ!"
 		"DOTA_Tooltip_ability_snapfire_spit_creep_impact_radius"	"РАДЫЮС ПЛЯЎКА:"
 		"DOTA_Tooltip_ability_snapfire_spit_creep_stun_duration"	"ПРАЦЯГЛАСЦЬ АГЛУШЭННЯ:"
@@ -11305,7 +11305,7 @@
 		"DOTA_Tooltip_ability_dawnbreaker_solar_guardian_scepter_description"				"Аўра здольнасці дзейнічае яшчэ %scepter_aura_duration% сэк. пасля прызямлення і ідзе за ўладальнікам."
 
 		"DOTA_Tooltip_ability_dawnbreaker_break_of_dawn"										"Break of Dawn"
-		"DOTA_Tooltip_ability_dawnbreaker_break_of_dawn_Description"							"Пры ўзыходзе сонца ў героя павялічваюцца агляд і базавая шкода. Па меры дня гэтыя бонусы паступова змяншаюцца, пакуль не прападуць канчаткова з надыходам ночы. Калі герой выклікаў надыход дня самастойна, бонусы будуць дзейнічаць на поўную сілу да вяртання ночы."
+		"DOTA_Tooltip_ability_dawnbreaker_break_of_dawn_Description"							"Пры ўзыходзе сонца ў героя павялічваюцца агляд і базавая шкода. Цягам дня гэтыя бонусы паступова змяншаюцца, пакуль не прападуць канчаткова з надыходам ночы. Калі герой выклікаў надыход дня самастойна, бонусы будуць дзейнічаць на поўную сілу да вяртання ночы."
 		"DOTA_Tooltip_ability_dawnbreaker_break_of_dawn_scepter_description"					"Здольнасць таксама ўзмацняе лячэнне ад заклёнаў уладальніка ў той жа ступені, што і шкоду."
 		"DOTA_Tooltip_ability_dawnbreaker_break_of_dawn_max_dmg_pct"							"%МАКС. ПАВЕЛІЧЭННЕ ШКОДЫ:"
 		"DOTA_Tooltip_ability_dawnbreaker_break_of_dawn_max_vision_pct"							"%МАКС. ПАВЕЛІЧЭННЕ АГЛЯДУ:"
@@ -11369,7 +11369,7 @@
 		"DOTA_Tooltip_ability_dawnbreaker_luminosity_Note0"							"Лячэнне ад гэтае здольнасці павялічваецца ўзмацненнем папаўнення здароўя."
 		"DOTA_Tooltip_ability_dawnbreaker_luminosity_Note1"						"Атрыманне эфэктаў адключаецца знясіленнем."
 		"DOTA_Tooltip_Ability_dawnbreaker_luminosity_bonus_damage"				"%КРЫТЫЧНАЯ ШКОДА:"
-		"DOTA_Tooltip_Ability_dawnbreaker_luminosity_heal_pct"					"%ЛЯЧЭННЕ АД АТАКІ ПА ГЕРОЮ:"
+		"DOTA_Tooltip_Ability_dawnbreaker_luminosity_heal_pct"					"%ЛЯЧЭННЕ АД АТАКІ ПА ГЕРОІ:"
 		"DOTA_Tooltip_Ability_dawnbreaker_luminosity_heal_from_creeps"			"%ЗМЯНШЭННЕ ЛЯЧЭННЯ АД КРЫПАЎ:"
 		"DOTA_Tooltip_Ability_dawnbreaker_luminosity_attack_count"				"АТАК ДЛЯ СПРАЦОЎВАННЯ:"
 		"DOTA_Tooltip_Ability_dawnbreaker_luminosity_cooldown_reduction"				"ЗМЯНШЭННЕ ПЕРАЗАРАДАК:"
@@ -12937,7 +12937,7 @@
 		"DOTA_Tooltip_ability_special_bonus_unique_visage_1_Description"	"Эфэкт ад розных крыніцаў складаецца і доўжыцца {s:bonus_armor_reduction_duration} сэк."
 		"DOTA_Tooltip_ability_special_bonus_unique_visage_2"	"+{s:bonus_bonus_movement_speed} да хуткасці перасоўвання Visage і паслугачоў"
 		"DOTA_Tooltip_ability_special_bonus_unique_visage_3"	"Soul Assumption б'е па {s:bonus_target_count} мэтах"
-		"DOTA_Tooltip_ability_special_bonus_unique_visage_3_Description"	"Другі снарад Soul Assumption ляціць у выпадковага ворага ў радыюсе ўжывання. Героі выбіраюцца ў першую чаргу."
+		"DOTA_Tooltip_ability_special_bonus_unique_visage_3_Description"	"Другі снарад Soul Assumption ляціць у выпадковага ворага ў радыюсе ўжывання. Найперш выбіраюцца героі."
 		"DOTA_Tooltip_ability_special_bonus_unique_visage_4"	"+{s:bonus_soul_charge_damage} да шкоды за зарад Soul Assumption"
 		"DOTA_Tooltip_ability_special_bonus_unique_visage_5"	"Gravekeeper's Cloak дае +{s:bonus_armor} да панцыра"
 		"DOTA_Tooltip_ability_special_bonus_unique_visage_6"	"+{s:bonus_familiar_count} паслугач"
@@ -13088,7 +13088,7 @@
 		"DOTA_Tooltip_ability_special_bonus_unique_leshrac_6"	"+{s:bonus_damage} да шкоды ад Lightning Storm"
 		"DOTA_Tooltip_ability_special_bonus_unique_leshrac_7"	"+1 да ліку мэтаў выбуху ў Diabolic Edict"
 		"DOTA_Tooltip_ability_special_bonus_unique_leshrac_pulse_nova_lightning"			"Pulse Nova актывуе Lightning Storm"
-		 "DOTA_Tooltip_ability_special_bonus_unique_leshrac_pulse_nova_lightning_Description" "Кожныя {s:bonus_pulse_nova_lightning_interval} сэк. Lightning Storm б'е адной маланкай выпадковага ворага ў радыюсе Pulse Nova. Героі выбіраюцца ў першую чаргу."
+		 "DOTA_Tooltip_ability_special_bonus_unique_leshrac_pulse_nova_lightning_Description" "Кожныя {s:bonus_pulse_nova_lightning_interval} сэк. Lightning Storm б'е адной маланкай выпадковага ворага ў радыюсе Pulse Nova. Найперш выбіраюцца героі."
 		"DOTA_Tooltip_ability_special_bonus_unique_jakiro"	"+{s:bonus_stun_duration} сэк. аглушэння ад Ice Path"
 		"DOTA_Tooltip_ability_special_bonus_unique_jakiro_Description"	"Павялічвае як працягласць аглушэння, так і працягласць лёду."
 		"DOTA_Tooltip_ability_special_bonus_unique_jakiro_2"	"+{s:bonus_AbilityCastRange}% да шкоды і дальнасці Dual Breath"
@@ -13478,7 +13478,7 @@
 		"DOTA_Tooltip_ability_special_bonus_unique_windranger_5"	"+{s:bonus_max_movespeed} да макс. хуткасці перасоўвання ў Tailwind"
 		"DOTA_Tooltip_ability_special_bonus_unique_windranger_6"	"+{s:bonus_stun_duration} сэк. дзеяння Shackleshot"
 		"DOTA_Tooltip_ability_special_bonus_unique_windranger_7"	"Powershot дабівае герояў са здароўем ніжэй за {s:bonus_max_execute_threshold}% ад максымальнага"
-		"DOTA_Tooltip_ability_special_bonus_unique_windranger_7_Description"	"Парог дабівання — ад {s:bonus_min_execute_threshold}% да {s:bonus_max_execute_threshold}% макс. здароўя ў залежнасці ад сілы стралы."
+		"DOTA_Tooltip_ability_special_bonus_unique_windranger_7_Description"	"Парог дабівання — ад {s:bonus_min_execute_threshold}% да {s:bonus_max_execute_threshold}% макс. здароўя залежна ад сілы стралы."
 		"DOTA_Tooltip_ability_special_bonus_unique_windranger_8"	"–{s:bonus_focusfire_damage_reduction}% зніжэння шкоды ў Focus Fire"		
 		"DOTA_Tooltip_ability_special_bonus_unique_windranger_9"	"+{s:bonus_min_movespeed} да мін./макс. хуткасці ад Easy Breezy"
 		"DOTA_Tooltip_ability_special_bonus_unique_windranger_10"	"+{s:value} здароўя за сэкунду ад Windrun"
@@ -15359,7 +15359,7 @@
 		"DOTA_Tooltip_ability_tornado_tempest_far_damage"									"ШКОДА ЗВОДДАЛЬ:"
 
 		"DOTA_Tooltip_modifier_tornado_tempest_debuff"										"Tempest"
-		"DOTA_Tooltip_modifier_tornado_tempest_debuff_Description"							"Хуткасць перасоўвання зменшаная на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%, хуткасць атакі зменшаная на %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%. Атрымлівае пэрыядычную шкоду ў залежнасці ад таго, як блізка знаходзіцца віхура."
+		"DOTA_Tooltip_modifier_tornado_tempest_debuff_Description"							"Хуткасць перасоўвання зменшаная на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%, хуткасць атакі зменшаная на %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%. Атрымлівае пэрыядычную шкоду залежна ад таго, як блізка знаходзіцца віхура."
 
 		// Wildwing: Tornado
 
@@ -16160,7 +16160,7 @@
 		"DOTA_Tooltip_modifier_item_diffusal_blade_slow"				"Запавольванне ад Diffusal Blade"
 		"DOTA_Tooltip_modifier_item_diffusal_blade_slow_Description"	"Хуткасць перасоўвання зніжаная на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%."
 
-		"DOTA_Tooltip_ability_item_disperser_Description"				"<h1>Актыўнае: Suppress</h1> Ужывае на мэту і на ўладальніка развейванне. Калі мэтай быў вораг, таксама запавольвае ягонае перасоўванне на %enemy_effect_duration% сэк., а калі саюзнік — паскарае на %ally_effect_duration% сэк. і дае +%slow_resist%%% да супраціву запавольванню. Бонусы для саюзніка накладаюцца і на самога ўладальніка.<br><br>І запавольванне, і паскарэнне складаюць %phase_movement_speed%%% у момант ужывання, а па меры дзеяння паступова зніжаюцца да нуля.<br>Тып развейвання: <span class=\"GameplayValues GameplayVariable\">базавае</span>\n\n<h1>Пасіўнае: Manabreak</h1> Кожная атака спальвае %feedback_mana_burn% маны ворага і наносіць яму %damage_per_burn% фізычнай шкоды за адзінку спаленай маны."
+		"DOTA_Tooltip_ability_item_disperser_Description"				"<h1>Актыўнае: Suppress</h1> Ужывае на мэту і на ўладальніка развейванне. Калі мэтай быў вораг, таксама запавольвае ягонае перасоўванне на %enemy_effect_duration% сэк., а калі саюзнік — паскарае на %ally_effect_duration% сэк. і дае +%slow_resist%%% да супраціву запавольванню. Бонусы для саюзніка накладаюцца і на самога ўладальніка.<br><br>І запавольванне, і паскарэнне складаюць %phase_movement_speed%%% у момант ужывання, а затым паступова зніжаюцца да нуля.<br>Тып развейвання: <span class=\"GameplayValues GameplayVariable\">базавае</span>\n\n<h1>Пасіўнае: Manabreak</h1> Кожная атака спальвае %feedback_mana_burn% маны ворага і наносіць яму %damage_per_burn% фізычнай шкоды за адзінку спаленай маны."
 		"DOTA_Tooltip_ability_item_disperser_Lore"				"Калісьці яго даверылі генэрал-апосталу экспэдыцыйных войскаў Вернікаў Румуску."
 		"DOTA_Tooltip_ability_item_disperser_bonus_agility"				"+$agi"
 		"DOTA_Tooltip_ability_item_disperser_bonus_intellect"			"+$int"

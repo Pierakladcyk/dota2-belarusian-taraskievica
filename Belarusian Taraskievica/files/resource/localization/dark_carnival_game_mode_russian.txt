@@ -1055,7 +1055,7 @@
 		"DarkCarnival_HeroSelect_RecentChanges_Notes_1_4" "Дададзена некалькі новых варыянтаў этапаў і новых ворагаў"
 		"DarkCarnival_HeroSelect_RecentChanges_Notes_1_5" "Цяпер дае досвед героя Dota+: 5 за кожны пройдзены этап і яшчэ 50 за перамогу"
 		"DarkCarnival_HeroSelect_RecentChanges_Notes_1_6" "Раскапаныя дадатковыя антыкварныя прадметы"
-		"DarkCarnival_HeroSelect_RecentChanges_Notes_1_7" "Шматлікія змены моцы сувэніраў і паляпшэнняў: у цэлым паляпшэнні базавых здольнасцяў узмоцненыя, а паляпшэнні сувэніраў аслабленыя"
+		"DarkCarnival_HeroSelect_RecentChanges_Notes_1_7" "Шматлікія змены моцы сувэніраў і паляпшэнняў: агулам паляпшэнні базавых здольнасцяў узмоцненыя, а паляпшэнні сувэніраў аслабленыя"
 		"DarkCarnival_HeroSelect_RecentChanges_Notes_1_8" "Сувэніры, што падаўжаюць працягласць дзеяння ці маюць мэханіку, што бясконца ўзмацняецца, цяпер маюць абмежаванне на этап ці на ўжыванне"
 		"DarkCarnival_HeroSelect_RecentChanges_Notes_1_9" "Шматлікія змены балянсу ворагаў"
 		"DarkCarnival_HeroSelect_RecentChanges_Notes_1_10" "Супраціў магіі ў босаў цяпер мацней расце са складанасцю"
