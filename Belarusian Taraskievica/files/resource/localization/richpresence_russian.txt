@@ -5,12 +5,12 @@
 {
 "#DOTA_RP_INIT"	"Галоўнае мэню"
 "#DOTA_RP_IDLE"	"Галоўнае мэню (няма на месцы)"
-"#DOTA_RP_WAIT_FOR_PLAYERS_TO_LOAD"		"{%param0%}: загрузка гульцоў"
+"#DOTA_RP_WAIT_FOR_PLAYERS_TO_LOAD"		"{%param0%}: запампоўванне гульцоў"
 "#DOTA_RP_CUSTOM_GAME_SETUP"			"{%param0%}: выбар каманды ў гульнятэцы"
 "#DOTA_RP_PLAYER_DRAFT"					"{%param0%}: Immortal Draft"
 "#DOTA_RP_HERO_SELECTION"				"{%param0%}: выбар героя"
 "#DOTA_RP_STRATEGY_TIME"				"{%param0%}: стадыя плянавання"
-"#DOTA_RP_WAIT_FOR_MAP_TO_LOAD"			"{%param0%}: загрузка гульні"
+"#DOTA_RP_WAIT_FOR_MAP_TO_LOAD"			"{%param0%}: запампоўванне гульні"
 "#DOTA_RP_PRE_GAME"						"{%param0%}: падрыхтоўка да гульні"
 "#DOTA_RP_GAME_IN_PROGRESS"				"{%param0%}: у гульні"
 "#DOTA_RP_GAME_IN_PROGRESS_CUSTOM"		"У гульні (%param0%)"
@@ -302,7 +302,7 @@
 "#DOTA_Crownfall_EncounterStatus_NestOfThorns"				"«Палая карона», акт IV: Цярновае гняздо"
 "#DOTA_Crownfall_EncounterStatus_NestOfThorns_WithDifficulty"				"«Палая карона», акт IV: Цярновае гняздо, эшалён %NESTOFTHORNSDIFFICULTY%"
 "#DOTA_DarkCarnival_EncounterStatus_Lockpicking"				"«Цёмны карнавал»: Узлом замка"
-"#DOTA_DarkCarnival_EncounterStatus_SlarkBreakout"				"«Цёмны карнавал»: Шавецкі зьнос"
+"#DOTA_DarkCarnival_EncounterStatus_SlarkBreakout"				"«Цёмны карнавал»: Шавецкі знос"
 "#DOTA_DarkCarnival_EncounterStatus_BlimpJump"				"«Цёмны карнавал»: Дыры-джампэр"
 
 }

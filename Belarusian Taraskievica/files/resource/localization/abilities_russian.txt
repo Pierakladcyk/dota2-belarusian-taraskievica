@@ -5149,7 +5149,7 @@
 		"DOTA_Tooltip_ability_clinkz_death_pact_AbilityChargeRestoreTime"				"БАЗАВЫ ЧАС АДНАЎЛ. ЗАРАДУ:"
 
 		"DOTA_Tooltip_ability_clinkz_bone_and_arrow"								"Bone and Arrow"
-		"DOTA_Tooltip_ability_clinkz_bone_and_arrow_Description"	 				"Гінучы, Clinkz заклікае шкілета-лучніка."
+		"DOTA_Tooltip_ability_clinkz_bone_and_arrow_Description"	 				"Гінучы, Clinkz заклікае шкілета-лучніка. "
 		
 
 		"DOTA_Tooltip_Facet_clinkz_suppressive_fire"									"Suppressive Fire"		
@@ -5684,7 +5684,7 @@
 		"DOTA_Tooltip_ability_weaver_shukuchi"								"Shukuchi"
 		"DOTA_Tooltip_ability_weaver_shukuchi_Description"					"Weaver знікае з віду, атрымліваючы максымальную хуткасць перасоўвання і раняючы кожнага ворага, скрозь якога праходзіць."
 		"DOTA_Tooltip_ability_weaver_shukuchi_Facet_weaver_skitterstep"	"Shukuchi дае большую хуткасць перасоўвання і запавольвае ворагаў, скрозь якіх Weaver праходзіць."
-		"DOTA_Tooltip_ability_weaver_shukuchi_shard_Description"			"Shukuchi пакідае пазнаку на ворагах, якім наносіць шкоду; яна трымаецца %geminate_attack_mark_duration% сэк. Праз %shukuchi_attack_delay% сэк. пасля выхаду Weaver з Shukuchi пазначаныя ворагі ў межах %shukuchi_attack_mark_radius% таксама атрымаюць дадатковую атаку Geminate Attack."
+		"DOTA_Tooltip_ability_weaver_shukuchi_shard_Description"			"Shukuchi пакідае пазнаку на ворагах, якім наносіць шкоду; яна трымаецца %geminate_attack_mark_duration% сэк. Праз %shukuchi_attack_delay% сэк. пасля выхаду Weaver з Shukuchi пазначаныя ворагі ў межах %shukuchi_attack_mark_radius% таксама атрымаюць дадатковую атаку Geminate Attack. "
 		"DOTA_Tooltip_ability_weaver_shukuchi_Lore"							"Калі ткачы плялі матэрыю будовы сусвету, маленькія прасторава-часавыя тунэлі дазвалялі ім слізгаць скрозь час, каб лепш выконваць сваю працу."
 		"DOTA_Tooltip_ability_weaver_shukuchi_Note0"						"Наносіць шкоду кожнаму ворагу толькі адзін раз."
 		"DOTA_Tooltip_ability_weaver_shukuchi_damage"						"ШКОДА:"
@@ -8861,7 +8861,7 @@
 		"DOTA_Tooltip_ability_troll_warlord_whirling_axes_ranged_movement_speed"		"%ЗАПАВОЛЬВАННЕ ПЕРАСОЎВАННЯ:"
 		"DOTA_Tooltip_ability_troll_warlord_whirling_axes_ranged_AbilityManacost"	"ВЫДАТАК МАНЫ:"
 		"DOTA_Tooltip_ability_troll_warlord_whirling_axes_ranged_AbilityCooldown"	"ПЕРАЗАРАДКА:"
-		"DOTA_Tooltip_ability_troll_warlord_whirling_axes_melee"				"Whirling Axes (блізкі бой)"
+		"DOTA_Tooltip_ability_troll_warlord_whirling_axes_melee"				"Whirling Axes (бліжні бой)"
 		"DOTA_Tooltip_ability_troll_warlord_whirling_axes_melee_Description"	"Герой раскручвае вакол сябе дзве сякеры ў невялікай вобласці, наносячы ворагам шкоду і змушаючы іх прамахвацца."
 		"DOTA_Tooltip_ability_troll_warlord_whirling_axes_melee_scepter_description"	"Здольнасць развейвае адмоўныя эфэкты з уладальніка. Змяншае перазарадку і выдатак маны.<br><br>ТЫП РАЗВЕЙВАННЯ: базавае"
 		"DOTA_Tooltip_ability_troll_warlord_whirling_axes_melee_Lore"			"Трымай ворагаў блізка."
@@ -8967,7 +8967,7 @@
 
 		"DOTA_Tooltip_ability_centaur_mount"									"Hitch A Ride"
 		"DOTA_Tooltip_ability_centaur_mount_Lore"									"Для Брэдвадэна жаданне захаваць свой немалы гонар не ідзе ні ў якое параўнанне са смагай перамогі."
-		"DOTA_Tooltip_ability_centaur_mount_Description"						"Герой закідвае саюзніка ў воз за сабой. У возе саюзнік няўразлівы, можа ўжываць заклёны і атакаваць, але ня можа перасоўвацца сам па сабе, а ворагі ня могуць абраць яго мэтай. Павялічвае дальнасць атакі герояў блізкага бою на %melee_attack_range%."
+		"DOTA_Tooltip_ability_centaur_mount_Description"						"Герой закідвае саюзніка ў воз за сабой. У возе саюзнік няўразлівы, можа ўжываць заклёны і атакаваць, але ня можа перасоўвацца сам па сабе, а ворагі ня могуць абраць яго мэтай. Павялічвае дальнасць атакі герояў бліжняга бою на %melee_attack_range%."
 		"DOTA_Tooltip_ability_centaur_mount_duration"						"ПРАЦЯГЛАСЦЬ ПАЕЗДКІ:"
 		
 		"DOTA_Tooltip_ability_centaur_rawhide"							"Rawhide"
@@ -11519,7 +11519,7 @@
 		"DOTA_Tooltip_Facet_marci_buddy_system_Description"					"Герой і саюзнік, якога ён бароніць, вылечваюць адно аднаго на долю ад лячэння гэтай здольнасцю."			
 
 		"DOTA_Tooltip_Facet_marci_fleeting_fury"							"Fleeting Fury"
-		"DOTA_Tooltip_Facet_marci_fleeting_fury_Description"				"Пасля прызямлення ад здольнасці Rebound герой атрымлівае камбінацыю лютасці."
+		"DOTA_Tooltip_Facet_marci_fleeting_fury_Description"				"Пасля прызямлення ад здольнасці Rebound герой атрымлівае камбінацыю лютасці. "
 
 		"DOTA_Tooltip_Facet_marci_pickmeup"							"Pick-me-up"
 		"DOTA_Tooltip_Facet_marci_pickmeup_Description"				"Дадае здольнасці Rebound альтэрнатыўнае ўжыванне, што дазваляе зрабіць скачок разам з саюзнікам."
@@ -11749,7 +11749,7 @@
 		"DOTA_Tooltip_Facet_muerta_ofrenda"									"Ofrenda"
 		"DOTA_Tooltip_Facet_muerta_ofrenda_Description"						"Дазваляе размясціць на мапе афрэнду, што дае герою бонусы і робіцца новым месцам ягонага ўваскрашэння."
 		"DOTA_Tooltip_Facet_muerta_slingshot"								"Quickdraw"
-		"DOTA_Tooltip_Facet_muerta_slingshot_Description"					"Траплянне па героі рыкашэтам ад здольнасці Dead Shot павялічвае шанец спрацоўвання Gunslinger.<br><br>Спрацоўванне Gunslinger скарачае цяперашнюю перазарадку здольнасці Dead Shot."
+		"DOTA_Tooltip_Facet_muerta_slingshot_Description"					"Траплянне па героі рыкашэтам ад здольнасці Dead Shot павялічвае шанец спрацоўвання Gunslinger.<br><br>Спрацоўванне Gunslinger скарачае цяперашнюю перазарадку здольнасці Dead Shot. "
 
 		"DOTA_Tooltip_ability_muerta_ofrenda"								"Ofrenda"
 		"DOTA_Tooltip_ability_muerta_ofrenda_Description"					"Герой устанаўлівае ў выбраным месцы афрэнду — святы алтар, што служыць наступным месцам уваскрашэння і павялічвае хуткасць атакі ўладальніка, калі ён знаходзіцца паблізу.<br><br>Пасля ўваскрашэння каля афрэнды герой атрымае бесцялесную форму ад Pierce The Veil на %pierce_the_veil_duration_pct%%% ад звычайнай працягласці.<br><br>У афрэнды ёсць адмысловая здольнасць, што дазваляе яе знішчыць і даступная толькі ўладальніку. Адначасова можа існаваць толькі адна афрэнда."
@@ -14945,7 +14945,7 @@
 		"DOTA_Tooltip_Ability_roshan_devotion_Description"	"У Рашана мноства ахоўных здольнасцяў: ён атрымлівае менш шкоды ад атак ілюзіяў, мае супраціў магіі ў 55%%, а таксама бонус да панцыра, што павялічваецца з часам."
 		
 		"DOTA_Tooltip_Ability_roshan_revengeroar"				"Roar of Retribution"
-		"DOTA_Tooltip_Ability_roshan_revengeroar_Description"	"Калі Рашана атакуе каманда, што забіла яго мінулым разам, ён выдае чутны на ўсю мапу рык, які наносіць шкоду ўсім істотам у радыюсе %radius%, накладае на іх бяссілле на %disarm_duration% сэк. і павялічвае шкоду, што яны атрымліваюць, на %damage_pct%%%."
+		"DOTA_Tooltip_Ability_roshan_revengeroar_Description"	"Калі Рашана атакуе каманда, што забіла яго мінулым разам, ён выдае чутны на ўсю мапу рык, які наносіць шкоду ўсім істотам у радыюсе %radius%, накладае на іх бяссілле на %disarm_duration% сэк. і павялічвае шкоду, што яны атрымліваюць, на %damage_pct%%%. "
 		"DOTA_Tooltip_Ability_roshan_revengeroar_damage_growth"			"ПРЫРОСТ ШКОДЫ Ў ХВІЛІНУ:"
 		"DOTA_Tooltip_Ability_roshan_revengeroar_damage"	"ШКОДА:"
 		"DOTA_Tooltip_Ability_roshan_revengeroar_duration"		"ПРАЦЯГЛАСЦЬ ПАВЕЛІЧЭННЯ ШКОДЫ:"
@@ -15212,7 +15212,7 @@
 		"DOTA_Tooltip_ability_ogre_magi_frost_armor_slow_duration"							"ПРАЦЯГЛАСЦЬ ЗАПАВОЛЬВАННЯ:"
 
 		"DOTA_Tooltip_modifier_ogre_magi_frost_armor"										"Ice Armor"
-		"DOTA_Tooltip_modifier_ogre_magi_frost_armor_Description"							"Панцыр павялічаны на %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%. Варожыя істоты блізкага бою, што атакуюць, будуць цярпець ад зніжанай хуткасці перасоўвання і атакі."
+		"DOTA_Tooltip_modifier_ogre_magi_frost_armor_Description"							"Панцыр павялічаны на %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%. Варожыя істоты бліжняга бою, што атакуюць, будуць цярпець ад зніжанай хуткасці перасоўвання і атакі."
 		"DOTA_Tooltip_modifier_ogre_magi_frost_armor_slow"									"Запавольванне ад Ice Armor"
 		"DOTA_Tooltip_modifier_ogre_magi_frost_armor_slow_Description"						"Хуткасць перасоўвання зменшаная на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%, хуткасць атакі зменшаная на %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%."
 
@@ -16552,7 +16552,7 @@
 		"DOTA_Tooltip_ability_item_safety_bubble_Note0"					"Шкода бар'еру на ілюзіях павялічваецца ў адпаведнасці са шкодай, якую атрымлівае ілюзія."
 		"DOTA_Tooltip_ability_item_whisper_of_the_dread_Description"		"<h1>Пасіўнае: Tunnel Vision</h1> Змяншае дзённы агляд уладальніка на %vision_penalty%%%, але павялічвае ягоную шкоду заклёнамі на %bonus_spell_damage%%%."
 		"DOTA_Tooltip_ability_item_whisper_of_the_dread_Lore"		"Вецер, што праходзіць праз гэты амулет, выдае жудасны гук."
-		"DOTA_Tooltip_ability_item_nemesis_curse_Description"				"<h1>Пасіўнае: Glass Cannon</h1> Павялічвае шкоду, што наносіцца ўладальніку, на %debuff_self%%%.\n<h1>Пасіўнае: Glassify</h1> Атакі ўладальніка накладаюць на ахвяру эфэкт, які павялічвае шкоду, што наносіцца па ёй, на %debuff_enemy%%%. Працягласць: %debuff_enemy_duration% сэк. Гэты эфэкт можа дзейнічаць толькі на адну мэту адначасова."
+		"DOTA_Tooltip_ability_item_nemesis_curse_Description"				"<h1>Пасіўнае: Glass Cannon</h1> Павялічвае шкоду, што наносіцца ўладальніку, на %debuff_self%%%.\n<h1>Пасіўнае: Glassify</h1> Атакі ўладальніка накладаюць на ахвяру эфэкт, які павялічвае шкоду, што наносіцца па ёй, на %debuff_enemy%%%. Працягласць: %debuff_enemy_duration% сэк. Гэты эфэкт можа дзейнічаць толькі на адну мэту адначасова. "
 		"DOTA_Tooltip_modifier_item_nemesis_curse_debuff"						"Крохкасць"
 		"DOTA_Tooltip_modifier_item_nemesis_curse_debuff_Description"			"Гэтая істота атрымлівае на %dMODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE%%% больш шкоды."
 
