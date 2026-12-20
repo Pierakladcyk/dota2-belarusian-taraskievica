@@ -32,8 +32,8 @@ ICU-множныя лікі, граматычны род) захаваныя п�
 | richpresence | 139 | 100% |
 | quartero | 76 | 100% |
 | chat | 10 | 100% |
-| dark_carnival_game_mode (рэжым «Алея вар'яцтва») | 1 007 | 99,8% |
-| novels/darkcarnival (сюжэт «Цёмнага карнавалу») | 1 956 | 99,2% |
+| dark_carnival_game_mode (рэжым «Алея вар'яцтва») | 1 007 | 99,9% |
+| novels/darkcarnival (сюжэт «Цёмнага карнавалу») | 1 956 | 100% |
 | novels/seasonal | 1 152 | 99,8% |
 | vdata (9 файлаў) | 633 | 100% |
 | vdata/monster_hunter_world | 858 | 100% |
@@ -51,7 +51,7 @@ ICU-множныя лікі, граматычны род) захаваныя п�
 
 Кожны радок звяраецца з `*_english.txt` па ключы: ангельскі арыгінал і наш тэкст
 чытаюцца побач. Радкі, дзе сэнс разыходзіўся, перапісаныя. Стан:
-`abilities`, `dark_carnival_game_mode`, `novels/darkcarnival` — 100%, `dota` — 54,8%;
+`abilities`, `dark_carnival_game_mode`, `novels/darkcarnival` — 100%, `dota` — 83,0%;
 астатнія файлы ў чарзе.
 Radiant і Dire — **Зіхоткія** і **Ліхія**, Diretide — **«Ліхі прыліў»** (паводле ангельскай, а не калькі з расейскай).
 
