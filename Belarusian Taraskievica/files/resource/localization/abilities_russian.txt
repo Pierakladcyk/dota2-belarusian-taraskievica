@@ -720,7 +720,7 @@
 		"DOTA_Tooltip_ability_necronomicon_warrior_last_will_Description"				"Наносіць шкоду забойцу Necronomicon Warrior."
 		"DOTA_Tooltip_ability_necronomicon_warrior_last_will_explosion"					"ШКОДА:"
 		"DOTA_Tooltip_ability_necronomicon_warrior_sight"								"True Sight"
-		"DOTA_Tooltip_ability_necronomicon_warrior_sight_Description"					"Раскрывае нябачныя істоты."
+		"DOTA_Tooltip_ability_necronomicon_warrior_sight_Description"					"Раскрывае нябачных істотаў."
 		"DOTA_Tooltip_ability_necronomicon_warrior_sight_radius"						"РАДЫЮС:"
 		"DOTA_Tooltip_ability_necronomicon_archer_mana_burn"							"Mana Burn"
 		"DOTA_Tooltip_ability_necronomicon_archer_mana_burn_Description"				"Выпускае стралу, якая спальвае ману мэты і наносіць ёй шкоду, роўную ліку спаленай маны."
@@ -780,7 +780,7 @@
 		"DOTA_Tooltip_ability_antimage_blink_Description"								"Перамяшчэнне на кароткую адлегласць, што дазваляе ўварвацца ў сутычку ці хутка з яе ўцячы." 
 		"DOTA_Tooltip_ability_antimage_blink_Lore"										"У сутычцы з Мёртвымі багамі Anti-Mage спазнаў вартасць няўлоўнасці."
 		"DOTA_Tooltip_ability_antimage_blink_Note0"										"Дазваляе збіць з мэты многія снарады."
-		"DOTA_Tooltip_ability_antimage_blink_scepter_Description"						"Цягам %empowered_mana_break_duration%s сэк. пасля ўжывання гэтае здольнасці наступная атака з эфэктам Mana Break дадаткова спаліць %empowered_max_burn_pct_tooltip%%% максымальнай маны і ненадоўга забароніць ахвяры аднаўляць ману. Адмоўны эфэкт развеяць нельга."
+		"DOTA_Tooltip_ability_antimage_blink_scepter_Description"						"Цягам %empowered_mana_break_duration% сэк. пасля ўжывання гэтае здольнасці наступная атака з эфэктам Mana Break дадаткова спаліць %empowered_max_burn_pct_tooltip%%% максымальнай маны і ненадоўга забароніць ахвяры аднаўляць ману. Адмоўны эфэкт развеяць нельга."
 		"DOTA_Tooltip_ability_antimage_blink_empowered_mana_break_debuff_duration_tooltip"	"ПРАЦЯГЛАСЦЬ ЭФЭКТУ:"
 
 		"DOTA_Tooltip_ability_antimage_counterspell_ally"								"Counterspell Ally"
@@ -1487,7 +1487,7 @@
 		"DOTA_Tooltip_ability_witch_doctor_maledict_Description"						"Накладае сурокі на ўсіх варожых герояў і падкантрольных ім істотаў у невялікай вобласці, ад чаго яны кожную сэкунду атрымліваюць фіксаваную шкоду. Апроч гэтага, кожныя 4 сэкунды ім таксама наносіцца шкода, што залежыць ад колькасці здароўя, страчанага пасля накладання сурокаў."
 		"DOTA_Tooltip_ability_witch_doctor_maledict_Facet_witch_doctor_malpractice"		"Калі вораг гіне пад дзеяннем сурокаў, усе варожыя істоты ў радыюсе %spread_radius% ад яго атрымліваюць %spread_pct%%% шкоды, якую памерлы атрымаў бы пры наступным спрацоўванні."
 		"DOTA_Tooltip_ability_witch_doctor_maledict_Lore"								"Некаторыя заклёны вуду здольныя прымусіць ворага шкадаваць, што ён увязаўся з Witch Doctor."
-		"DOTA_Tooltip_ability_witch_doctor_maledict_Note0"								"Калі ў ахвяры больш здароўя, чым на момант вымаўлення гэтага заклёну, пэрыядычнай шкоды ня будзе."
+		"DOTA_Tooltip_ability_witch_doctor_maledict_Note0"								"Калі ў ахвяры больш здароўя, чым на момант вымаўлення гэтага заклёну, дадатковай шкоды кожныя 4 сэкунды ня будзе."
 		"DOTA_Tooltip_ability_witch_doctor_maledict_abilityduration"					"ПРАЦЯГЛАСЦЬ:"
 		"DOTA_Tooltip_ability_witch_doctor_maledict_radius"								"РАДЫЮС:"
 		"DOTA_Tooltip_ability_witch_doctor_maledict_bonus_damage"						"%ШКОДА АД СТРАЧАНАГА ЗДАРОЎЯ:"
@@ -1603,7 +1603,7 @@
 		"DOTA_Tooltip_ability_juggernaut_blade_fury_scepter_attack_damage_pct"			"ШКОДА АД АТАК ПАДЧАС КРУЧЭННЯ:"
 
 		"DOTA_Tooltip_ability_juggernaut_healing_ward"									"Healing Ward"
-		"DOTA_Tooltip_ability_juggernaut_healing_ward_Description"						"Заклікае Healing Ward, што лечыць усе саюзныя істоты непадалёк залежна ад іхнага максымальнага здароўя. Пасля заклікання Healing Ward перасоўваецца з хуткасцю %healing_ward_movespeed_tooltip%. Дзейнічае %abilityduration% сэк."
+		"DOTA_Tooltip_ability_juggernaut_healing_ward_Description"						"Заклікае Healing Ward, што лечыць усіх саюзных істотаў непадалёк залежна ад іхнага максымальнага здароўя. Пасля заклікання Healing Ward перасоўваецца з хуткасцю %healing_ward_movespeed_tooltip%. Дзейнічае %abilityduration% сэк."
 		"DOTA_Tooltip_ability_juggernaut_healing_ward_shard_Description"				"Павялічвае лячэнне і здароўе Healing Ward."
 		"DOTA_Tooltip_ability_juggernaut_healing_ward_Lore"								"Сярод рытуалаў, спасцігнутых на Выспе Масак, загойванне ранаў драбніцай магіі вуду аказалася даволі карысным."
 		"DOTA_Tooltip_ability_juggernaut_healing_ward_Note0"							"Healing Ward можна кіраваць."
@@ -1812,7 +1812,7 @@
 		
 		//EARTHSHAKER
 		"DOTA_Tooltip_ability_earthshaker_fissure"										"Fissure"
-		"DOTA_Tooltip_ability_earthshaker_fissure_Description"							"Earthshaker б'е па зямлі магутным татэмам, узнімаючы непраходны каменны грэбень, а таксама аглушаючы варожыя істоты ўздоўж ягонай лініі і наносячы ім шкоду."
+		"DOTA_Tooltip_ability_earthshaker_fissure_Description"							"Earthshaker б'е па зямлі магутным татэмам, узнімаючы непраходны каменны грэбень, а таксама аглушаючы варожых істотаў уздоўж ягонай лініі і наносячы ім шкоду."
 		"DOTA_Tooltip_ability_earthshaker_fissure_Lore"									"Нішыянскі татэм тэктанічнай сілай расколвае свет да самага ядра."		
 		"DOTA_Tooltip_ability_earthshaker_fissure_fissure_damage"				"ШКОДА:"		
 		"DOTA_Tooltip_ability_earthshaker_fissure_fissure_duration"						"ПРАЦЯГЛАСЦЬ FISSURE:"
@@ -2077,13 +2077,13 @@
 
 		//SVEN
 		"DOTA_Tooltip_ability_sven_storm_bolt"											"Storm Hammer"
-		"DOTA_Tooltip_ability_sven_storm_bolt_Description"								"Sven запускае сваю магічную рукавіцу, што наносіць шкоду і аглушае варожыя істоты ў невялікай вобласці вакол мэты."
-		"DOTA_Tooltip_ability_sven_storm_bolt_scepter_description"						"Павялічвае дальнасць ужывання да %AbilityCastRange% і ўжывае на мэту базавае развейванне. Дзейнічае на няўразлівыя істоты. Калі ўключанае альтэрнатыўнае ўжыванне, здольнасць наносіць дадатковыя %scepter_bonus_damage% шкоды, а Sven ляціць разам са Storm Hammer."
+		"DOTA_Tooltip_ability_sven_storm_bolt_Description"								"Sven запускае сваю магічную рукавіцу, што наносіць шкоду і аглушае варожых істотаў у невялікай вобласці вакол мэты."
+		"DOTA_Tooltip_ability_sven_storm_bolt_scepter_description"						"Павялічвае дальнасць ужывання да %AbilityCastRange% і ўжывае на мэту базавае развейванне. Дзейнічае на няўразлівых істотаў. Калі ўключанае альтэрнатыўнае ўжыванне, здольнасць наносіць дадатковыя %scepter_bonus_damage% шкоды, а Sven ляціць разам са Storm Hammer."
 		"DOTA_Tooltip_ability_sven_storm_bolt_Lore"										"Жалезная рукавіца мяцежнага рыцара, пазычаная ў бацькавай школе, выбівае дух з любога ворага."
 		"DOTA_Tooltip_ability_sven_storm_bolt_bolt_stun_duration"						"ПРАЦЯГЛАСЦЬ АГЛУШЭННЯ:"
 		"DOTA_Tooltip_ability_sven_storm_bolt_bolt_aoe"									"РАДЫЮС:"
 		"DOTA_Tooltip_ability_sven_great_cleave"										"Great Cleave"
-		"DOTA_Tooltip_ability_sven_great_cleave_Description"							"Sven б'е са страшэннай сілай, прасякаючы сваёй атакай усе варожыя істоты паблізу."
+		"DOTA_Tooltip_ability_sven_great_cleave_Description"							"Sven б'е са страшэннай сілай, прасякаючы сваёй атакай усіх варожых істотаў паблізу."
 		"DOTA_Tooltip_ability_sven_great_cleave_Lore"									"Вігільскія рыцары дагэтуль спадзяюцца адабраць у Sven скрадзены Клінок Выгнанніка — зброю, здольную пракладаць шырокія прасекі скрозь слабейшых ваяроў."
 		"DOTA_Tooltip_ability_sven_great_cleave_great_cleave_damage"					"%ПРАСЯКАЛЬНАЯ ШКОДА:"
 		"DOTA_Tooltip_ability_sven_great_cleave_cleave_distance"						"ДАЛЬНАСЦЬ ПРАСЯКАННЯ:"
@@ -2227,7 +2227,7 @@
 		"DOTA_Tooltip_ability_skeleton_king_bone_guard_skeleton_bonus_hero_damage"	"%ДАД. ШКОДА ШКІЛЕТАЎ ПА ГЕРОЯХ:"
 
 		"DOTA_Tooltip_ability_skeleton_king_spectral_blade"								"Spectral Blade"
-		"DOTA_Tooltip_ability_skeleton_king_spectral_blade_Description"					"Накладае сурокі на істоты, якія атакуе Wraith King: пасля затрымкі яны наносяць фіксаваную шкоду і зноў частку шкоды той атакі. На шкоду ад сурокаў дзейнічае вампірызм ад Vampiric Spirit, а зноў сурочыць тую самую істоту можна толькі праз пэўны час."
+		"DOTA_Tooltip_ability_skeleton_king_spectral_blade_Description"					"Накладае сурокі на істотаў, якіх атакуе Wraith King: пасля затрымкі яны наносяць фіксаваную шкоду і зноў частку шкоды той атакі. На шкоду ад сурокаў дзейнічае вампірызм ад Vampiric Spirit, а зноў сурочыць тую самую істоту можна толькі праз пэўны час."
 		"DOTA_Tooltip_ability_skeleton_king_spectral_blade_Lore"					"Вечная злосць украдзеных Астарыёнам душ прасочваецца ў рэальнасць з кожным ударам ягонага крыважэрнага мяча."
 		"DOTA_Tooltip_ability_skeleton_king_spectral_blade_cursed_damage"					"БАЗАВАЯ ШКОДА:"
 		"DOTA_Tooltip_ability_skeleton_king_spectral_blade_cursed_damage_pct"				"%ШКОДА СУРОКАЎ:"
@@ -2324,7 +2324,7 @@
 		"DOTA_Tooltip_ability_drow_ranger_multishot_Note1"								"Запавольванне і дадатковая шкода ад Frost Arrows не праходзяць скрозь неўспрымальнасць да магіі."
 
 		"DOTA_Tooltip_ability_drow_ranger_wave_of_silence"								"Gust"
-		"DOTA_Tooltip_ability_drow_ranger_wave_of_silence_Description"					"Выпускае хвалю, што абязмоўлівае і адштурхоўвае варожыя істоты, а таксама выяўляе нябачных. Чым бліжэй вораг да Drow Ranger, тым далей яго адкіне."
+		"DOTA_Tooltip_ability_drow_ranger_wave_of_silence_Description"					"Выпускае хвалю, што абязмоўлівае і адштурхоўвае варожых істотаў, а таксама выяўляе нябачных. Чым бліжэй вораг да Drow Ranger, тым далей яго адкіне."
 		"DOTA_Tooltip_ability_drow_ranger_wave_of_silence_Lore"							"Траксэкс даспадобы цішыня фізычнага бою, і яна заклікае спадчыну дроў, каб абарваць заклёны варожых магаў."
 		"DOTA_Tooltip_ability_drow_ranger_wave_of_silence_wave_width"					"ШЫРЫНЯ:"
 		"DOTA_Tooltip_ability_drow_ranger_wave_of_silence_silence_duration"				"ПРАЦЯГЛАСЦЬ:"
@@ -2503,7 +2503,7 @@
 		"DOTA_Tooltip_ability_bloodseeker_sanguivore_max_hp_percent_heal_tooltip"			"%ЛЯЧЭННЕ АД МАКС. ЗДАРОЎЯ:"
 
 		"DOTA_Tooltip_Facet_bloodseeker_arterial_spray"									"Arterial Spray"		
-		"DOTA_Tooltip_Facet_bloodseeker_arterial_spray_Description"			"Атакі Bloodseeker штурхаюць істоты пад дзеяннем Rupture."
+		"DOTA_Tooltip_Facet_bloodseeker_arterial_spray_Description"			"Атакі Bloodseeker штурхаюць істотаў пад дзеяннем Rupture."
 		"DOTA_Tooltip_Facet_bloodseeker_bloodrush"								"Bloodrush"		
 		"DOTA_Tooltip_Facet_bloodseeker_bloodrush_Description"					"Дазваляе ўжыць здольнасць Thirst, каб часова ўзмацніць бонус да хуткасці перасоўвання."		
 
@@ -2554,7 +2554,7 @@
 		//AXE
 		"DOTA_Tooltip_ability_axe_berserkers_call"										"Berserker's Call"
 		"DOTA_Tooltip_ability_axe_berserkers_call_Description"							"Axe кпіць з варожых істотаў паблізу, прымушаючы іх атакаваць яго, і на гэты час атрымлівае дадатковы панцыр."
-		"DOTA_Tooltip_ability_axe_berserkers_call_shard_description"  					"Berserker's Call накладае Battle Hunger на закранутыя істоты."
+		"DOTA_Tooltip_ability_axe_berserkers_call_shard_description"  					"Berserker's Call накладае Battle Hunger на закранутых істотаў."
 		"DOTA_Tooltip_ability_axe_berserkers_call_facet_axe_call_out"  					"Berserker's Call дае Axe больш дадатковага панцыра і павялічвае хуткасць атакі закранутых істотаў."
 
 		"DOTA_Tooltip_ability_axe_berserkers_call_abilitydraft_note"  				    "<span class=\"ADWarning\">Для поўнага эфэкту Aghanim's Scepter трэба абраць здольнасць <b>Battle Hunger</b>.</span>"
@@ -3429,7 +3429,7 @@
 
 		//CLOCKWERK
 		"DOTA_Tooltip_ability_rattletrap_battery_assault"								"Battery Assault"
-		"DOTA_Tooltip_ability_rattletrap_battery_assault_Description"					"Выпускае вельмі магутную шрапнэль у выпадковыя варожыя істоты паблізу, наносячы нязначную магічную шкоду і ненадоўга аглушаючы."
+		"DOTA_Tooltip_ability_rattletrap_battery_assault_Description"					"Выпускае вельмі магутную шрапнэль у выпадковых варожых істотаў паблізу, наносячы нязначную магічную шкоду і ненадоўга аглушаючы."
 		"DOTA_Tooltip_ability_rattletrap_battery_assault_Lore"							"Некаторыя прыстасаванні Балтазвяка не працуюць так, як трэба, так што ў баі іх можна проста ўзрываць."
 		"DOTA_Tooltip_ability_rattletrap_battery_assault_Note0"							"Дзейнічае далей, нават калі Clockwerk ня можа дзейнічаць."
 		"DOTA_Tooltip_ability_rattletrap_battery_assault_radius"						"РАДЫЮС:"
@@ -3641,7 +3641,7 @@
 		"DOTA_Tooltip_ability_tidehunter_gush_cast_range_scepter"  						"ДАЛЬНАСЦЬ:"
 		"DOTA_Tooltip_ability_tidehunter_gush_aoe_scepter"  							"РАДЫЮС:"
 		"DOTA_Tooltip_ability_tidehunter_gush_cooldown_scepter"  						"ПЕРАЗАРАДКА:"
-		"DOTA_Tooltip_ability_tidehunter_gush_scepter_description"						"Gush робіцца здольнасцю па кропцы: хваля дзейнічае на варожыя істоты па лініі. Змяншае перазарадку."
+		"DOTA_Tooltip_ability_tidehunter_gush_scepter_description"						"Gush робіцца здольнасцю па кропцы: хваля дзейнічае на варожых істотаў па лініі. Змяншае перазарадку."
 		"DOTA_Tooltip_ability_tidehunter_kraken_shell"									"Kraken Shell"
 		"DOTA_Tooltip_ability_tidehunter_kraken_shell_Description"						"Патаўшчае скуру Tidehunter, і тая пасіўна блякуе частку любой фізычнай шкоды ад атак. Шкода ад крыпаў блякуецца слабей. Скура таксама здымае адмоўныя эфэкты, калі атрыманая шкода пераходзіць пэўную мяжу.\n\nЗдольнасць можна актываваць, каб падвоіць блёк коштам %active_move_speed_penalty_pct%%% хуткасці перасоўвання. Трывае %active_duration% сэк.\n\nТЫП РАЗВЕЙВАННЯ: моцнае"
 		"DOTA_Tooltip_ability_tidehunter_kraken_shell_Facet_tidehunter_kraken_swell"		"Блёк шкоды ў Kraken Shell назаўжды павялічваецца з кожным варожым героем, што загінуў пад дзеяннем Anchor Smash."
@@ -3962,7 +3962,7 @@
 		"DOTA_Tooltip_ability_tinker_warp_grenade_range_reduction"						"%ЗМЯНШЭННЕ ДАЛЬНАСЦІ АТАКІ І ЗАКЛЁНАЎ:"
 		"DOTA_Tooltip_ability_tinker_warp_grenade_movement_slow_pct"					"%ЗАПАВОЛЬВАННЕ ПЕРАСОЎВАННЯ:"
 		"DOTA_Tooltip_ability_tinker_march_of_the_machines"								"March of the Machines"
-		"DOTA_Tooltip_ability_tinker_march_of_the_machines_Description"					"Заклікае войска мэханічных слуг, каб нішчыць варожыя істоты ў вобласці вакол Tinker."
+		"DOTA_Tooltip_ability_tinker_march_of_the_machines_Description"					"Заклікае войска мэханічных слуг, каб нішчыць варожых істотаў у вобласці вакол Tinker."
 		"DOTA_Tooltip_ability_tinker_march_of_the_machines_scepter_description"							"Робаты накладаюць эфэкт паступовага лячэння, які не складаецца, на саюзнікаў, скрозь якіх праяжджаюць."
 		"DOTA_Tooltip_ability_tinker_march_of_the_machines_facet_tinker_repair_bots"		"Робаты ад March of the Machines накладаюць эфэкт паступовага лячэння на саюзнікаў, скрозь якіх праяжджаюць. Лячэнне ад некалькіх робатаў не складаецца."
 		"DOTA_Tooltip_ability_tinker_march_of_the_machines_Lore"						"Нягледзячы на тое, што лябараторыю ўжо даўно запячаталі, радыёвыклік баявых робатаў усё яшчэ працуе."
@@ -4201,9 +4201,9 @@
 		"DOTA_Tooltip_ability_slardar_sprint_bonus_speed"								"%ДАД. ХУТКАСЦЬ ПЕРАСОЎВАННЯ:"
 		"DOTA_Tooltip_ability_slardar_sprint_duration"									"ПРАЦЯГЛАСЦЬ:"		
 		"DOTA_Tooltip_ability_slardar_slithereen_crush"									"Slithereen Crush"
-		"DOTA_Tooltip_ability_slardar_slithereen_crush_Description"						"Б'е па зямлі, пакідаючы сажалку вады, аглушаючы варожыя істоты паблізу і наносячы ім шкоду. Пасля аглушэння закранутыя істоты запаволеныя."
+		"DOTA_Tooltip_ability_slardar_slithereen_crush_Description"						"Б'е па зямлі, пакідаючы сажалку вады, аглушаючы варожых істотаў паблізу і наносячы ім шкоду. Пасля аглушэння закранутыя істоты запаволеныя."
 		"DOTA_Tooltip_ability_slardar_slithereen_crush_scepter_description"				"Павялічвае радыюс і працягласць сажалкі."
-		"DOTA_Tooltip_ability_slardar_slithereen_crush_shard_description"				"Slithereen Crush ненадоўга накладае Corrosive Haze на закранутыя істоты."
+		"DOTA_Tooltip_ability_slardar_slithereen_crush_shard_description"				"Slithereen Crush ненадоўга накладае Corrosive Haze на закранутых істотаў."
 		"DOTA_Tooltip_ability_slardar_slithereen_crush_Lore"							"Моц вады разам з ейнай хуткасцю праб'е нават найдужэйшую абарону."
 		"DOTA_Tooltip_ability_slardar_slithereen_crush_crush_damage"					"ШКОДА:"
 		"DOTA_Tooltip_ability_slardar_slithereen_crush_stun_duration"					"ПРАЦЯГЛАСЦЬ АГЛУШЭННЯ:"
@@ -4254,7 +4254,7 @@
 
 		//BEASTMASTER
 		"DOTA_Tooltip_ability_beastmaster_wild_axes"									"Wild Axes"
-		"DOTA_Tooltip_ability_beastmaster_wild_axes_Description"						"Beastmaster шпурляе свае сякеры і кліча іх назад: яны прасякаюць варожыя істоты і дрэвы на сваім шляху. Кожная сякера можа закрануць ворага толькі раз і павялічвае наступную шкоду ад Beastmaster і ягоных істотаў."
+		"DOTA_Tooltip_ability_beastmaster_wild_axes_Description"						"Beastmaster шпурляе свае сякеры і кліча іх назад: яны прасякаюць варожых істотаў і дрэвы на сваім шляху. Кожная сякера можа закрануць ворага толькі раз і павялічвае наступную шкоду ад Beastmaster і ягоных істотаў."
 		"DOTA_Tooltip_ability_beastmaster_wild_axes_shard_Description"						"Атакі Beastmaster па варожых героях таксама накладаюць адмоўны эфэкт Wild Axes адпаведнага ўзроўню."
 		"DOTA_Tooltip_ability_beastmaster_wild_axes_Lore"								"Вучачыся выжываць у дзікай прыродзе ў адзіночку, Beastmaster асвоіў і пару тамагаўкаў, аднолькава спрытна валячы імі і дрэвы, і ворагаў."
 		"DOTA_Tooltip_ability_beastmaster_wild_axes_Note0"								"Разбурае дрэвы."
@@ -4397,7 +4397,7 @@
 		"DOTA_Tooltip_Facet_venomancer_plague_carrier_Description"						"Venomous Gale стварае {s:bonus_num_created_wards_tooltip} чумных татэмы ад здольнасці Plague Ward вакол закранутых снарадам варожых герояў. Дадае шкоду ад здольнасці Septic Shock да шкоды татэмаў."
 		
 		"DOTA_Tooltip_ability_venomancer_plague_ward"									"Plague Ward"
-		"DOTA_Tooltip_ability_venomancer_plague_ward_Description"						"Заклікае чумны татэм, што атакуе варожыя істоты і пабудовы. Татэм неўспрымальны да магіі. Атакі татэму накладаюць Poison Sting ад Venomancer з %poison_sting_potency%%% шкоды і запавольвання."
+		"DOTA_Tooltip_ability_venomancer_plague_ward_Description"						"Заклікае чумны татэм, што атакуе варожых істотаў і пабудовы. Татэм неўспрымальны да магіі. Атакі татэму накладаюць Poison Sting ад Venomancer з %poison_sting_potency%%% шкоды і запавольвання."
 		"DOTA_Tooltip_ability_venomancer_plague_ward_Note0"								"Poison Sting ад чумнага татэму цалкам складаецца з Poison Sting ад Venomancer."
 		"DOTA_Tooltip_ability_venomancer_plague_ward_Lore"								"Спалучэнне даўніх талентаў траўніка і нанова набытых уменняў у прыгатаванні ядаў робіцца жывым увасабленнем чумы."
 		"DOTA_Tooltip_ability_venomancer_plague_ward_duration"							"ПРАЦЯГЛАСЦЬ:"
@@ -4487,7 +4487,7 @@
 		"DOTA_Tooltip_ability_faceless_void_time_lock_duration"							"ПРАЦЯГЛАСЦЬ:"
 		"DOTA_Tooltip_ability_faceless_void_time_lock_bonus_damage"						"ДАДАТКОВАЯ ШКОДА:"
 		"DOTA_Tooltip_ability_faceless_void_chronosphere"								"Chronosphere"
-		"DOTA_Tooltip_ability_faceless_void_chronosphere_Description"					"Стварае пухір у прасторы-часе, замыкаючы ў ім усе істоты ў зоне дзеяння; сам жа ўладальнік рухаецца ўсярэдзіне вельмі хутка. Эфэкт ня дзейнічае толькі на Faceless Void і падкантрольныя яму істоты. Нябачныя ворагі ў сфэры выяўляюцца."
+		"DOTA_Tooltip_ability_faceless_void_chronosphere_Description"					"Стварае пухір у прасторы-часе, замыкаючы ў ім усіх істотаў у зоне дзеяння; сам жа ўладальнік рухаецца ўсярэдзіне вельмі хутка. Эфэкт ня дзейнічае толькі на Faceless Void і падкантрольных яму істотаў. Нябачныя ворагі ў сфэры выяўляюцца."
 		"DOTA_Tooltip_ability_faceless_void_chronosphere_Lore"							"Калі адкрываецца праход у Кляшурэм, усе, хто ў ім апынуўся, наўрад ці змогуць вярнуцца назад."
 		"DOTA_Tooltip_ability_faceless_void_chronosphere_Note0"							"Спыняе ўсе істоты і пабудовы — і саюзныя, і варожыя, — апроч тых, што належаць Faceless Void."
 		"DOTA_Tooltip_ability_faceless_void_chronosphere_Note1"							"Faceless Void не застывае ўсярэдзіне сфэры, нават калі яе ўжыў ня ён."
@@ -4680,7 +4680,7 @@
 		"DOTA_Tooltip_ability_templar_assassin_refraction_Lore"							"Ужываючы сваю псіянічную вуаль, Ланая падпарадкоўвае законы прыроды сваёй волі."
 		"DOTA_Tooltip_ability_templar_assassin_refraction_Description"					"Templar Assassin робіцца надзвычай няўлоўнай, атрымліваючы невялікі бар'ер і бонус да сваёй шкоды. Эфэкты шкоды і ўнікнення лічацца асобна і спрацоўваюць абмежаваны лік разоў. Калі бар'ер знішчаны, на ягоным месцы ўзнікае новы, пакуль застаюцца зарады. Калі адзін удар нанёс бы больш шкоды, чым застаецца ў бар'еры, паглынаецца ўся гэтая шкода."
 		"DOTA_Tooltip_ability_templar_assassin_refraction_shard_Description"			"Павялічвае дадатковую шкоду і дазваляе ўжываць гэтую здольнасць падчас аглушэння."
-		"DOTA_Tooltip_ability_templar_assassin_refraction_Note0"						"Шкода, што адбірае здароўе, праходзіць праз абарону і не змяншае ліку эфэктаў здольнасці."
+		"DOTA_Tooltip_ability_templar_assassin_refraction_Note0"						"Шкода, што адымае здароўе наўпрост, праходзіць праз абарону і не змяншае ліку эфэктаў здольнасці."
 		"DOTA_Tooltip_ability_templar_assassin_refraction_instances"				"КОЛЬКАСЦЬ ЭФЭКТАЎ:"
 		"DOTA_Tooltip_ability_templar_assassin_refraction_bonus_damage"					"ДАДАТКОВАЯ ШКОДА:"
 		"DOTA_Tooltip_ability_templar_assassin_refraction_duration"						"ПРАЦЯГЛАСЦЬ:"
@@ -4699,7 +4699,7 @@
 
 		"DOTA_Tooltip_ability_templar_assassin_psi_blades"								"Psi Blades"
 		"DOTA_Tooltip_ability_templar_assassin_psi_blades_Lore"							"Ейныя кінжалы праймаюць як плоць, так і розум, пашыраючы ейнае разуменне таямніцы рэальнасці."
-		"DOTA_Tooltip_ability_templar_assassin_psi_blades_Description"					"Псіянічныя клінкі Templar Assassin прабіваюць мэту атакі наскрозь, закранаючы і раняючы варожыя істоты проста за ёю, а таксама даюць дадатковую дальнасць атакі. За кожную закранутую істоту шкода прабіцця змяншаецца на пэўную долю."
+		"DOTA_Tooltip_ability_templar_assassin_psi_blades_Description"					"Псіянічныя клінкі Templar Assassin прабіваюць мэту атакі наскрозь, закранаючы і раняючы варожых істотаў проста за ёю, а таксама даюць дадатковую дальнасць атакі. За кожную закранутую істоту шкода прабіцця змяншаецца на пэўную долю."
 
 		"DOTA_Tooltip_ability_templar_assassin_psi_blades_bonus_attack_range"			"ДАД. ДАЛЬНАСЦЬ АТАКІ:"
 		"DOTA_Tooltip_ability_templar_assassin_psi_blades_attack_spill_range"			"ДАЛЬНАСЦЬ ПРАБІЦЦЯ:"
@@ -5011,7 +5011,7 @@
 
 		//DARK SEER
 		"DOTA_Tooltip_ability_dark_seer_vacuum"											"Vacuum"
-		"DOTA_Tooltip_ability_dark_seer_vacuum_Description"								"Dark Seer стварае над выбранай вобласцю вакуўм, што ўцягвае варожыя істоты, збівае іхныя дзеянні і наносіць шкоду."
+		"DOTA_Tooltip_ability_dark_seer_vacuum_Description"								"Dark Seer стварае над выбранай вобласцю вакуўм, што ўцягвае варожых істотаў, збівае іхныя дзеянні і наносіць шкоду."
 		"DOTA_Tooltip_ability_dark_seer_vacuum_Lore"									"Іш'Кафэль стварае цэнтар прыцягнення ва ўказаным месцы."
 		"DOTA_Tooltip_ability_dark_seer_vacuum_Note0"									"Спыняе перарывальныя заклёны."
 		"DOTA_Tooltip_ability_dark_seer_vacuum_Note1"									"Сцягвае істотаў цягам %duration% сэк., а потым наносіць шкоду."
@@ -5090,7 +5090,7 @@
 
 		//CLINKZ
 		"DOTA_Tooltip_ability_clinkz_burning_barrage"											"Burning Barrage"
-		"DOTA_Tooltip_ability_clinkz_burning_barrage_Description"								"ПЕРАРЫВАЛЬНАЯ — Clinkz страляе некалькімі прабіўнымі стрэламі ва ўказаны бок. Яны трапляюць ва ўсе варожыя істоты, наносячы долю ад шкоды атак Clinkz і накладаючы эфэкты атакі."
+		"DOTA_Tooltip_ability_clinkz_burning_barrage_Description"								"ПЕРАРЫВАЛЬНАЯ — Clinkz страляе некалькімі прабіўнымі стрэламі ва ўказаны бок. Яны трапляюць ва ўсіх варожых істотаў, наносячы долю ад шкоды атак Clinkz і накладаючы эфэкты атакі."
 		"DOTA_Tooltip_ability_clinkz_burning_barrage_Lore"										"Цяжка сказаць, ці выклікана дрыжанне паветра вакол касцянога лучніка жарам ягонага распаленага сэрца, ці хуткасцю, з якой ён дастае стрэлы з калчану."
 		"DOTA_Tooltip_ability_clinkz_burning_barrage_Note0"										"Дальнасць ужывання здольнасці павялічваецца з дальнасцю атакі."
 		"DOTA_Tooltip_ability_clinkz_burning_barrage_abilitychanneltime"						"ПРАЦЯГЛАСЦЬ:"
@@ -5491,7 +5491,7 @@
 		"DOTA_Tooltip_Ability_night_stalker_midnight_feast_1"				"Breakfeast"
 		"DOTA_Tooltip_Ability_night_stalker_midnight_feast_2"				"Afternoon Feast"
 		"DOTA_Tooltip_Ability_night_stalker_midnight_feast_3"				"Evening Feast"
-		"DOTA_Tooltip_Ability_night_stalker_midnight_feast_Description"		"Night Stalker лечыць сябе, атакуючы варожыя істоты. Уначы здольнасць можна ўжыць, каб імгненна знішчыць любога крыпа, апроч старажытных, і аднавіць долю ад максымальных здароўя і маны Night Stalker."		
+		"DOTA_Tooltip_Ability_night_stalker_midnight_feast_Description"		"Night Stalker лечыць сябе, атакуючы варожых істотаў. Уначы здольнасць можна ўжыць, каб імгненна знішчыць любога крыпа, апроч старажытных, і аднавіць долю ад максымальных здароўя і маны Night Stalker."		
 		"DOTA_Tooltip_Ability_night_stalker_midnight_feast_Note0"			"На аб'ём лячэння ад атак уплывае папаўненне здароўя. Атакі не па героях лечаць слабей."
 		"DOTA_Tooltip_Ability_night_stalker_midnight_feast_attack_heal"		"ВАМПІРЫЗМ:"		
 		"DOTA_Tooltip_Ability_night_stalker_midnight_feast_hp_restore"		"%АДНАЎЛЕННЕ АД МАКС. ЗДАРОЎЯ:"
@@ -5532,7 +5532,7 @@
 		"DOTA_Tooltip_ability_broodmother_spin_web_destroy"								"Destroy Spin Web"
 		"DOTA_Tooltip_ability_broodmother_spin_web_destroy_Description"					"Знішчае выбранае павуцінне."
 		"DOTA_Tooltip_ability_broodmother_incapacitating_bite"							"Incapacitating Bite"
-		"DOTA_Tooltip_ability_broodmother_incapacitating_bite_Description"				"Яд Broodmother калечыць варожыя істоты: ейныя атакі запавольваюць, а закранутая істота атрымлівае шанец прамахнуцца сваімі атакамі і дадатковую шкоду ад атак."
+		"DOTA_Tooltip_ability_broodmother_incapacitating_bite_Description"				"Яд Broodmother калечыць варожых істотаў: ейныя атакі запавольваюць, а закранутая істота атрымлівае шанец прамахнуцца сваімі атакамі і дадатковую шкоду ад атак."
 		"DOTA_Tooltip_ability_broodmother_incapacitating_bite_Lore"						"Іклы чорнай павучыхі вылучаюць паралітычныя таксіны, выклікаючы павольную і пакутлівую смерць у тых, хто трапіў у ейнае павуцінне."
 		"DOTA_Tooltip_ability_broodmother_incapacitating_bite_Note0"					"Шанец промаху складаецца з шанцам ухілення ад здольнасцяў і асаблівасцяў ляндшафту."
         "DOTA_Tooltip_ability_broodmother_incapacitating_bite_attack_damage"             "ДАД. ШКОДА АД АТАК:"
@@ -5611,7 +5611,7 @@
 		"DOTA_Tooltip_ability_bounty_hunter_jinada_bonus_damage"						"ДАДАТКОВАЯ ШКОДА:"
 		"DOTA_Tooltip_ability_bounty_hunter_jinada_gold_steal"						"ВЫКРАДАННЕ ЗОЛАТА:"
 		"DOTA_Tooltip_ability_bounty_hunter_wind_walk"									"Shadow Walk"
-		"DOTA_Tooltip_ability_bounty_hunter_wind_walk_Description"						"Bounty Hunter робіцца нябачным, атрымлівае дадатковую хуткасць перасоўвання і магчымасць праходзіць праз іншыя істоты, пакуль не атакуе ці не ўжыве заклён. Калі ён перарве нябачнасць атакай, тая ненадоўга аглушыць мэту."
+		"DOTA_Tooltip_ability_bounty_hunter_wind_walk_Description"						"Bounty Hunter робіцца нябачным, атрымлівае дадатковую хуткасць перасоўвання і магчымасць праходзіць праз іншых істотаў, пакуль не атакуе ці не ўжыве заклён. Калі ён перарве нябачнасць атакай, тая ненадоўга аглушыць мэту."
 		"DOTA_Tooltip_ability_bounty_hunter_wind_walk_Lore"								"Прыдворныя блазны, што ўбачылі забойства караля Гофа, здолелі разгледзець толькі скачучы цень."
 		"DOTA_Tooltip_ability_bounty_hunter_wind_walk_Note0"							"Не спыняе перарывальныя заклёны."
 		"DOTA_Tooltip_ability_bounty_hunter_wind_walk_duration"							"ПРАЦЯГЛАСЦЬ НЯБАЧНАСЦІ:"
@@ -6241,7 +6241,7 @@
 
 		//Ursa
 		"DOTA_Tooltip_ability_ursa_earthshock"											"Earthshock"
-		"DOTA_Tooltip_ability_ursa_earthshock_Description"								"Ursa скача наперад на %hop_distance% адзінак і б'е па зямлі, ствараючы магутны штуршок, што раніць і на %abilityduration% сэк. запавольвае ўсе варожыя істоты паблізу."
+		"DOTA_Tooltip_ability_ursa_earthshock_Description"								"Ursa скача наперад на %hop_distance% адзінак і б'е па зямлі, ствараючы магутны штуршок, што раніць і на %abilityduration% сэк. запавольвае ўсіх варожых істотаў паблізу."
 		"DOTA_Tooltip_ability_ursa_earthshock_shard_description"						"Накладае на закранутых ворагаў %fury_swipe_stacks_on_hit% эфэкты Fury Swipes."
 		"DOTA_Tooltip_ability_ursa_earthshock_Lore"										"Як зямля здрыгаецца пад вагою магутных мядзведжых крокаў, так і супраціўнікі пачынаюць дрыжаць пры ягоным выглядзе."
 		"DOTA_Tooltip_ability_ursa_earthshock_movement_slow"							"%ЗАПАВОЛЬВАННЕ ПЕРАСОЎВАННЯ:"
@@ -6348,7 +6348,7 @@
 		"DOTA_Tooltip_ability_gyrocopter_homing_missile_stun_duration"				"ПРАЦЯГЛАСЦЬ АГЛУШЭННЯ:"
 		"DOTA_Tooltip_ability_gyrocopter_homing_missile_hit_damage"					"ШКОДА:"
 		"DOTA_Tooltip_ability_gyrocopter_flak_cannon"								"Flak Cannon"
-		"DOTA_Tooltip_ability_gyrocopter_flak_cannon_Description"					"Атакі Gyrocopter трапляюць ва ўсе варожыя істоты ў вобласці вакол яго — на абмежаваны лік атак. Дадатковыя атакі могуць выклікаць эфэкты атакі са зменшанай сілай, апроч высмоктвання здароўя і крытычнага ўдару. Трывае %abilityduration% сэк. ці пакуль атакі ня выдаткуюцца."
+		"DOTA_Tooltip_ability_gyrocopter_flak_cannon_Description"					"Атакі Gyrocopter трапляюць ва ўсіх варожых істотаў у вобласці вакол яго — на абмежаваны лік атак. Дадатковыя атакі могуць выклікаць эфэкты атакі са зменшанай сілай, апроч высмоктвання здароўя і крытычнага ўдару. Трывае %abilityduration% сэк. ці пакуль атакі ня выдаткуюцца."
 		"DOTA_Tooltip_ability_gyrocopter_flak_cannon_Lore"							"Нанова перароблены Gyrocopter нясе досыць узбраення, каб біць на ўсе 360 градусаў."
 		"DOTA_Tooltip_ability_gyrocopter_flak_cannon_Note0"							"Дальнасць атакі па асноўнай мэце не змяняецца."
 		"DOTA_Tooltip_ability_gyrocopter_flak_cannon_radius"						"РАДЫЮС:"
@@ -6357,12 +6357,12 @@
 		"DOTA_Tooltip_ability_gyrocopter_flak_cannon_bonus_night_vision"			"ДАД. НАЧНЫ АГЛЯД:"
 
 		"DOTA_Tooltip_ability_gyrocopter_side_gunner_spawn_ability"								"Side Gunner"
-		"DOTA_Tooltip_ability_gyrocopter_side_gunner_spawn_ability_description"					"Gyrocopter атрымлівае бартавога стралка, што кожныя %sidegunner_fire_rate% сэк. атакуе варожыя істоты ў радыюсе %AbilityCastRange%. Найперш цэліць у найдалейшую істоту ў межах дасяжнасці."
+		"DOTA_Tooltip_ability_gyrocopter_side_gunner_spawn_ability_description"					"Gyrocopter атрымлівае бартавога стралка, што кожныя %sidegunner_fire_rate% сэк. атакуе варожых істотаў у радыюсе %AbilityCastRange%. Найперш цэліць у найдалейшую істоту ў межах дасяжнасці."
 		"DOTA_Tooltip_ability_gyrocopter_side_gunner_spawn_ability_Note0"						"Бартавы стралок атакуе, нават калі Gyrocopter ня можа дзейнічаць."
 		"DOTA_Tooltip_ability_gyrocopter_side_gunner_spawn_ability_attack_effectiveness"		"%МОЦ ПРАДМЕТАЎ:"
 
 		"DOTA_Tooltip_ability_gyrocopter_call_down"									"Call Down"
-		"DOTA_Tooltip_ability_gyrocopter_call_down_Description"						"Gyrocopter выклікае %total_strikes% паветраныя ракетныя ўдары, што раняць і запавольваюць варожыя істоты ва ўказанай вобласці. Кожны ўдар падае за %strike_separation% ад папярэдняга."
+		"DOTA_Tooltip_ability_gyrocopter_call_down_Description"						"Gyrocopter выклікае %total_strikes% паветраныя ракетныя ўдары, што раняць і запавольваюць варожых істотаў ва ўказанай вобласці. Кожны ўдар падае за %strike_separation% ад папярэдняга."
 		"DOTA_Tooltip_ability_gyrocopter_call_down_Lore"							"«Бомбы пайшлі!»"
 		"DOTA_Tooltip_ability_gyrocopter_call_down_Note0"							"Наземная пазнака, што ўказвае вобласць дзеяння, бачная толькі саюзнікам."
 		"DOTA_Tooltip_ability_gyrocopter_call_down_damage"							"ШКОДА:"
@@ -12013,7 +12013,7 @@
 
 		"DOTA_Tooltip_ability_kez_falcon_rush"						"Falcon Rush"
 		"DOTA_Tooltip_ability_kez_falcon_rush_Lore"					"Гэтая старажытная тэхніка Шода, што ўжываецца супраць паветраных ворагаў, закліканая перахапіць ініцыятыву нанясеннем мноства ўдараў за адзін узмах крылаў ахвяры, што панікуе."
-		"DOTA_Tooltip_ability_kez_falcon_rush_Description"			"Герой атрымлівае магчымасць імкліва зблізіцца з мэтай атакі, і кожны ягоны ўдар паўтараецца пасля кароткай затрымкі; у паўторных удараў шкода і моц прадметаў зменшаныя. Падчас дзеяння гэтае здольнасці герой праходзіць праз іншыя істоты і атрымлівае супраціў запавольванню."
+		"DOTA_Tooltip_ability_kez_falcon_rush_Description"			"Герой атрымлівае магчымасць імкліва зблізіцца з мэтай атакі, і кожны ягоны ўдар паўтараецца пасля кароткай затрымкі; у паўторных удараў шкода і моц прадметаў зменшаныя. Падчас дзеяння гэтае здольнасці герой праходзіць праз іншых істотаў і атрымлівае супраціў запавольванню."
 		"DOTA_Tooltip_ability_kez_falcon_rush_Note0"				"Ня дзейнічае на пабудовы."
 		"DOTA_Tooltip_ability_kez_falcon_rush_duration"				"ПРАЦЯГЛАСЦЬ:"
 		"DOTA_Tooltip_ability_kez_falcon_rush_rush_range"			"МАКС. ДАЛЬНАСЦЬ ЗБЛІЖЭННЯ:"
@@ -17587,7 +17587,7 @@
 		"DOTA_Tooltip_modifier_item_shadow_amulet_fade"		"Shadow Amulet"
 		"DOTA_Tooltip_modifier_item_shadow_amulet_fade_Description"		"Істота злілася з ценямі. Хуткасць перасоўвання зніжаная на %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%."
 
-		"DOTA_Tooltip_ability_item_meteor_hammer_Description"                   "<h1>Актыўнае: Meteor Hammer</h1> ПЕРАРЫВАЛЬНАЯ — пасля %max_duration% сэк. ужывання і яшчэ праз %land_time% сэк. падае мэтэарыт, які б'е па вобласці радыюсам %impact_radius%, аглушае ворагаў на %stun_duration% сэк. і наносіць %impact_damage_units% шкоды пры ўдары. Потым цягам %burn_duration% сэк. наносіць %burn_dps_units% шкоды за сэкунду.<br><br>Таксама запавольвае істоты (апроч пабудоў) на %burn_slow%%% на %burn_duration% сэк.<br><br>Пабудовам наносіць %building_damage_pct%%% шкоды."
+		"DOTA_Tooltip_ability_item_meteor_hammer_Description"                   "<h1>Актыўнае: Meteor Hammer</h1> ПЕРАРЫВАЛЬНАЯ — пасля %max_duration% сэк. ужывання і яшчэ праз %land_time% сэк. падае мэтэарыт, які б'е па вобласці радыюсам %impact_radius%, аглушае ворагаў на %stun_duration% сэк. і наносіць %impact_damage_units% шкоды пры ўдары. Потым цягам %burn_duration% сэк. наносіць %burn_dps_units% шкоды за сэкунду.<br><br>Таксама запавольвае істотаў (апроч пабудоў) на %burn_slow%%% на %burn_duration% сэк.<br><br>Пабудовам наносіць %building_damage_pct%%% шкоды."
 		"DOTA_Tooltip_ability_item_meteor_hammer_lore"                   "Гэты зачараваны молат скавалі з мэталу, які знайшлі ў руінах вёскі, знішчанай вялікім зорным дажджом."		
 		"DOTA_Tooltip_ability_item_meteor_hammer_bonus_strength"						"+$str"	
 		"DOTA_Tooltip_ability_item_meteor_hammer_bonus_agility"						"+$agi"	
