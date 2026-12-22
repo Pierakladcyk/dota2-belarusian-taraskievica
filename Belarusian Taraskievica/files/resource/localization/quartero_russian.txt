@@ -13,7 +13,7 @@
 
 		"DOTA_Reward_Line_Fall_2025_HeroSetReward"						"Рарытэт Квартэры"
 		"DOTA_Reward_Line_Fall_2025_HeroSetRewardDescription"			"Атрымайце адзін з больш чым сотні выпушчаных раней набораў, а з невялікім шанцам — прадмет рэдкасці Immortal або Arcana."
-		"DOTA_Reward_Line_Fall_2025_HeroSetRewardFlavor"				"«Я памятаю, каму належаў гэты набор. Якая трагедыя. Або, ва ўсялякім разе, зверства. Ведаеш, я лепш прамаўчу, а то раптам гэты Н-А-Б-О-Р мяне чуе»."
+		"DOTA_Reward_Line_Fall_2025_HeroSetRewardFlavor"				"«Я памятаю, каму належаў гэты набор. Якая трагедыя. Або, прынамсі, зверства. Ведаеш, я лепш прамаўчу, а то раптам гэты Н-А-Б-О-Р мяне чуе»."
 
 		"DOTA_Seasonal_Quartero"										"Квартэра"
 		"DOTA_Seasonal_Quartero_Title"									"Дзівосы Квартэры"
